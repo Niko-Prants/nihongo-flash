@@ -10,7 +10,8 @@ the suggested grade; you decide. Keys on PC: Enter checks, 1–4 grade, Enter ta
 - Romaji on/off and "Kanji + kana / Kanji only / Kana only" toggles on the home and study screens.
 - Vocabulary is studied both ways (JP→EN and EN→JP); an EN→JP card starts once you've learned the word JP→EN.
 - 🔊 plays the word with the device's Japanese text-to-speech voice.
-- Progress is stored on each device. Settings → Export / Import moves it between phone and PC (merges, newest review wins).
+- Progress is stored on each device and can sync between phone and PC through a private GitHub repository
+  (Settings → Sync between devices; the ⟳ button on the home screen syncs right away). Export / Import still works as a backup file.
 - Works offline once installed.
 
 ## Study modes
@@ -53,3 +54,15 @@ so installed copies update.
 
 If your phone has no Japanese voice: Android Settings → System → Languages → Text-to-speech → install Japanese.
 On Windows: Settings → Time & language → Speech → add Japanese (Edge also has online voices built in).
+
+## Sync between phone and PC
+
+Sync keeps one file, `progress.json`, in a **private** GitHub repository you own. No server: the app talks to GitHub directly.
+
+1. Create a private repository, e.g. `nihongo-progress`.
+2. Create a fine-grained personal access token: Repository access → only that repository; Permissions → Contents: Read and write.
+3. In the app on each device: Settings → Sync between devices → repository name and token → Connect and sync.
+
+It syncs when the app opens, when you come back to it, and about 20 seconds after you stop studying (at least every 2 minutes
+while you keep going). Merging keeps the most recent review of each card; Reset all progress resets every synced device.
+The token is kept only in that device's browser storage, never in backups.

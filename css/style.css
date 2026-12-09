@@ -235,3 +235,19 @@ form#answer input:focus { outline: none; border-color: var(--accent); }
 .btn.danger-fill { background: var(--again); }
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { transform: scale(.94); opacity: 0; } }
+
+/* sync */
+.sync-btn { position: relative; }
+.sync-btn span { display: inline-block; font-family: system-ui, sans-serif; }
+.sync-btn.st-off { opacity: .45; }
+.sync-btn.st-syncing span { animation: spin 1s linear infinite; }
+.sync-btn::after { content: ''; position: absolute; top: 6px; right: 6px; width: 8px; height: 8px; border-radius: 50%; display: none; }
+.sync-btn.st-ok::after { display: block; background: var(--good); }
+.sync-btn.st-error::after { display: block; background: var(--again); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.sync-state { background: var(--panel); border-radius: 12px; padding: 10px 12px; border-left: 4px solid var(--good); }
+.sync-state.st-error { border-left-color: var(--again); }
+.sync-state.st-syncing { border-left-color: var(--easy); }
+.mono { font-family: ui-monospace, Consolas, monospace; font-size: .9em; }
+.settings ol { padding-left: 20px; }
+.settings input[type=text], .settings input[type=password] { min-width: 0; flex: 1; max-width: 230px; background: var(--panel2); color: var(--text); border: 1px solid #454a60; border-radius: 8px; padding: 6px 8px; }

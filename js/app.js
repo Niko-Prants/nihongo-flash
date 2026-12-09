@@ -22,6 +22,7 @@
     writeGuide: true,
   };
   let state = load();
+  let syncer = null; // set up after the views (js/sync.js)
 
   function load() {
     try {
@@ -34,15 +35,18 @@
         best: s.best || {},        // best score per pack and mode
         daily: s.daily || { day: '', newSeen: {} },
         updated: s.updated || 0,
+        resetAt: s.resetAt || 0,   // last "Reset all progress"; older progress from other devices is ignored
       };
     } catch (e) {
       console.error(e);
       return { settings: structuredClone(DEFAULTS), cards: {}, log: {}, miss: {}, best: {}, daily: { day: '', newSeen: {} }, updated: 0 };
     }
   }
-  function save() {
+  // quiet: a save that came from syncing itself, so it doesn't start another sync.
+  function save(quiet) {
     state.updated = Date.now();
     localStorage.setItem(KEY, JSON.stringify(state));
+    if (!quiet && syncer) syncer.changed();
   }
   function deepMerge(a, b) {
     for (const k in b) {
@@ -352,7 +356,7 @@
   // ---------------------------------------------------------------- views
   function viewHome() {
     let html = `<header class="top"><h1>日本語 <span>Flash</span></h1>
-      <nav><a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
+      <nav>${syncButton()}<a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
       <div class="quick">
         <button class="chip ${state.settings.romaji ? 'on' : ''}" data-act="romaji">Romaji ${state.settings.romaji ? 'on' : 'off'}</button>
         <button class="chip" data-act="script">${scriptLabel()}</button>
@@ -643,8 +647,10 @@
         <label class="row-set"><span>Kana</span><input type="number" min="0" max="200" id="n-kana" value="${s.newPerDay.kana}"></label>
         <label class="row-set"><span>Kanji</span><input type="number" min="0" max="200" id="n-kanji" value="${s.newPerDay.kanji}"></label>
         <label class="row-set"><span>Vocabulary</span><input type="number" min="0" max="200" id="n-words" value="${s.newPerDay.words}"></label>
-        <h2>Backup and sync</h2>
-        <p class="muted">${n} cards studied. Export a backup file on one device and import it on the other; importing merges, keeping the most recent review of every card.</p>
+        <h2 id="sync">Sync between devices</h2>
+        <div id="sync-box"></div>
+        <h2>Backup file</h2>
+        <p class="muted">${n} cards studied. Export a backup file to keep a copy, or import one; importing merges, keeping the most recent review of every card.</p>
         <div class="btns"><button class="btn" id="export">Export progress</button><label class="btn ghost">Import progress<input type="file" id="import" accept=".json,application/json" hidden></label></div>
         <h2>Danger zone</h2>
         <button class="btn danger" id="reset">Reset all progress</button>
@@ -670,18 +676,22 @@
     bind('#d-k-je', t => s.dirs.kanji.je = t.checked);
     bind('#d-k-ej', t => s.dirs.kanji.ej = t.checked);
     ['kana', 'kanji', 'words'].forEach(k => bind('#n-' + k, t => s.newPerDay[k] = Math.max(0, Math.min(200, parseInt(t.value, 10) || 0))));
+    renderSyncBox();
+    if (location.hash.endsWith('#sync') || wantSyncFocus) { wantSyncFocus = false; $('#sync').scrollIntoView(); }
     $('#export').onclick = exportProgress;
     $('#import').onchange = e => { if (e.target.files[0]) importProgress(e.target.files[0]); };
     $('#reset').onclick = async () => {
       const ok = await confirmDialog({
         title: 'Reset all progress?',
-        body: `This deletes everything you've studied on this device:<ul><li>all flashcard progress (${Object.keys(state.cards).length} cards)</li><li>your streak, calendar and stats</li><li>hardest words and practice best scores</li></ul>Your settings are kept. This can't be undone, so export a backup first if you might want it back.`,
+        body: `This deletes everything you've studied ${syncer && syncer.configured() ? 'on <b>all your synced devices</b>' : 'on this device'}:<ul><li>all flashcard progress (${Object.keys(state.cards).length} cards)</li><li>your streak, calendar and stats</li><li>hardest words and practice best scores</li></ul>Your settings are kept. This can't be undone, so export a backup first if you might want it back.`,
         ok: 'Delete everything', cancel: 'Keep my progress', danger: true,
       });
       if (!ok) return;
       state.cards = {}; state.daily = { day: '', newSeen: {} };
       state.log = {}; state.miss = {}; state.best = {};
+      state.resetAt = Date.now();
       save(); session = null; toast('Progress reset'); viewSettings();
+      if (syncer) syncer.sync();
     };
   }
 
@@ -696,23 +706,46 @@
     toast('Saved ' + name);
   }
 
+  // Merges progress from a backup file or the sync repository into this device's progress.
+  // Cards: the most recent review wins. Calendar, mistakes and bests: the larger value of each.
+  // A reset on either side wins over everything that came before it.
+  function mergeProgress(data) {
+    const before = state.updated;
+    let added = 0, updated = 0, changed = false;
+    const R = Math.max(state.resetAt || 0, data.resetAt || 0);
+    if ((state.resetAt || 0) < R) { // another device reset after this one's progress
+      for (const id of Object.keys(state.cards)) if ((state.cards[id].last || 0) <= R) delete state.cards[id];
+      state.log = {}; state.miss = {}; state.best = {};
+      state.resetAt = R; changed = true;
+    }
+    const theirsOld = (data.resetAt || 0) < R;
+    for (const [id, c] of Object.entries(data.cards || {})) {
+      if (theirsOld && (c.last || 0) <= R) continue;
+      const mine = state.cards[id];
+      if (!mine) { state.cards[id] = c; added++; }
+      else if ((c.last || 0) > (mine.last || 0)) { state.cards[id] = c; updated++; }
+    }
+    if (!theirsOld) {
+      for (const [k, v] of Object.entries(data.log || {})) { const m = state.log[k]; if (!m || v.n > m.n) { state.log[k] = v; changed = true; } }
+      for (const [k, v] of Object.entries(data.miss || {})) if (v > (state.miss[k] || 0)) { state.miss[k] = v; changed = true; }
+      for (const [k, v] of Object.entries(data.best || {})) {
+        const m = state.best[k], b = m == null ? v : k.endsWith(':match') ? Math.min(m, v) : Math.max(m, v);
+        if (b !== m) { state.best[k] = b; changed = true; }
+      }
+    }
+    state.updated = before;
+    return { added, updated, changed: changed || added > 0 || updated > 0 };
+  }
+
   function importProgress(file) {
     const r = new FileReader();
     r.onload = () => {
       try {
         const data = JSON.parse(r.result);
         if (data.app !== 'nihongo-flash' || typeof data.cards !== 'object') throw new Error('Not a Nihongo Flash backup');
-        let added = 0, updated = 0;
-        for (const [id, c] of Object.entries(data.cards)) {
-          const mine = state.cards[id];
-          if (!mine) { state.cards[id] = c; added++; }
-          else if ((c.last || 0) > (mine.last || 0)) { state.cards[id] = c; updated++; }
-        }
-        // Activity log, mistakes and bests: keep the larger value of each.
-        for (const [k, v] of Object.entries(data.log || {})) { const m = state.log[k]; if (!m || v.n > m.n) state.log[k] = v; }
-        for (const [k, v] of Object.entries(data.miss || {})) state.miss[k] = Math.max(state.miss[k] || 0, v);
-        for (const [k, v] of Object.entries(data.best || {})) { const m = state.best[k]; state.best[k] = m == null ? v : k.endsWith(':match') ? Math.min(m, v) : Math.max(m, v); }
-        if ((data.updated || 0) > (state.updated || 0) && data.settings) state.settings = deepMerge(structuredClone(DEFAULTS), data.settings);
+        const newerSettings = (data.updated || 0) > (state.updated || 0) && data.settings;
+        const { added, updated } = mergeProgress(data);
+        if (newerSettings) state.settings = deepMerge(structuredClone(DEFAULTS), data.settings);
         save(); session = null;
         toast(`Imported: ${added} new cards, ${updated} updated`);
         viewSettings();
@@ -720,6 +753,94 @@
     };
     r.readAsText(file);
   }
+
+  // ---------------------------------------------------------------- sync
+  let wantSyncFocus = false;
+  function agoText(t) {
+    if (!t) return 'never';
+    const s = Math.round((Date.now() - t) / 1000);
+    return s < 60 ? 'just now' : s < 3600 ? Math.round(s / 60) + ' min ago' : s < 86400 ? Math.round(s / 3600) + ' h ago' : new Date(t).toLocaleDateString();
+  }
+  function syncTitle() {
+    if (!syncer.configured()) return 'Set up sync between your phone and PC';
+    if (syncer.status === 'syncing') return 'Syncing…';
+    if (syncer.status === 'error') return 'Sync failed: ' + syncer.error + ' (tap to retry)';
+    return 'Synced ' + agoText(syncer.lastSync) + ' (tap to sync now)';
+  }
+  function syncButton() {
+    return `<button class="icon sync-btn st-${syncer.status}" id="sync-btn" title="${esc(syncTitle())}" aria-label="${esc(syncTitle())}"><span>⟳</span></button>`;
+  }
+  function refreshSyncUi() {
+    const b = $('#sync-btn');
+    if (b) { b.className = `icon sync-btn st-${syncer.status}`; b.title = syncTitle(); b.setAttribute('aria-label', syncTitle()); }
+    if ($('#sync-box')) renderSyncBox();
+  }
+  document.addEventListener('click', e => {
+    if (!e.target.closest('#sync-btn')) return;
+    if (!syncer.configured()) { wantSyncFocus = true; return go('settings'); }
+    syncer.sync({ quiet: false });
+  });
+
+  function renderSyncBox() {
+    const box = $('#sync-box');
+    if (!box) return;
+    if (syncer.configured()) {
+      const st = syncer.status;
+      box.innerHTML = `<p class="sync-state st-${st}"><b>${st === 'syncing' ? 'Syncing…' : st === 'error' ? 'Sync failed' : 'Connected'}</b> to <span class="mono">${esc(syncer.repo)}</span>
+          <br><span class="muted small">${st === 'error' ? esc(syncer.error) : 'Last synced ' + agoText(syncer.lastSync)}</span></p>
+        <p class="muted small">Syncs by itself when you open the app, when you come back to it, and shortly after you study. The ⟳ button on the home screen syncs right away.</p>
+        <div class="btns"><button class="btn" id="sync-now">⟳ Sync now</button><button class="btn ghost" id="sync-off">Disconnect this device</button></div>`;
+      $('#sync-now').onclick = () => syncer.sync({ quiet: false });
+      $('#sync-off').onclick = async () => {
+        const ok = await confirmDialog({ title: 'Disconnect this device?', body: 'This device stops syncing and forgets the token. Your progress stays here and in the repository.', ok: 'Disconnect', cancel: 'Cancel' });
+        if (ok) { syncer.disconnect(); toast('Sync turned off on this device'); }
+      };
+      return;
+    }
+    box.innerHTML = `<p class="muted">Keep your phone and PC in step through a <b>private</b> GitHub repository. No server needed; each device needs the repository name and a token once.</p>
+      <label class="row-set"><span>Repository</span><input type="text" id="sync-repo" placeholder="your-name/nihongo-progress" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+      <label class="row-set"><span>Token</span><input type="password" id="sync-token" placeholder="github_pat_…" autocomplete="off"></label>
+      <div class="btns"><button class="btn" id="sync-connect">Connect and sync</button></div>
+      <details class="muted small"><summary>How do I get a token?</summary>
+        <ol>
+          <li>On GitHub, create a <b>private</b> repository, e.g. <span class="mono">nihongo-progress</span> (it can be empty).</li>
+          <li>GitHub → your picture → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+          <li>Repository access: <b>Only select repositories</b> → your progress repository.</li>
+          <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nothing else.</li>
+          <li>Pick an expiry, generate, and paste the token here. Do the same on your other device (or reuse the same token).</li>
+        </ol>
+        <p>The token stays on this device, is never put in backup files, and can only touch that one repository. You can revoke it on GitHub any time.</p>
+      </details>`;
+    $('#sync-connect').onclick = async () => {
+      const btn = $('#sync-connect');
+      btn.disabled = true; btn.textContent = 'Checking…';
+      try {
+        const c = await syncer.connect($('#sync-repo').value, $('#sync-token').value);
+        if (!c.isPrivate) {
+          const ok = await confirmDialog({ title: 'This repository is public', body: `Anyone can see <span class="mono">${esc(c.repo)}</span>, so anyone could read your progress. Make it private on GitHub first (Settings → Danger zone → Change visibility), or continue anyway.`, ok: 'Use it anyway', cancel: 'Cancel', danger: true });
+          if (!ok) { btn.disabled = false; btn.textContent = 'Connect and sync'; return; }
+        }
+        c.save();
+        const r = await syncer.sync({ quiet: false });
+        if (r) renderSyncBox();
+      } catch (e) {
+        toast(e.message);
+        btn.disabled = false; btn.textContent = 'Connect and sync';
+      }
+    };
+  }
+
+  syncer = createSync({
+    merge: data => { const r = mergeProgress(data); if (r.changed) save(true); return r; },
+    payload: () => ({ app: 'nihongo-flash', version: 1, updated: Date.now(), resetAt: state.resetAt || 0, cards: state.cards, log: state.log, miss: state.miss, best: state.best }),
+    onMerged: () => {
+      // Show the new numbers, but never pull the screen out from under a study session or game.
+      const view = location.hash.replace(/^#\/?/, '').split('/')[0];
+      if (['', 'deck', 'stats', 'browse'].includes(view)) route();
+    },
+    toast,
+  });
+  syncer.onStatus(refreshSyncUi);
 
   // ---------------------------------------------------------------- router
   function go(path) { location.hash = '#/' + path; }
@@ -758,11 +879,12 @@
   }
   window.addEventListener('hashchange', route);
   route();
+  syncer.sync(); // pick up what the other device studied
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').catch(e => console.warn('Service worker failed', e));
   }
 
   // Exposed for tests in the browser console.
-  window.NF = { checkAnswer, checkEnglish, DECKS, state: () => state, modes };
+  window.NF = { checkAnswer, checkEnglish, DECKS, state: () => state, modes, sync: () => syncer, mergeProgress };
 })();
