@@ -1,6 +1,6 @@
 # Nihongo Flash
 
-Flashcards for Japanese with spaced repetition (Anki-style): hiragana, katakana, 117 common kanji and
+Flashcards for Japanese with spaced repetition: hiragana, katakana, 117 common kanji and
 1,092 common words split into tiers (1: top 250, 2: 251–500, 3: 501–1000, 4: 1001+, growing).
 
 Each card: read the front, **type an answer** (English meaning, or romaji / kana / kanji), check it,
