@@ -253,3 +253,63 @@ form#answer input:focus { outline: none; border-color: var(--accent); }
 .settings input[type=text], .settings input[type=password] { min-width: 0; flex: 1; max-width: 230px; background: var(--panel2); color: var(--text); border: 1px solid #454a60; border-radius: 8px; padding: 6px 8px; }
 
 [hidden] { display: none !important; }
+
+/* reader */
+.reader-in textarea { width: 100%; box-sizing: border-box; min-height: 96px; background: var(--panel); color: var(--text); border: 1px solid #3a3f53;
+  border-radius: 14px; padding: 12px; font: 1.05rem/1.5 var(--jp); resize: vertical; margin-top: 8px; }
+.reader-in .btns { margin-top: 8px; flex-wrap: wrap; }
+.reader-text { background: var(--panel); border-radius: 16px; padding: 14px 10px; margin-top: 12px; font-size: 1.35rem; line-height: 2.3; word-break: break-all; }
+.tk { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; background: none; border: 0; padding: 0 2px; margin: 0 1px;
+  font: inherit; color: var(--text); border-bottom: 2px solid #4a5070; border-radius: 4px; line-height: 1.5; cursor: pointer; }
+.tk:hover, .tk:focus-visible { background: var(--panel2); }
+.tk ruby rt { font-size: .5em; color: var(--muted); }
+.tk .w { white-space: nowrap; }
+.tk small { font-size: .5em; color: var(--muted); font-family: system-ui, sans-serif; line-height: 1.1; }
+.tk.prt { border-bottom-color: transparent; color: #b9bdd0; }
+.tk.known { border-bottom-color: var(--good); }
+.tk.learning { border-bottom-color: var(--hard); }
+.tk.mine { border-bottom-color: #f5c542; }
+.legend-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.legend-row .tk { font-size: .9rem; cursor: default; }
+.reader-help { background: var(--panel); border-radius: 14px; padding: 4px 14px; margin-top: 12px; }
+.reader-words .row { cursor: pointer; }
+.tiny { font-size: .72rem; }
+.star { background: none; border: 0; font-size: 1.4rem; color: var(--muted); padding: 4px 8px; cursor: pointer; }
+.star.on { color: #f5c542; }
+.dict-card .bar { margin: 10px 0; height: 10px; }
+.translation { background: #1d2b3d; border-radius: 12px; padding: 10px 12px; margin-top: 10px; }
+.translation p { margin: 4px 0 0; }
+.reader-credit { margin-top: 24px; }
+.reader-credit a { color: var(--muted); }
+.entries { display: flex; flex-direction: column; gap: 10px; }
+.entry { background: var(--panel); border-radius: 14px; padding: 10px 12px; }
+.entry-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.entry-word { font-size: 1.5rem; }
+.entry-word ruby rt { font-size: .45em; color: var(--muted); }
+.entry-head .star { margin-left: auto; }
+.icon.mini { min-width: 34px; height: 34px; font-size: 1rem; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 4px 0; }
+.tag { font-size: .7rem; border-radius: 999px; padding: 2px 8px; background: var(--panel2); color: var(--muted); }
+.tag.common { background: #1f3b2b; color: #8fe0ac; }
+.tag.learned { background: #1f3b2b; color: #8fe0ac; }
+.tag.learning { background: #3d321c; color: #f5d39a; }
+.tag.mine { background: #3d3415; color: #f5c542; }
+.tag.pack { background: #2a3550; color: #a9c2f5; }
+.senses { margin: 4px 0 0; padding-left: 22px; }
+.senses li { margin: 3px 0; }
+.pos { font-size: .72rem; color: #9ee6e8; }
+.grammar { background: #1d3a3b; color: #cdeff0; border-radius: 10px; padding: 8px 10px; margin: 8px 0; font-size: .9rem; }
+.sheet-back { position: fixed; inset: 0; background: #0007; z-index: 15; display: flex; align-items: flex-end; justify-content: center; animation: fade .15s; }
+.sheet { background: var(--bg, #171922); width: 100%; max-width: 640px; max-height: 78vh; overflow-y: auto; border-radius: 18px 18px 0 0;
+  padding: 14px 14px 24px; box-shadow: 0 -10px 40px #000a; animation: up .18s ease-out; }
+.sheet-top { display: flex; align-items: center; gap: 8px; }
+.sheet-top > div { flex: 1; }
+.sheet-word { font-size: 2rem; }
+.sheet-word ruby rt { font-size: .4em; color: var(--muted); }
+@keyframes up { from { transform: translateY(40px); opacity: 0; } }
+a.deck-hint { color: inherit; text-decoration: none; }
+
+@media (max-width: 420px) {
+  header.top nav { gap: 4px; }
+  header.top nav .icon { min-width: 36px; height: 36px; font-size: 1.05rem; }
+}

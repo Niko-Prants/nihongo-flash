@@ -55,6 +55,22 @@ so installed copies update.
 If your phone has no Japanese voice: Android Settings → System → Languages → Text-to-speech → install Japanese.
 On Windows: Settings → Time & language → Speech → add Japanese (Edge also has online voices built in).
 
+## Reader (📖 on the home screen)
+
+Paste Japanese text and it is split into words with furigana and romaji. Tap a word for its meanings, its dictionary
+form and the grammar of the form used (食べませんでした ← 食べる · polite past negative). ☆ adds a word to **My words**,
+a flashcard pack in Categories that works with every study mode and syncs like the rest of your progress.
+Type an English word instead to find the Japanese for it. Words you've learned are underlined green, ones you're
+studying yellow, My words gold.
+
+The first time, the Reader asks to download its dictionary (about 18 MB stored, about 7 MB to download). After that it
+works offline. In Chrome and Edge on a PC, a 🌐 Translate button also gives a machine translation of the whole text,
+made on the device.
+
+Dictionary: [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project) © the Electronic Dictionary
+Research and Development Group, used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+(see `data/dict/README.md`).
+
 ## Sync between phone and PC
 
 Sync keeps one file, `progress.json`, in a **private** GitHub repository you own. No server: the app talks to GitHub directly.

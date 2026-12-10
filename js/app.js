@@ -33,13 +33,14 @@
         log: s.log || {},          // per study day: { n: answers, ok: correct }
         miss: s.miss || {},        // practice mistakes per item
         best: s.best || {},        // best score per pack and mode
+        myWords: s.myWords || {},  // words added from the Reader: id → { item, t, del? }
         daily: s.daily || { day: '', newSeen: {} },
         updated: s.updated || 0,
         resetAt: s.resetAt || 0,   // last "Reset all progress"; older progress from other devices is ignored
       };
     } catch (e) {
       console.error(e);
-      return { settings: structuredClone(DEFAULTS), cards: {}, log: {}, miss: {}, best: {}, daily: { day: '', newSeen: {} }, updated: 0 };
+      return { settings: structuredClone(DEFAULTS), cards: {}, log: {}, miss: {}, best: {}, myWords: {}, daily: { day: '', newSeen: {} }, updated: 0 };
     }
   }
   // quiet: a save that came from syncing itself, so it doesn't start another sync.
@@ -68,16 +69,29 @@
     { id: 't3', title: 'Tier 3', sub: 'Words 501–1000', from: 500, to: 1000 },
     { id: 't4', title: 'Tier 4', sub: 'Words 1001+ (growing towards 10,000)', from: 1000, to: 10000 },
   ];
+  let myCache = null, myCacheKey = ''; // My words list, rebuilt when progress changes
   const DECKS = [
     { id: 'hira', group: 'Kana', title: 'Hiragana', jp: 'ひらがな', type: 'kana', items: KANA.hiragana },
     { id: 'kata', group: 'Kana', title: 'Katakana', jp: 'カタカナ', type: 'kana', items: KANA.katakana },
     { id: 'kanji', group: 'Kanji', title: 'Common kanji', jp: '漢字', type: 'kanji', items: KANJI },
     ...TIERS.map(t => ({ id: t.id, group: 'Vocabulary', title: t.title, sub: t.sub, jp: '単語', type: 'words', items: WORDS.slice(t.from, t.to) })),
+    { id: 'mine', group: 'Categories', title: 'My words', jp: 'マイ単語', type: 'words',
+      get items() { return myWordItems(); }, get sub() { return this.items.length + ' words from the Reader'; } },
     ...CATEGORIES.map(c => ({ id: c.id, group: 'Categories', title: c.title, jp: c.jp, type: 'words', items: c.items,
       sub: c.items.length + ' words & phrases' })),
   ];
   DECKS.forEach(d => { if (!d.sub) d.sub = d.items.length + ' ' + (d.type === 'kanji' ? 'kanji' : 'characters'); });
   const deckById = id => DECKS.find(d => d.id === id);
+
+  // My words: added from the Reader, newest last. Removing keeps a marker so sync removes it on other devices too.
+  function myWordItems() {
+    const key = state.updated + ':' + Object.keys(state.myWords).length;
+    if (myCache && key === myCacheKey) return myCache;
+    myCacheKey = key;
+    return (myCache = Object.values(state.myWords).filter(x => !x.del).sort((a, b) => a.t - b.t).map(x => x.item));
+  }
+  function addMyWord(item) { state.myWords[item.id] = { item, t: Date.now() }; myCache = null; save(); }
+  function removeMyWord(item) { state.myWords[item.id] = { item, t: Date.now(), del: true }; myCache = null; save(); }
 
   function dirsFor(deck) {
     if (deck.type === 'kana') return ['r'];
@@ -358,7 +372,7 @@
   // ---------------------------------------------------------------- views
   function viewHome() {
     let html = `<header class="top"><h1>日本語 <span>Flash</span></h1>
-      <nav>${syncButton()}<a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
+      <nav><a href="#/reader" class="icon" title="Reader: look up Japanese text">📖</a>${syncButton()}<a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
       <div class="quick">
         <button class="chip ${state.settings.romaji ? 'on' : ''}" data-act="romaji">Romaji ${state.settings.romaji ? 'on' : 'off'}</button>
         <button class="chip" data-act="script">${scriptLabel()}</button>
@@ -378,6 +392,10 @@
         group = d.group;
         html += `<h2>${group}</h2>`;
         if (group === 'Categories') html += '<p class="muted small group-note">Words here share progress with the tiers: learn one once, it counts in both.</p>';
+      }
+      if (!d.items.length && d.id === 'mine') {
+        html += `<a class="deck locked deck-hint" href="#/reader"><div class="deck-jp">${d.jp}</div><div class="deck-main"><div class="deck-title">${d.title}</div><div class="deck-sub">Empty for now: tap ☆ on words in the 📖 Reader to collect them here.</div></div></a>`;
+        continue;
       }
       if (!d.items.length) {
         html += `<div class="deck locked"><div class="deck-jp">${d.jp}</div><div class="deck-main"><div class="deck-title">${d.title}</div><div class="deck-sub">${d.sub} · coming later</div></div></div>`;
@@ -685,7 +703,7 @@
     $('#reset').onclick = async () => {
       const ok = await confirmDialog({
         title: 'Reset all progress?',
-        body: `This deletes everything you've studied ${syncer && syncer.configured() ? 'on <b>all your synced devices</b>' : 'on this device'}:<ul><li>all flashcard progress (${Object.keys(state.cards).length} cards)</li><li>your streak, calendar and stats</li><li>hardest words and practice best scores</li></ul>Your settings are kept. This can't be undone, so export a backup first if you might want it back.`,
+        body: `This deletes everything you've studied ${syncer && syncer.configured() ? 'on <b>all your synced devices</b>' : 'on this device'}:<ul><li>all flashcard progress (${Object.keys(state.cards).length} cards)</li><li>your streak, calendar and stats</li><li>hardest words and practice best scores</li></ul>Your settings and your My words list are kept. This can't be undone, so export a backup first if you might want it back.`,
         ok: 'Delete everything', cancel: 'Keep my progress', danger: true,
       });
       if (!ok) return;
@@ -726,6 +744,11 @@
       const mine = state.cards[id];
       if (!mine) { state.cards[id] = c; added++; }
       else if ((c.last || 0) > (mine.last || 0)) { state.cards[id] = c; updated++; }
+    }
+    // My words: the latest add or remove of each word wins (kept across resets: it's a word list, not progress).
+    for (const [id, v] of Object.entries(data.myWords || {})) {
+      const m = state.myWords[id];
+      if (!m || (v.t || 0) > (m.t || 0)) { state.myWords[id] = v; changed = true; myCache = null; }
     }
     if (!theirsOld) {
       for (const [k, v] of Object.entries(data.log || {})) { const m = state.log[k]; if (!m || v.n > m.n) { state.log[k] = v; changed = true; } }
@@ -834,7 +857,7 @@
 
   syncer = createSync({
     merge: data => { const r = mergeProgress(data); if (r.changed) save(true); return r; },
-    payload: () => ({ app: 'nihongo-flash', version: 1, updated: Date.now(), resetAt: state.resetAt || 0, cards: state.cards, log: state.log, miss: state.miss, best: state.best }),
+    payload: () => ({ app: 'nihongo-flash', version: 1, updated: Date.now(), resetAt: state.resetAt || 0, cards: state.cards, log: state.log, miss: state.miss, best: state.best, myWords: state.myWords }),
     onMerged: () => {
       // Show the new numbers, but never pull the screen out from under a study session or game.
       const view = location.hash.replace(/^#\/?/, '').split('/')[0];
@@ -843,6 +866,10 @@
     toast,
   });
   syncer.onStatus(refreshSyncUi);
+
+  const reader = createReader({
+    app, $, esc, state: () => state, save, speak, toast, go, DECKS, deckById, addMyWord, removeMyWord,
+  });
 
   // ---------------------------------------------------------------- router
   function go(path) { location.hash = '#/' + path; }
@@ -873,6 +900,7 @@
     if (view === 'deck') modes.viewDeck(arg);
     else if (view === 'play') modes.viewPlay(arg, arg2);
     else if (view === 'stats') modes.viewStats();
+    else if (view === 'reader') reader.view();
     else if (view === 'study') viewStudy(arg);
     else if (view === 'browse') viewBrowse(arg);
     else if (view === 'chart') viewChart();
@@ -888,5 +916,5 @@
   }
 
   // Exposed for tests in the browser console.
-  window.NF = { checkAnswer, checkEnglish, DECKS, state: () => state, modes, sync: () => syncer, mergeProgress };
+  window.NF = { checkAnswer, checkEnglish, DECKS, state: () => state, modes, sync: () => syncer, mergeProgress, reader: () => reader };
 })();

@@ -40,7 +40,7 @@ function createSync(api) {
   const canon = v => Array.isArray(v) ? '[' + v.map(canon).join(',') + ']'
     : v && typeof v === 'object' ? '{' + Object.keys(v).sort().map(k => JSON.stringify(k) + ':' + canon(v[k])).join(',') + '}'
     : JSON.stringify(v);
-  const fingerprint = d => canon({ cards: d.cards || {}, log: d.log || {}, miss: d.miss || {}, best: d.best || {}, resetAt: d.resetAt || 0 });
+  const fingerprint = d => canon({ cards: d.cards || {}, log: d.log || {}, miss: d.miss || {}, best: d.best || {}, myWords: d.myWords || {}, resetAt: d.resetAt || 0 });
 
   // ------------------------------------------------------------ GitHub API
   class SyncError extends Error {}
