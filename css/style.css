@@ -251,3 +251,5 @@ form#answer input:focus { outline: none; border-color: var(--accent); }
 .mono { font-family: ui-monospace, Consolas, monospace; font-size: .9em; }
 .settings ol { padding-left: 20px; }
 .settings input[type=text], .settings input[type=password] { min-width: 0; flex: 1; max-width: 230px; background: var(--panel2); color: var(--text); border: 1px solid #454a60; border-radius: 8px; padding: 6px 8px; }
+
+[hidden] { display: none !important; }

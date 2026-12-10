@@ -218,31 +218,35 @@
     if (v.length) voicesChecked = true;
     jaVoices = v.filter(x => /^ja/i.test(x.lang) || /japanese|日本語/i.test(x.name));
     if (location.hash.startsWith('#/settings')) renderVoiceOptions();
+    applyGenderUi();
+  }
+  // The female / male switch only makes sense when this device has a real male Japanese voice and another one.
+  // (Faking a male voice by lowering the pitch sounded broken, or did nothing on Android.)
+  const hasGenderChoice = () => jaVoices.some(v => voiceGender(v) === 'male') && jaVoices.some(v => voiceGender(v) !== 'male');
+  function applyGenderUi() {
+    const show = hasGenderChoice();
+    document.querySelectorAll('[data-act="gender"], #gender-row').forEach(el => { el.hidden = !show; });
   }
   if ('speechSynthesis' in window) {
     loadVoices();
     speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', loadVoices) : (speechSynthesis.onvoiceschanged = loadVoices);
   }
 
-  // Returns { voice, fake } where fake means no voice of the wanted gender exists and pitch is used instead.
+  // The voice to speak with: the one picked in Settings, else the best voice of the chosen gender, else the best one.
   function chooseVoice() {
     const s = state.settings;
     if (s.voiceName) {
       const v = jaVoices.find(x => x.name === s.voiceName);
-      if (v) return { voice: v, fake: false };
+      if (v) return v;
     }
     const offline = navigator.onLine === false;
     const usable = jaVoices.filter(v => !offline || v.localService);
     const pool = usable.length ? usable : jaVoices;
     const best = list => list.slice().sort((a, b) => voiceQuality(b) - voiceQuality(a))[0] || null;
-    const match = best(pool.filter(v => voiceGender(v) === s.voiceGender));
-    if (match) return { voice: match, fake: false };
-    const unknown = best(pool.filter(v => !voiceGender(v)));
-    const other = best(pool);
+    const gender = hasGenderChoice() ? s.voiceGender : 'female';
+    const match = best(pool.filter(v => voiceGender(v) === gender));
     // Unknown-gender voices (e.g. Android's single Japanese voice) are usually female.
-    const fallback = unknown || other;
-    const fallbackGender = fallback ? (voiceGender(fallback) || 'female') : '';
-    return { voice: fallback, fake: !!fallback && fallbackGender !== s.voiceGender };
+    return match || best(pool.filter(v => !voiceGender(v))) || best(pool);
   }
 
   function speak(text, rateOverride) {
@@ -250,13 +254,11 @@
     if (!('speechSynthesis' in window)) { toast('Audio is not supported in this browser'); return; }
     if (voicesChecked && !jaVoices.length && !voiceWarned) voiceWarned = true, toast('No Japanese voice found. Add Japanese text-to-speech in your device settings.');
     speechSynthesis.cancel();
-    const { voice, fake } = chooseVoice();
+    const voice = chooseVoice();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'ja-JP';
     u.rate = rateOverride || state.settings.voiceRate;
     if (voice) u.voice = voice;
-    // No real voice of the chosen gender on this device: shift the pitch instead.
-    if (fake) u.pitch = state.settings.voiceGender === 'male' ? 0.55 : 1.4;
     speechSynthesis.speak(u);
   }
 
@@ -273,15 +275,15 @@
     if (!sel) return;
     const s = state.settings;
     const g = v => ({ female: ' (female)', male: ' (male)' }[voiceGender(v)] || '');
-    sel.innerHTML = `<option value="">Automatic (${s.voiceGender})</option>` +
+    sel.innerHTML = `<option value="">Automatic${hasGenderChoice() ? ` (${s.voiceGender})` : ''}</option>` +
       jaVoices.map(v => `<option value="${esc(v.name)}">${esc(v.name)}${g(v)}${v.localService ? '' : ' · online'}</option>`).join('');
     sel.value = jaVoices.some(v => v.name === s.voiceName) ? s.voiceName : '';
-    const { voice, fake } = chooseVoice();
+    const voice = chooseVoice();
     const hasF = jaVoices.some(v => voiceGender(v) === 'female'), hasM = jaVoices.some(v => voiceGender(v) === 'male');
     info.innerHTML = !jaVoices.length
       ? (voicesChecked ? 'No Japanese voice on this device. See the tips below.' : 'Loading voices…')
-      : `Using <b>${esc(voice ? voice.name : 'default')}</b>${fake ? ` – no ${s.voiceGender} Japanese voice on this device, so the pitch is shifted instead` : ''}.` +
-        (!hasF || !hasM ? ` This device has ${jaVoices.length} Japanese voice${jaVoices.length > 1 ? 's' : ''}${hasF ? ' (female only)' : hasM ? ' (male only)' : ''}.` : '');
+      : `Using <b>${esc(voice ? voice.name : 'default')}</b>.` +
+        (!hasGenderChoice() ? ` This device has ${jaVoices.length} Japanese voice${jaVoices.length > 1 ? 's' : ''}${hasM ? ' (male only)' : hasF ? ' (female only)' : ''}, so there is no female / male switch.` : '');
   }
   // What the 🔊 button says: the kana, a kanji's readings, or the word.
   const speakText = (deck, item) => deck.type === 'kana' ? item.jp
@@ -360,7 +362,7 @@
       <div class="quick">
         <button class="chip ${state.settings.romaji ? 'on' : ''}" data-act="romaji">Romaji ${state.settings.romaji ? 'on' : 'off'}</button>
         <button class="chip" data-act="script">${scriptLabel()}</button>
-        <button class="chip" data-act="gender" title="Switch female / male voice">${genderLabel()}</button>
+        <button class="chip" data-act="gender" title="Switch female / male voice" ${hasGenderChoice() ? '' : 'hidden'}>${genderLabel()}</button>
       </div>`;
     const tab = HOME_TABS.some(t => t.id === state.settings.homeTab) ? state.settings.homeTab : 'chars';
     // Tab badges: cards waiting now (learning + due) in each tab.
@@ -442,7 +444,7 @@
       <div class="quick">
         ${deck.type !== 'kana' ? `<button class="chip small ${state.settings.romaji ? 'on' : ''}" data-act="romaji">Romaji</button>` : ''}
         ${deck.type === 'words' ? `<button class="chip small" data-act="script">${scriptLabel()}</button>` : ''}
-        <button class="chip small" data-act="gender" title="Switch female / male voice">${genderLabel()}</button>
+        <button class="chip small" data-act="gender" title="Switch female / male voice" ${hasGenderChoice() ? '' : 'hidden'}>${genderLabel()}</button>
       </div></header>`;
 
     if (!cur) {
@@ -627,7 +629,7 @@
         <label class="row-set"><span>Vocabulary shows</span>
           <select id="s-script"><option value="both">Kanji + kana</option><option value="kanji">Kanji only</option><option value="kana">Kana only</option></select></label>
         <h2>Voice</h2>
-        <div class="row-set"><span>Voice</span><div class="seg"><button data-g="female" class="${s.voiceGender === 'female' ? 'on' : ''}">♀ Female</button><button data-g="male" class="${s.voiceGender === 'male' ? 'on' : ''}">♂ Male</button></div></div>
+        <div class="row-set" id="gender-row" ${hasGenderChoice() ? '' : 'hidden'}><span>Voice</span><div class="seg"><button data-g="female" class="${s.voiceGender === 'female' ? 'on' : ''}">♀ Female</button><button data-g="male" class="${s.voiceGender === 'male' ? 'on' : ''}">♂ Male</button></div></div>
         <label class="row-set"><span>Device voice</span><select id="s-voice"></select></label>
         <label class="row-set"><span>Speed <b id="rate-val">${s.voiceRate.toFixed(2)}×</b></span><input type="range" id="s-rate" min="0.5" max="1.3" step="0.05" value="${s.voiceRate}"></label>
         <label class="row-set"><span>Play audio when the answer is shown</span><input type="checkbox" id="s-speak" ${s.autoSpeak ? 'checked' : ''}></label>
@@ -635,7 +637,7 @@
         <p class="muted small" id="voice-info"></p>
         <details class="muted small"><summary>No Japanese voice, or only one?</summary>
           <p><b>Windows:</b> Microsoft Edge has natural online Japanese voices built in (Nanami ♀, Keita ♂ and more); open the app in Edge. For offline voices: Settings → Time &amp; language → Language &amp; region → Add a language → Japanese (tick Text-to-speech), then restart the browser. Chrome on Windows offers "Google 日本語" (female, online).</p>
-          <p><b>Android:</b> Settings → System → Languages → Text-to-speech output → Speech Services by Google → ⚙ → Install voice data → Japanese. Chrome on Android usually exposes only one Japanese voice; the Male setting then lowers its pitch.</p>
+          <p><b>Android:</b> Settings → System → Languages → Text-to-speech output → Speech Services by Google → ⚙ → Install voice data → Japanese. Chrome on Android usually offers only one (female) Japanese voice, so the female / male switch doesn't appear there.</p>
         </details>
         <h2>Card directions</h2>
         <p class="muted">"EN→JP" cards for a word start once you know it Japanese→English.</p>
