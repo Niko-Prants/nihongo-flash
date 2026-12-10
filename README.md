@@ -55,7 +55,7 @@ so installed copies update.
 If your phone has no Japanese voice: Android Settings → System → Languages → Text-to-speech → install Japanese.
 On Windows: Settings → Time & language → Speech → add Japanese (Edge also has online voices built in).
 
-## Reader (📖 on the home screen)
+## Reader (the Reader tab on the home screen)
 
 Paste Japanese text and it is split into words with furigana and romaji. Tap a word for its meanings, its dictionary
 form and the grammar of the form used (食べませんでした ← 食べる · polite past negative). ☆ adds a word to **My words**,

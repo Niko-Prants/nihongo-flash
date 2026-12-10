@@ -77,7 +77,7 @@
     ...TIERS.map(t => ({ id: t.id, group: 'Vocabulary', title: t.title, sub: t.sub, jp: '単語', type: 'words', items: WORDS.slice(t.from, t.to) })),
     { id: 'mine', group: 'Categories', title: 'My words', jp: 'マイ単語', type: 'words',
       get items() { return myWordItems(); }, get sub() { return this.items.length + ' words from the Reader'; } },
-    ...CATEGORIES.map(c => ({ id: c.id, group: 'Categories', title: c.title, jp: c.jp, type: 'words', items: c.items,
+    ...CATEGORIES.slice().sort((a, b) => a.title.localeCompare(b.title)).map(c => ({ id: c.id, group: 'Categories', title: c.title, jp: c.jp, type: 'words', items: c.items,
       sub: c.items.length + ' words & phrases' })),
   ];
   DECKS.forEach(d => { if (!d.sub) d.sub = d.items.length + ' ' + (d.type === 'kanji' ? 'kanji' : 'characters'); });
@@ -372,7 +372,7 @@
   // ---------------------------------------------------------------- views
   function viewHome() {
     let html = `<header class="top"><h1>日本語 <span>Flash</span></h1>
-      <nav><a href="#/reader" class="icon" title="Reader: look up Japanese text">📖</a>${syncButton()}<a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
+      <nav>${syncButton()}<a href="#/stats" class="icon" title="Stats and streak">📈</a><a href="#/chart" class="icon" title="Kana chart">あ</a><a href="#/settings" class="icon" title="Settings">⚙</a></nav></header>
       <div class="quick">
         <button class="chip ${state.settings.romaji ? 'on' : ''}" data-act="romaji">Romaji ${state.settings.romaji ? 'on' : 'off'}</button>
         <button class="chip" data-act="script">${scriptLabel()}</button>
@@ -385,6 +385,13 @@
         .reduce((n, d) => { const c = pickNext(d, Date.now()).counts; return n + c.nLearn + c.nReview; }, 0);
       return `<button role="tab" class="tab ${t.id === tab ? 'on' : ''}" data-tab="${t.id}" aria-selected="${t.id === tab}">${t.title}${waiting ? `<span class="tab-badge">${waiting}</span>` : ''}</button>`;
     }).join('') + '</div>';
+    if (tab === 'reader') {
+      app.innerHTML = html + '<div id="reader-mount"></div>';
+      bindQuick();
+      app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { state.settings.homeTab = b.dataset.tab; save(); viewHome(); });
+      reader.view($('#reader-mount'));
+      return;
+    }
     const groups = HOME_TABS.find(t => t.id === tab).groups;
     let group = '';
     for (const d of DECKS.filter(x => groups.includes(x.group))) {
@@ -394,7 +401,7 @@
         if (group === 'Categories') html += '<p class="muted small group-note">Words here share progress with the tiers: learn one once, it counts in both.</p>';
       }
       if (!d.items.length && d.id === 'mine') {
-        html += `<a class="deck locked deck-hint" href="#/reader"><div class="deck-jp">${d.jp}</div><div class="deck-main"><div class="deck-title">${d.title}</div><div class="deck-sub">Empty for now: tap ☆ on words in the 📖 Reader to collect them here.</div></div></a>`;
+        html += `<a class="deck locked deck-hint" href="#/reader"><div class="deck-jp">${d.jp}</div><div class="deck-main"><div class="deck-title">${d.title}</div><div class="deck-sub">Empty for now: tap ☆ on words in the Reader tab to collect them here.</div></div></a>`;
         continue;
       }
       if (!d.items.length) {
@@ -426,6 +433,7 @@
     { id: 'chars', title: 'Characters', groups: ['Kana', 'Kanji'] },
     { id: 'vocab', title: 'Vocabulary', groups: ['Vocabulary'] },
     { id: 'cats', title: 'Categories', groups: ['Categories'] },
+    { id: 'reader', title: 'Reader', groups: [] },
   ];
 
   const scriptLabel = () => ({ both: 'Kanji + kana', kanji: 'Kanji only', kana: 'Kana only' }[state.settings.script]);
@@ -861,7 +869,8 @@
     onMerged: () => {
       // Show the new numbers, but never pull the screen out from under a study session or game.
       const view = location.hash.replace(/^#\/?/, '').split('/')[0];
-      if (['', 'deck', 'stats', 'browse'].includes(view)) route();
+      // (not the Reader tab: it would clear what is being typed)
+      if (['', 'deck', 'stats', 'browse'].includes(view) && !(view === '' && state.settings.homeTab === 'reader')) route();
     },
     toast,
   });
@@ -900,7 +909,7 @@
     if (view === 'deck') modes.viewDeck(arg);
     else if (view === 'play') modes.viewPlay(arg, arg2);
     else if (view === 'stats') modes.viewStats();
-    else if (view === 'reader') reader.view();
+    else if (view === 'reader') { state.settings.homeTab = 'reader'; save(); go(''); }
     else if (view === 'study') viewStudy(arg);
     else if (view === 'browse') viewBrowse(arg);
     else if (view === 'chart') viewChart();

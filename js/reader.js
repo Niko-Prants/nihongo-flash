@@ -280,15 +280,14 @@ function createReader(api) {
   // ------------------------------------------------------------ views
   let tokens = [], sheetFor = -1, inputTimer = null;
 
-  function view() {
+  // Draws the reader into the home screen's Reader tab.
+  function view(mount) {
     buildAppIndex();
     const text = localStorage.getItem(TEXT_KEY) || '';
-    app.innerHTML = `<header class="top"><a href="#/" class="icon" title="Back">←</a><div class="study-title">Reader<div class="muted small">読む</div></div>
-        <button class="icon" id="r-speak" title="Read the text aloud">🔊</button></header>
-      <div id="r-dict"></div>
+    mount.innerHTML = `<div id="r-dict"></div>
       <div class="reader-in">
         <textarea id="r-text" rows="4" placeholder="Paste Japanese text to read it word by word, or type an English word to find it in Japanese…" spellcheck="false">${esc(text)}</textarea>
-        <div class="btns"><button class="chip" id="r-paste">📋 Paste</button><button class="chip" id="r-clear">Clear</button><button class="chip" id="r-slow">🐢 Read slowly</button><button class="chip" id="r-tr" hidden>🌐 Translate</button></div>
+        <div class="btns"><button class="chip" id="r-paste">📋 Paste</button><button class="chip" id="r-clear">Clear</button><button class="chip" id="r-speak">🔊 Read aloud</button><button class="chip" id="r-slow">🐢 Slowly</button><button class="chip" id="r-tr" hidden>🌐 Translate</button></div>
       </div>
       <div id="r-trans"></div>
       <div id="r-out"></div>
