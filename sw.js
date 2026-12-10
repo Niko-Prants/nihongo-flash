@@ -1,6 +1,6 @@
 // Offline support: serve the app from cache, refresh the cache in the background.
 // Bump VERSION whenever files change so installed apps pick up the update.
-const VERSION = 'nihongo-flash-v12';
+const VERSION = 'nihongo-flash-v14';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/romaji.js', 'js/srs.js', 'js/conjugate.js', 'js/modes.js', 'js/sync.js', 'js/app.js',

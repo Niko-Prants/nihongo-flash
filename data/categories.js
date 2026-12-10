@@ -471,6 +471,83 @@ const CATEGORIES = (() => {
 スタンプ|sticker (in chat apps)
 写メ|しゃめ|phone photo (slang)
 ` },
+    // Youth slang that is in everyday use (texting, social media, school), not one-season memes.
+    { id: 'c-slang', title: 'Slang', jp: '若者言葉', words: `
+あざっす|thanks (very casual; short for ありがとうございます)
+あざす|thanks (very casual)
+それな|exactly; so true; same
+ほんそれ|so true (short for 本当にそれ)
+それはそう|fair point; that's true|sore wa sou
+わかりみ|so relatable; I totally get it
+あーね|ah, I see; makes sense|aa ne
+りょ|got it (short for 了解)
+おけまる|okie-dokie (cute OK)
+とりま|for now; anyway (short for とりあえず、まあ)
+ちな|by the way (short for ちなみに)
+ワンチャン|maybe; there's a chance (from "one chance")
+ガチ|for real; seriously; serious
+ガチ勢|ガチぜい|hardcore fans or players|gachi zei
+やばい|crazy; awesome; terrible (slang)
+エモい|nostalgic; moving; full of feels
+チルい|chill; relaxed
+しんどい|exhausting; too much (also: overwhelmingly cute)
+尊い|とうとい|precious; too perfect (about someone you adore)
+推し|おし|your fave (idol, character, member)
+推し活|おしかつ|supporting your fave (merch, concerts)
+推せる|おせる|stan-worthy; I'd support that
+沼|ぬま|an obsession you can't get out of (lit. swamp)
+神|かみ|amazing; god-tier
+優勝|ゆうしょう|the best; a total win (e.g. great food)
+しか勝たん|しかかたん|nothing beats it; the best (〜しか勝たん)|shika katan
+爆上がり|ばくあがり|skyrocketing (mood, hype)
+鬼|おに|super; extremely (as in 鬼かわいい)
+草|くさ|lol (internet slang)
+ワロタ|lol; I laughed (internet slang)
+ぴえん|boohoo; sad (cute)
+かわちい|cute (cutesy かわいい)
+すこ|like; love (cutesy 好き)
+きまず|awkward (short for 気まずい)
+ありよりのあり|more yes than no; pretty good|ari yori no ari
+なしよりのなし|more no than yes; not great|nashi yori no nashi
+あたおか|crazy (short for 頭がおかしい)
+陽キャ|ようキャ|outgoing person; extrovert|youkya
+陰キャ|いんキャ|introvert; quiet loner type|inkya
+パリピ|party person
+リア充|リアじゅう|someone with a happy real life (often dating)|riajuu
+ぼっち|loner; on your own
+イツメン|usual crew (short for いつものメンバー)
+ズッ友|ずっとも|friends forever|zuttomo
+フッ軽|ふっかる|always up for plans|fukkaru
+ノリ|vibe; going along with the mood
+彼ピ|かれピ|boyfriend (cute)|karepi
+好きピ|すきピ|crush; the person you like|sukipi
+キュンです|that gives me butterflies|kyun desu
+蛙化現象|かえるかげんしょう|suddenly getting the ick for someone
+匂わせ|においわせ|hinting (at a secret relationship) on social media
+映え|ばえ|photogenic; Instagrammable
+盛れる|もれる|to look good (in a photo)
+ビジュ|looks; appearance (from "visual")
+バズる|to go viral
+ググる|to google
+ディスる|to diss
+ネタバレ|spoiler
+にわか|casual fan; bandwagoner
+ドタキャン|last-minute cancellation
+既読スルー|きどくスルー|leaving someone on read|kidoku suruu
+未読無視|みどくむし|ignoring a message without opening it
+秒で|びょうで|in a second; instantly|byou de
+ガン見|ガンみ|staring hard|ganmi
+メンブレ|feeling crushed (from "mental break")
+病む|やむ|to feel down (slang)
+詰んだ|つんだ|it's over; I'm screwed
+だるい|what a drag; so tiring
+うざい|annoying
+きもい|gross; creepy
+タイパ|time efficiency (from "time performance")
+コスパ|value for money (from "cost performance")
+親ガチャ|おやガチャ|luck of the draw with your parents|oya gacha
+界隈|かいわい|scene; crowd; community (〜界隈)
+` },
     { id: 'c-polite', title: 'Polite & keigo', jp: '敬語', words: `
 敬語|けいご|polite language; honorifics
 ありがとうございます|thank you (polite)|arigatou gozaimasu
@@ -771,6 +848,16 @@ const CATEGORIES = (() => {
 ` },
   ];
 
+  // A word that is also in the tier lists shares its card, unless the category means something else by it
+  // (草 is "grass" in the tiers but "lol" as slang): then it gets its own card, shared by categories with that sense.
   const known = new Map(WORDS.map(w => [w.id, w]));
-  return LIST.map(c => ({ ...c, items: parseWordLines(c.words).map(w => known.get(w.id) || w) }));
+  const senseWords = m => new Set(m.toLowerCase().replace(/\(.*?\)/g, ' ').split(/[^a-z']+/).filter(x => x.length > 1));
+  const sameSense = (a, b) => { const A = senseWords(a); return [...senseWords(b)].some(x => A.has(x)); };
+  const pick = w => {
+    const k = known.get(w.id);
+    if (!k) return w;
+    if (sameSense(k.meaning, w.meaning)) return k;
+    return { ...w, id: w.id + '#' + [...senseWords(w.meaning)][0] };
+  };
+  return LIST.map(c => ({ ...c, items: parseWordLines(c.words).map(pick) }));
 })();
