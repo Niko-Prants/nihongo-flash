@@ -1,0 +1,18 @@
+Copyright (c) 2026 the author of Tanumoji. All rights reserved.
+
+This covers the code, design and texts written for Tanumoji. You may read them here, but not copy, change,
+publish or sell them without written permission.
+
+It does not cover the data and code from others in this repository, which keep their own licences:
+
+  data/dict/jmdict-2.txt, data/kanji-parts.js, the readings in data/kanji*.js, and the word meanings taken from
+  JMdict in data/words.js, data/categories.js and data/jlpt.js: EDRDG, CC BY-SA 4.0
+  data/strokes.json: KanjiVG, (c) Ulrich Apel, CC BY-SA 3.0
+  data/pitch.js: Kanjium, (c) Uros O., CC BY-SA 4.0
+  data/examples.json: partly Tatoeba, CC BY 2.0 FR, authors in data/sentence-credits.txt; the sentences in data/examples-hand.txt are our own
+  data/audio.js: file names of recordings by Kanji alive, CC BY 4.0
+  JLPT levels: Jonathan Waller's JLPT Resources, CC BY, by way of open-anki-jlpt-decks (MIT) and kanji-data (MIT)
+  lib/kanjicanvas/: Kanji Canvas, (c) Dominik Klein, MIT (see its LICENSE.txt)
+  fonts/: Nunito, (c) 2014 The Nunito Project Authors, SIL Open Font License 1.1 (see fonts/OFL.txt)
+
+licences.html has the full credits, links and licence texts.

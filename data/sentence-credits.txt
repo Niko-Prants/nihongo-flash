@@ -1,0 +1,7397 @@
+Who wrote the Tatoeba example sentences in Tanumoji (CC BY 2.0 FR, https://creativecommons.org/licenses/by/2.0/fr/).
+Each line: number of the Japanese sentence, its author, number of the English sentence, its author.
+To see a sentence, open https://tatoeba.org/en/sentences/show/ followed by its number. A dash: Tatoeba names no author or number.
+Changes: readings added above the kanji, and outdated spellings replaced with today's. Much of the English was put into more everyday words for this app, above all in the lines marked reworded.
+
+4711	bunbuku	1009345	AOCinJAPAN	reworded
+4735	bunbuku	1308	brauliobezerra
+74068	fcbond	329652	fcbond	reworded
+74071	fcbond	329649	fcbond
+74072	fcbond	329648	fcbond
+74073	fcbond	329646	fcbond
+74106	fcbond	329614	fcbond	reworded
+74130	fcbond	329590	fcbond	reworded
+74133	fcbond	329587	fcbond
+74135	fcbond	329585	fcbond
+74142	fcbond	329578	fcbond	reworded
+74148	fcbond	329573	fcbond
+74151	fcbond	329569	fcbond	reworded
+74154	fcbond	329566	fcbond
+74157	fcbond	329563	fcbond
+74160	fcbond	329560	fcbond
+74170	fcbond	329550	fcbond
+74182	fcbond	329538	fcbond	reworded
+74208	fcbond	329512	fcbond
+74283	fcbond	329437	fcbond	reworded
+74288	fcbond	329432	fcbond
+74335	fcbond	329385	fcbond
+74353	fcbond	329367	fcbond
+74412	fcbond	329308	fcbond
+74444	fcbond	329275	fcbond
+74524	fcbond	329195	fcbond
+74537	fcbond	329182	fcbond
+74538	fcbond	329181	fcbond	reworded
+74548	fcbond	329171	fcbond	reworded
+74550	fcbond	329169	fcbond
+74557	fcbond	329162	fcbond
+74601	fcbond	329119	fcbond
+74652	fcbond	329067	fcbond	reworded
+74711	fcbond	329008	fcbond	reworded
+74778	fcbond	328940	fcbond	reworded
+74790	fcbond	328929	fcbond
+74820	fcbond	328899	fcbond
+74854	fcbond	328865	fcbond	reworded
+74864	fcbond	328855	fcbond
+74881	fcbond	328838	fcbond
+74890	fcbond	328827	fcbond
+74897	fcbond	328823	fcbond	reworded
+74909	fcbond	328810	fcbond
+74914	fcbond	328805	fcbond
+74933	fcbond	328786	fcbond
+74961	fcbond	328758	fcbond	reworded
+74962	fcbond	328757	fcbond
+75059	fcbond	328660	fcbond
+75109	fcbond	328610	fcbond	reworded
+75152	fcbond	328567	fcbond
+75162	fcbond	328557	fcbond	reworded
+75236	fcbond	328483	fcbond	reworded
+75261	fcbond	328458	fcbond
+75338	fcbond	328381	fcbond
+75477	fcbond	328241	fcbond
+75589	bunbuku	328129	-
+75606	mookeee	328112	JimBreen	reworded
+75616	bunbuku	328102	-
+75625	mookeee	328093	sundown
+75640	bunbuku	328078	-	reworded
+75647	mookeee	328071	CC
+75660	mookeee	328058	-	reworded
+75664	bunbuku	328054	CK	reworded
+75702	mookeee	328016	-	reworded
+75751	wakatyann630	327967	buster_blu
+75754	mookeee	327964	CK
+75755	mookeee	327963	jakov
+75758	bunbuku	327960	sundown	reworded
+75769	mookeee	327949	CM	reworded
+75794	mookeee	327924	CK
+75797	mookeee	327921	CM	reworded
+75801	mookeee	327917	sundown
+75821	bunbuku	327897	-
+75834	bunbuku	327884	CM	reworded
+75850	mookeee	327868	-
+75867	mookeee	327851	CK
+75868	mookeee	327850	CK
+75872	mookeee	327846	-	reworded
+75876	wakatyann630	327842	-	reworded
+75893	mookeee	327825	-	reworded
+75903	mookeee	327815	AlanF_US	reworded
+75904	mookeee	327814	CM
+75956	wakatyann630	11878091	JimBreen
+75992	kamojun	327726	-	reworded
+76000	mookeee	327718	-	reworded
+76026	mookeee	327692	-
+76101	mookeee	327617	CK	reworded
+76109	mookeee	327609	CM
+76115	mookeee	327603	papabear	reworded
+76120	mookeee	327598	-	reworded
+76135	mookeee	327583	-
+76182	mookeee	327536	-	reworded
+76200	mookeee	327518	bmorsello	reworded
+76208	mookeee	327510	CM
+76235	mookeee	327483	CM	reworded
+76239	mookeee	327479	CK
+76274	mookeee	327446	-	reworded
+76285	-	327435	-
+76288	bunbuku	327432	-	reworded
+76325	-	327395	CK
+76342	mookeee	327378	papabear	reworded
+76427	bunbuku	327293	CK	reworded
+76444	-	327276	-	reworded
+76512	mookeee	327208	CM
+76531	-	327189	-	reworded
+76592	-	327128	CM
+76614	-	327106	-	reworded
+76615	-	327105	CM
+76664	mookeee	327056	-
+76672	-	327048	-	reworded
+76676	-	327044	sundown
+76720	mookeee	327000	AlanF_US	reworded
+76725	mookeee	57232	CK
+76740	mookeee	326980	-
+76770	small_snow	326950	-	reworded
+76789	-	326931	CP
+76790	-	326930	rul	reworded
+76795	mookeee	326925	-	reworded
+76804	-	326916	CK
+76843	small_snow	326877	-	reworded
+76852	mookeee	326868	CK
+76853	mookeee	326867	-
+76857	mookeee	326863	-	reworded
+76887	small_snow	326833	CM	reworded
+76893	-	326827	-
+76953	small_snow	326767	CN
+77078	arnab	326641	Dejo	reworded
+77080	KK_kaku_	326639	-	reworded
+77095	wat	326624	CM
+77101	arnab	326618	-	reworded
+77107	mookeee	326612	-
+77120	mookeee	326599	CM
+77211	mookeee	326508	CK
+77226	mookeee	326493	CK	reworded
+77231	mookeee	326488	CM
+77234	mookeee	2429736	CK
+77238	mookeee	326480	-
+77263	mookeee	64128	CK
+77349	arnab	326370	-	reworded
+77359	mookeee	326360	CK
+77363	arnab	4554341	CK
+77391	mookeee	326328	CK	reworded
+77398	mookeee	326321	CM
+77416	mookeee	326303	CM
+77421	mookeee	326298	rul	reworded
+77432	arnab	326287	-
+77434	mookeee	326285	-	reworded
+77454	mookeee	326265	CK
+77480	mookeee	326239	CM	reworded
+77501	arnab	326218	CK
+77536	mookeee	326183	CM	reworded
+77546	-	326173	-
+77572	mookeee	326146	CK
+77590	mookeee	326128	qdii
+77622	mookeee	326096	CK
+77629	bunbuku	326089	-	reworded
+77649	mookeee	326069	CK	reworded
+77664	mookeee	326054	CM
+77708	-	326010	-	reworded
+77736	KK_kaku_	325982	CS
+77740	mookeee	325977	CK
+77761	mookeee	325957	CK
+77794	-	325924	-	reworded
+77800	wat	325918	rul
+77816	wat	325902	CK	reworded
+77837	small_snow	45027	CM	reworded
+77901	mookeee	325817	CK
+77902	mookeee	325816	CK
+77903	mookeee	325815	CK
+77942	mookeee	325776	CC	reworded
+77953	mookeee	325764	CK	reworded
+77961	-	325757	CK	reworded
+77978	mookeee	325740	CM	reworded
+77979	mookeee	325739	-	reworded
+77990	mookeee	325728	CK
+78017	mookeee	325701	CK
+78039	mookeee	325679	CK
+78077	wat	325641	Liface
+78083	mookeee	325635	CM	reworded
+78086	mookeee	325632	CK	reworded
+78120	mookeee	325598	CM	reworded
+78145	mookeee	325573	CM	reworded
+78154	bunbuku	325564	CM
+78161	mookeee	325557	CM
+78197	mookeee	325521	shekitten	reworded
+78217	mookeee	325501	CM	reworded
+78218	mookeee	325500	CK	reworded
+78224	mookeee	325494	CK
+78256	mookeee	325461	CK
+78261	mookeee	325456	-
+78270	mookeee	325447	CM
+78276	mookeee	325441	CK
+78316	mookeee	325401	CC	reworded
+78401	-	1345494	CK	reworded
+78404	mookeee	325311	-
+78408	mookeee	325308	CK
+78419	mookeee	325297	CK
+78466	mookeee	325250	CM	reworded
+78468	mookeee	325248	CM	reworded
+78480	-	325236	rul	reworded
+78488	mookeee	325228	-
+78493	mookeee	325223	CK
+78508	mookeee	325208	-	reworded
+78511	mookeee	325205	CK
+78512	mookeee	325204	-	reworded
+78537	mookeee	325179	CM
+78688	bunbuku	325028	CK
+78728	bunbuku	324988	CK
+78755	KK_kaku_	1437083	CK
+78757	-	324959	CM
+78761	mookeee	324955	CM
+78766	mookeee	324950	CK	reworded
+78785	-	324931	-	reworded
+78791	-	324925	-	reworded
+78846	mookeee	324870	CM
+78863	-	324853	CK
+78865	mookeee	376424	saeb
+78903	mookeee	324813	CM	reworded
+78910	-	324806	-	reworded
+78930	-	324786	CK
+78975	-	324741	CK
+78997	-	324719	CM	reworded
+79003	small_snow	324713	CK
+79004	bunbuku	324712	CK	reworded
+79020	bunbuku	324697	CM	reworded
+79039	-	324678	CK
+79095	bunbuku	324622	CK	reworded
+79125	arnab	324592	CM
+79126	-	324591	-	reworded
+79151	-	324566	papabear	reworded
+79160	bunbuku	324557	CK
+79311	bunbuku	324406	CK
+79353	-	324364	CK	reworded
+79364	-	324353	-	reworded
+79396	-	324321	CM	reworded
+79438	mookeee	324279	-
+79445	small_snow	324272	CK
+79450	bunbuku	324267	CK
+79454	bunbuku	387576	Mouseneb
+79460	small_snow	4571675	AqQoyriq_1	reworded
+79466	-	324253	-	reworded
+79562	arnab	324156	-
+79563	-	324155	sezerpicak	reworded
+79571	-	324147	CK	reworded
+79574	bunbuku	324144	CK
+79578	-	324140	CM
+79595	-	324123	CK
+79596	-	324122	-
+79598	small_snow	324119	CM
+79604	small_snow	324112	CK
+79612	-	43577	orcrist	reworded
+79652	-	324066	CM	reworded
+79663	-	324055	CK	reworded
+79682	bunbuku	324036	sundown	reworded
+79695	-	324023	-
+79711	-	324006	Zifre
+79751	-	323966	CM
+79769	KK_kaku_	323948	CM	reworded
+79771	tommy__san	323946	-	reworded
+79887	bunbuku	323830	CK
+79894	-	323823	CK
+79900	tommy__san	323817	CM	reworded
+79901	tommy__san	323816	CK	reworded
+79917	bunbuku	323800	CK
+79919	-	323798	CM
+79949	-	323768	CK
+79972	bunbuku	323745	Zifre
+80025	-	323692	-	reworded
+80056	small_snow	323661	CK
+80087	-	323630	TracyPoff
+80111	-	323606	-	reworded
+80128	small_snow	323589	adjusting
+80144	-	323573	-	reworded
+80158	KK_kaku_	323559	CM
+80180	-	323537	al_ex_an_der	reworded
+80186	-	323531	CK	reworded
+80219	-	323498	CK	reworded
+80226	small_snow	323491	CM	reworded
+80663	-	323052	shekitten	reworded
+80727	bunbuku	322988	CK	reworded
+80761	bunbuku	322954	CK
+80804	-	322911	CN
+80817	Blanka_Meduzo	322897	CM	reworded
+80828	-	322887	CK	reworded
+80851	-	322864	-
+80875	tommy__san	322840	-
+80897	-	322817	CK	reworded
+80915	small_snow	322800	blay_paul	reworded
+80936	-	322779	-	reworded
+80947	-	322768	CM	reworded
+81012	wat	322703	CM
+81031	-	322684	CM	reworded
+81036	tommy_san	322678	CK
+81042	-	322673	CK
+81073	mookeee	322642	CK
+81080	-	322635	CM
+81081	-	322634	CM	reworded
+81088	KK_kaku_	322627	Dejo	reworded
+81134	-	322581	CK	reworded
+81159	-	322556	-	reworded
+81205	bunbuku	322510	CK
+81255	small_snow	322460	-	reworded
+81275	bunbuku	322440	-	reworded
+81308	-	322407	-	reworded
+81316	tommy__san	322399	CK	reworded
+81332	-	322383	CH
+81359	-	322356	CK	reworded
+81402	-	322313	CK
+81403	bunbuku	322312	CK
+81427	-	322288	CM	reworded
+81429	KK_kaku_	322286	Dejo	reworded
+81431	small_snow	322284	CM	reworded
+81443	-	322273	CK
+81445	-	322270	AlanF_US	reworded
+81448	bunbuku	322267	CK
+81457	-	282376	CK
+81572	-	322143	CM
+81574	-	322141	-	reworded
+81579	arnab	322136	CK
+81600	bunbuku	526658	kroko
+81648	KK_kaku_	322067	CM
+81665	mookeee	322050	-
+81673	-	322042	-
+81683	-	322032	CM	reworded
+81694	-	322021	-	reworded
+81705	small_snow	322010	-	reworded
+81706	bunbuku	322009	CK	reworded
+81997	-	256123	CK	reworded
+82121	mookeee	321594	-	reworded
+82174	-	321541	CM	reworded
+82180	-	321535	CN
+82204	-	321511	CK	reworded
+82253	bunbuku	321462	CM
+82262	mookeee	321454	CM
+82417	mookeee	321297	-	reworded
+82423	-	321292	CN
+82429	small_snow	1439806	CK
+82431	-	321284	CN
+82480	-	321236	-
+82493	-	321223	CK
+82496	-	321220	-	reworded
+82499	-	321216	CM	reworded
+82514	-	321202	-	reworded
+82519	-	321197	-	reworded
+82551	-	321165	sundown
+82568	-	321148	CK
+82602	-	321114	CM
+82635	small_snow	321080	Eldad
+82677	xtofu80	321039	Dejo
+82683	-	321033	-
+82700	-	321016	-	reworded
+82774	-	320942	CM
+82787	-	320929	CK
+82831	-	320885	CM
+82878	-	320838	-
+82904	-	320812	-	reworded
+82915	-	320801	-	reworded
+82934	bunbuku	320781	CK	reworded
+82946	-	320770	-	reworded
+82968	mookeee	320748	sundown
+82995	-	320721	CK
+83037	small_snow	320679	CK
+83076	-	320640	-
+83108	-	320608	-
+83114	-	320602	-	reworded
+83122	-	320594	-
+83138	-	320578	-
+83167	-	320549	-
+83194	-	320522	CK	reworded
+83236	-	320480	-	reworded
+83239	-	320477	CK
+83254	-	320462	Vortarulo
+83300	-	320416	CM	reworded
+83338	small_snow	320377	CM	reworded
+83339	-	320378	-	reworded
+83383	-	320333	-
+83398	-	320318	Lumi	reworded
+83401	mookeee	320315	CM	reworded
+83437	-	320279	-	reworded
+83457	-	320259	CK
+83460	KK_kaku_	320256	-	reworded
+83479	KK_kaku_	320237	CM	reworded
+83481	-	320235	CK
+83484	mookeee	320232	CK	reworded
+83505	-	320211	CK	reworded
+83509	-	320207	CK
+83567	bunbuku	320149	-	reworded
+83576	arnab	320140	CK
+83581	-	320135	gone2bacolod
+83583	bunbuku	320133	CK
+83605	-	320110	CM	reworded
+83609	-	320107	U2FS
+83688	stephenmk	33795	CK
+83697	mookeee	320019	-
+83736	bunbuku	319980	CK	reworded
+83740	mookeee	319976	CK
+83744	-	319972	-	reworded
+83764	KK_kaku_	67411	CK
+83769	-	319947	CK	reworded
+83788	-	319928	CM	reworded
+83791	-	319925	CK	reworded
+83810	wat	1439931	CK
+83836	-	319880	CM
+83848	-	319868	CK
+83850	-	319866	CK	reworded
+83852	-	319864	CM
+83869	bunbuku	319847	-	reworded
+83870	small_snow	319846	CM	reworded
+83922	-	319794	CM
+83978	-	319738	-	reworded
+83997	-	319719	CM	reworded
+83999	-	319717	-	reworded
+84020	-	319695	CK
+84029	bunbuku	319687	CK
+84031	-	319685	CH
+84041	tommy_san	319673	CM
+84045	-	319671	-
+84052	mookeee	319663	CK
+84066	tommy_san	319649	CM	reworded
+84125	-	319589	-
+84144	tommy_san	319571	CM	reworded
+84176	-	319539	-
+84185	-	319530	-	reworded
+84189	bunbuku	319526	shekitten
+84196	-	319519	CK
+84209	mookeee	319506	CM	reworded
+84222	-	319493	CM	reworded
+84255	-	319460	CM
+84263	small_snow	319452	CK	reworded
+84269	-	319446	CM	reworded
+84286	-	319429	-	reworded
+84393	-	319322	CK	reworded
+84424	-	319291	-	reworded
+84429	-	319286	CK
+84444	KK_kaku_	319271	-
+84466	-	319249	AlanF_US
+84491	-	319224	-	reworded
+84497	-	319218	-	reworded
+84507	-	319208	CN
+84523	-	319192	CK
+84553	-	319162	CK
+84568	small_snow	10330703	CK
+84579	-	10330878	JimBreen
+84605	bunbuku	319109	CK
+84624	-	319090	CK	reworded
+84738	bunbuku	318976	CK
+84744	-	318970	CM	reworded
+84834	Scott	318880	Scott	reworded
+84850	bunbuku	318864	furagwa
+84866	-	318848	Hellerick
+84903	small_snow	38822	AlanF_US	reworded
+84910	bunbuku	318803	CK
+84913	-	318800	shekitten
+84917	-	318796	-	reworded
+84920	-	3053563	altusi
+84930	small_snow	318783	CM
+84955	small_snow	318758	CK	reworded
+84965	-	318748	CK	reworded
+84983	-	318730	Zifre	reworded
+85030	KK_kaku_	318684	-	reworded
+85056	small_snow	318657	pip	reworded
+85071	-	318642	CK	reworded
+85097	-	318616	-	reworded
+85112	small_snow	318601	CM	reworded
+85157	-	318556	CK
+85167	-	318524	CK	reworded
+85237	-	318476	Swift
+85254	-	318459	-	reworded
+85276	-	318437	-	reworded
+85393	-	318320	-	reworded
+85398	-	318315	CK	reworded
+85453	-	318260	AlanF_US
+85518	small_snow	35123	Jesse
+85523	-	318190	CN
+85578	mookeee	318135	CK
+85615	-	318099	-	reworded
+85630	-	318084	CK	reworded
+85643	-	318070	CK
+85665	-	318048	CN
+85717	-	317996	-	reworded
+85726	-	317988	CM	reworded
+85745	-	317968	CK	reworded
+85759	-	317954	-
+85776	-	317937	-	reworded
+85788	-	317925	CK
+85820	-	317892	CM
+85835	tommy__san	317877	CM	reworded
+85857	bunbuku	317854	CK
+85859	-	317852	Eldad	reworded
+85965	-	317746	Lumi
+85996	-	317715	CK
+86002	-	317709	Dejo	reworded
+86049	-	317662	CM
+86125	-	317586	CK	reworded
+86165	-	317546	CM	reworded
+86188	-	317523	CM	reworded
+86198	-	317513	Jesse	reworded
+86201	-	317510	CK
+86210	-	317501	-	reworded
+86236	bunbuku	317474	CK
+86286	arnab	389526	blay_paul	reworded
+86307	bunbuku	317404	CK
+86314	-	317397	CK
+86369	-	317342	-	reworded
+86417	-	317294	CK
+86419	-	304438	CK	reworded
+86465	bunbuku	317246	-	reworded
+86540	-	317172	CM	reworded
+86542	-	317170	sundown	reworded
+86574	bunbuku	317137	-	reworded
+86586	-	317124	Dejo	reworded
+86597	-	317114	-
+86606	-	317105	AlanF_US	reworded
+86635	small_snow	412845	lunatic
+86681	bunbuku	317030	-	reworded
+86683	mookeee	317029	CM
+86720	-	316991	CC
+86724	-	316987	-	reworded
+86729	bunbuku	316983	CK
+86737	-	316973	CM	reworded
+86796	-	316914	CH	reworded
+86810	-	316900	CK
+86839	bunbuku	316871	CK
+86874	-	316836	Swift	reworded
+86876	-	314724	CK
+86878	bunbuku	316832	CK
+86924	-	316786	CK	reworded
+86942	-	316769	aandrusiak	reworded
+87135	-	316573	-	reworded
+87141	bunbuku	316567	CK
+87160	-	316548	CK	reworded
+87161	-	316547	-	reworded
+87170	-	309645	-	reworded
+87192	-	316516	CK	reworded
+87211	bunbuku	316498	AlanF_US	reworded
+87267	-	316359	CM	reworded
+87289	-	316419	sundown	reworded
+87290	thuha0812	316417	CK
+87302	-	316406	CM
+87392	-	316316	CM	reworded
+87411	-	316297	AlanF_US	reworded
+87512	-	316196	CK
+87524	-	316184	CK
+87525	-	312421	-	reworded
+87548	-	316160	CK
+87550	-	316158	espamatics	reworded
+87575	-	316133	CM
+87579	-	316130	-
+87592	-	316116	CK
+87596	-	316112	CK
+87606	small_snow	316102	CM
+87613	bunbuku	316095	CK
+87622	-	316086	CK
+87647	-	316061	CK	reworded
+87656	-	313281	sundown	reworded
+87677	-	316031	CK	reworded
+87733	-	315974	CK
+87735	-	315971	CK
+87763	bunbuku	315944	CM
+87787	-	315354	CM	reworded
+87795	-	315912	CK	reworded
+87819	-	315888	CK
+87827	bunbuku	315880	-	reworded
+87835	-	315872	CM
+87884	bunbuku	315822	CK	reworded
+87914	-	315793	sundown
+87923	-	315784	mamat	reworded
+87930	mookeee	315777	CM	reworded
+87931	-	315778	-	reworded
+87937	bunbuku	315770	CK	reworded
+87939	-	315768	mamat
+87960	-	315747	mamat
+88021	-	315686	CK	reworded
+88101	-	313647	CK
+88148	bunbuku	315559	CM	reworded
+88153	-	315554	CK
+88159	bunbuku	315548	CK	reworded
+88166	-	315541	CM	reworded
+88212	-	315495	CK	reworded
+88227	-	315480	CK
+88233	-	315475	-	reworded
+88276	bunbuku	462402	lukaszpp
+88278	-	315432	CK
+88279	-	315428	CK
+88280	-	315427	CK
+88287	Kaede	315420	CK
+88302	-	315405	shekitten
+88306	bunbuku	315401	CK
+88341	-	315366	CK	reworded
+88447	-	315260	CM
+88457	-	315250	CM	reworded
+88480	bunbuku	315224	Luornu	reworded
+88487	-	315220	CM	reworded
+88531	bunbuku	315176	CN
+88537	bunbuku	315170	CK
+88548	-	315159	CK
+88562	bunbuku	315145	CK
+88580	-	315127	CK
+88590	bunbuku	315117	CK	reworded
+88601	-	315106	-	reworded
+88629	bunbuku	315078	-	reworded
+88632	-	315075	-	reworded
+88663	-	315044	CK
+88693	-	315013	-	reworded
+88696	-	315011	-	reworded
+88714	-	314993	-	reworded
+88715	bunbuku	314992	-
+88740	-	314967	CM
+88806	-	314901	CK
+88816	mookeee	314891	CK
+88844	-	314863	CK	reworded
+88911	-	314795	CM	reworded
+89037	-	314670	AlanF_US	reworded
+89038	-	314669	-
+89058	-	314649	CM	reworded
+89062	-	314645	CK
+89080	-	314626	CK	reworded
+89148	-	314558	CK	reworded
+89198	-	314508	CK	reworded
+89224	bunbuku	314481	Swift	reworded
+89241	-	314465	CK
+89308	-	314398	sundown	reworded
+89329	-	314381	-	reworded
+89401	-	314310	-
+89432	-	314279	CM	reworded
+89466	-	314245	CK	reworded
+89499	-	314214	CK
+89695	-	314020	-	reworded
+89703	-	314012	shekitten
+89718	-	313997	CK
+89720	-	313995	CK	reworded
+89813	-	313902	CM	reworded
+89835	-	313880	CM
+89842	-	313873	CK	reworded
+89851	mookeee	313864	CK
+89872	-	313843	CM
+89912	-	313803	-	reworded
+89957	small_snow	313758	-	reworded
+89958	-	313757	-	reworded
+89961	-	313754	-	reworded
+89996	-	313719	-	reworded
+90013	-	313701	CM	reworded
+90036	small_snow	313678	CK
+90038	-	313676	CK	reworded
+90067	-	313647	CK
+90069	-	313645	CK	reworded
+90094	-	313620	CK
+90104	-	313610	-	reworded
+90119	-	313595	CK
+90169	-	313545	-
+90192	-	311668	CK
+90216	-	313498	CK	reworded
+90244	-	313470	CK	reworded
+90264	small_snow	313450	CK
+90334	-	313380	-	reworded
+90384	-	313329	-	reworded
+90432	-	313281	sundown	reworded
+90450	-	313263	CM
+90452	-	313261	rul	reworded
+90482	-	313231	CK	reworded
+90492	-	313221	CM
+90496	-	313217	-
+90530	-	313182	CM
+90550	-	313162	-	reworded
+90566	-	313146	CK	reworded
+90569	small_snow	313143	nickyeow
+90579	-	313134	-	reworded
+90588	-	313124	CK	reworded
+90670	bunbuku	313042	shekitten	reworded
+90689	-	313023	CM	reworded
+90766	-	312945	-	reworded
+90770	mookeee	312942	CC	reworded
+90775	-	312937	sundown
+90795	-	312917	CK
+90801	bunbuku	312911	CK
+90802	-	312910	CK
+90803	small_snow	312909	CK
+90819	-	312893	CM
+90861	-	312853	CK	reworded
+90945	-	312769	blay_paul	reworded
+90986	-	312728	CK
+91039	-	312675	CK
+91100	-	312614	-
+91113	-	312601	mamat
+91170	-	312544	CM
+91224	bunbuku	312490	CK	reworded
+91284	-	312430	-	reworded
+91340	-	312374	-	reworded
+91351	-	312363	CM	reworded
+91355	-	312359	-	reworded
+91358	-	312356	CK	reworded
+91361	-	312353	CK	reworded
+91384	-	312329	CK
+91423	-	312290	CK
+91425	-	312165	adjusting
+91429	-	312284	Zifre	reworded
+91457	-	312256	sundown
+91537	small_snow	312176	CH
+91541	bunbuku	312172	CK
+91553	-	312160	CS
+91559	-	312154	CM	reworded
+91567	small_snow	312146	CK
+91583	tommy__san	312130	CK
+91607	bunbuku	312106	CK	reworded
+91658	-	312054	-
+91684	-	312028	-	reworded
+91750	KK_kaku_	311962	CK
+91815	bunbuku	311897	CK
+92025	-	311686	CM	reworded
+92059	-	311651	CK
+92076	-	311635	-	reworded
+92112	mookeee	311599	CK	reworded
+92185	-	311526	sundown
+92187	-	311511	CK	reworded
+92197	-	311514	-
+92228	-	311483	CK
+92239	mookeee	311472	CK
+92314	-	311397	CK
+92335	-	311376	CM	reworded
+92348	bunbuku	311363	CK	reworded
+92400	-	311311	CK	reworded
+92426	-	311285	CK
+92480	-	311231	-	reworded
+92481	bunbuku	311230	-	reworded
+92485	small_snow	311226	CK
+92492	-	311219	CK
+92605	-	311105	CK
+92630	-	311079	-	reworded
+92651	bunbuku	311058	CK
+92687	-	308149	-	reworded
+92694	bunbuku	311015	CK
+92709	-	311000	-	reworded
+92820	small_snow	52128	CK
+92824	-	310886	Lurid	reworded
+92833	bunbuku	310876	CS
+92902	-	388301	CK
+92906	Christophe	310803	CK
+92952	-	310757	CK
+92957	-	310752	CK
+92969	mookeee	413001	blay_paul
+92974	-	310735	Swift
+92995	-	310714	CK
+93016	small_snow	310693	CK
+93024	-	310685	CK
+93030	bunbuku	310679	CK	reworded
+93098	-	310611	CK
+93104	-	310605	sundown	reworded
+93219	small_snow	310489	Luornu	reworded
+93286	-	310422	totsubo
+93299	-	310409	CS
+93302	-	310406	-	reworded
+93353	-	310355	CK	reworded
+93375	-	310333	-	reworded
+93417	-	310291	-
+93529	wakatyann630	310178	CK
+93728	KK_kaku_	309979	CK
+93768	small_snow	309939	CK
+93804	mookeee	309902	CK	reworded
+93891	-	309816	-	reworded
+93892	-	309815	-	reworded
+93933	-	309774	shekitten	reworded
+93947	-	309759	CM
+93980	small_snow	309015	-
+93983	-	309723	CM
+94005	-	309701	CK
+94028	-	309678	AlanF_US	reworded
+94029	-	309677	-	reworded
+94034	-	309672	-	reworded
+94111	-	309594	CK
+94150	-	309555	shekitten	reworded
+94157	-	309548	-
+94158	-	309547	pip	reworded
+94182	-	309523	-	reworded
+94191	-	309514	-
+94213	-	309492	CM
+94238	-	309467	CM
+94288	-	309418	CM	reworded
+94359	-	309347	CK
+94377	-	309329	CM	reworded
+94402	-	309304	-	reworded
+94409	-	309297	CK	reworded
+94520	-	309186	CM
+94524	-	309182	CK	reworded
+94562	bunbuku	309144	CM
+94568	-	309138	CK
+94578	KK_kaku_	309128	-	reworded
+94660	small_snow	309046	-	reworded
+94676	pierrephi	309031	sundown
+94682	-	309024	sundown
+94683	-	309023	-	reworded
+94734	-	308972	CK
+94787	-	308919	CM	reworded
+94788	-	308918	CM
+94798	-	308908	CK	reworded
+94892	-	308815	CK
+94936	-	308771	CK	reworded
+94969	-	308738	CK
+94991	-	308716	CK	reworded
+95000	-	308706	CK	reworded
+95128	small_snow	308578	CK
+95145	bunbuku	308560	CM
+95282	KK_kaku_	308424	sundown	reworded
+95418	-	308287	shekitten
+95544	-	308161	CM	reworded
+95691	bunbuku	308015	-	reworded
+95769	-	307936	shekitten	reworded
+95969	-	307736	CK
+96015	-	307690	CK	reworded
+96048	KK_kaku_	307657	-	reworded
+96119	-	307586	CK
+96141	-	307564	CK
+96167	-	307538	CM	reworded
+96170	-	307535	CM	reworded
+96252	-	307453	CM	reworded
+96257	-	307448	CK
+96272	-	307433	CK
+96274	-	307431	CK
+96306	-	307399	-	reworded
+96313	-	307392	CM
+96328	-	307376	CM
+96357	-	307348	-	reworded
+96360	-	307345	CK
+96413	-	307292	CM	reworded
+96430	tommy__san	307275	-
+96456	-	307250	-	reworded
+96459	-	307246	CK	reworded
+96491	-	307214	CK
+96505	-	307200	CK
+96527	-	307177	CK
+96530	-	307175	sundown	reworded
+96611	-	307094	rul	reworded
+96612	-	307093	-	reworded
+96617	-	307088	CK
+96648	-	307057	autuno
+96662	-	307043	-
+96670	-	307035	-
+96675	mookeee	307030	-
+96708	-	306996	CM	reworded
+96717	bunbuku	306987	CK	reworded
+96724	-	306980	-	reworded
+96758	-	3013895	AlanF_US	reworded
+96806	-	306898	CK
+96815	-	306889	-	reworded
+96819	bunbuku	306885	CK
+96852	-	306852	CK
+96857	-	306847	CM	reworded
+96933	bunbuku	306771	CK	reworded
+96945	-	306759	-	reworded
+96955	bunbuku	306749	jmdesp	reworded
+96965	-	306739	CM	reworded
+97010	-	306694	-
+97039	-	306665	CK
+97045	bunbuku	306659	CK	reworded
+97082	bunbuku	306622	CK	reworded
+97090	mookeee	12321720	JimBreen	reworded
+97107	bunbuku	306597	CM	reworded
+97123	mookeee	306581	CK
+97150	-	306553	-
+97151	-	306552	-
+97155	-	306548	CM	reworded
+97166	bunbuku	306537	-
+97218	-	306484	CM
+97224	-	306478	CM	reworded
+97238	-	306464	shekitten	reworded
+97239	-	306463	CK
+97256	-	306446	-	reworded
+97278	-	306343	qdii	reworded
+97288	-	306414	CK
+97289	-	306413	CK	reworded
+97300	-	306402	CK	reworded
+97327	-	306375	CK
+97342	-	306360	CK	reworded
+97355	bunbuku	306347	CM	reworded
+97372	-	295040	-	reworded
+97374	-	306328	CK
+97394	-	306308	CK	reworded
+97404	-	306298	-	reworded
+97408	-	306293	CK	reworded
+97415	-	306287	CK
+97419	-	306283	CK	reworded
+97453	tommy__san	306249	CK
+97461	bunbuku	306241	CM	reworded
+97495	-	305456	-	reworded
+97496	-	306206	CK
+97507	arnab	306195	CM	reworded
+97530	arnab	306172	CK
+97535	-	306167	CC	reworded
+97548	-	306153	CK
+97675	-	306029	-	reworded
+97688	-	306016	CK
+97725	-	305980	CK
+97770	-	305934	-
+97792	-	305911	CM	reworded
+97793	-	305911	CM	reworded
+97859	-	305845	CK	reworded
+97889	-	305815	-	reworded
+97895	-	305809	mamat
+97904	-	305800	CK	reworded
+97909	-	305794	CK	reworded
+97973	-	305730	-	reworded
+97997	bunbuku	305706	CK	reworded
+98003	-	305700	-	reworded
+98043	-	305659	CK	reworded
+98045	-	305657	CN
+98080	-	305622	CK
+98198	-	305504	-	reworded
+98247	small_snow	305455	CK
+98364	-	305338	-	reworded
+98403	-	305299	Dejo	reworded
+98448	-	305254	-	reworded
+98459	-	305243	-	reworded
+98472	-	305230	-	reworded
+98473	-	305229	CK	reworded
+98498	-	305203	-	reworded
+98520	-	305181	CK
+98534	-	305166	CM	reworded
+98553	-	305147	CM
+98559	-	305141	CM	reworded
+98603	mookeee	305097	CK
+98627	-	305073	CK
+98657	-	305043	Jesse	reworded
+98814	-	304886	Jesse
+98840	bunbuku	304860	CK
+98847	bunbuku	304853	CK
+98861	-	304839	-	reworded
+98877	-	304823	CK
+98905	small_snow	304795	CK
+98937	-	304763	sundown
+98939	-	304761	-	reworded
+98957	-	304743	CM	reworded
+98959	tommy__san	304741	CK	reworded
+98984	small_snow	304716	adjusting
+99011	-	304689	CM
+99021	-	304679	CS	reworded
+99031	-	304668	Zifre	reworded
+99050	-	304649	CK
+99083	-	304617	-
+99103	-	304596	-	reworded
+99111	small_snow	304588	-	reworded
+99125	-	304574	CN
+99167	-	304532	CH	reworded
+99180	-	304519	-	reworded
+99212	tommy__san	304487	CM	reworded
+99269	-	295473	CK
+99284	-	304415	-	reworded
+99298	bunbuku	304401	CK	reworded
+99309	-	304390	-	reworded
+99312	-	304387	-	reworded
+99319	bunbuku	304380	CK
+99329	-	304369	CK
+99334	-	304364	-	reworded
+99340	-	304357	-	reworded
+99351	-	304347	CK	reworded
+99412	bunbuku	304286	-
+99418	-	304280	CK	reworded
+99473	-	304225	bluepie88	reworded
+99490	mookeee	304208	CK
+99491	-	304207	al_ex_an_der	reworded
+99500	bunbuku	304198	CK
+99540	-	304158	-	reworded
+99543	-	304153	CK
+99635	-	304062	CK	reworded
+99660	bunbuku	304037	CM	reworded
+99681	-	304016	AlanF_US	reworded
+99682	-	304015	-	reworded
+99739	-	303958	shekitten	reworded
+99748	-	303949	CK
+99767	-	303930	CK
+99770	bunbuku	303927	CN
+99824	KK_kaku_	10460194	JimBreen
+99883	-	303814	CK	reworded
+99911	bunbuku	303786	CK
+99922	-	303775	xtofu80	reworded
+99961	-	298192	CK
+99977	-	303720	-	reworded
+99988	-	303709	-
+100012	bunbuku	303685	CK	reworded
+100015	-	303682	CK
+100040	-	303657	CK	reworded
+100041	-	303656	CK
+100047	-	1902442	blay_paul	reworded
+100053	-	303644	-	reworded
+100061	-	303636	CK	reworded
+100063	-	303634	-
+100072	bunbuku	303625	CK	reworded
+100083	bunbuku	303614	sundown	reworded
+100093	-	303604	shekitten	reworded
+100102	mookeee	303595	CM
+100107	-	303590	CK	reworded
+100128	-	303569	CH	reworded
+100145	-	303552	CK
+100148	-	303549	CK	reworded
+100151	bunbuku	303544	CK
+100157	bunbuku	303540	CM	reworded
+100166	-	303531	CK
+100169	small_snow	303528	CK
+100170	-	303527	-	reworded
+100173	bunbuku	303524	CK	reworded
+100176	-	303520	CK	reworded
+100177	-	303521	CK	reworded
+100178	bunbuku	303519	CK
+100221	-	303476	CK
+100222	-	303475	-	reworded
+100225	Blanka_Meduzo	303472	CM
+100229	-	303468	-	reworded
+100232	-	303465	CK
+100250	-	303447	-	reworded
+100254	-	303443	-	reworded
+100264	bunbuku	303433	CK
+100274	-	303423	Zifre	reworded
+100303	bunbuku	303394	CK
+100332	-	303365	CH
+100346	-	303351	CK
+100361	-	303337	-	reworded
+100384	-	303314	-	reworded
+100397	-	303301	CM	reworded
+100405	-	303293	CK	reworded
+100444	-	303254	CM	reworded
+100453	small_snow	303245	-	reworded
+100530	-	303167	-	reworded
+100635	-	303063	Dejo	reworded
+100734	-	302963	CK	reworded
+100737	bunbuku	302961	CK
+100792	-	302905	CM	reworded
+100793	-	302904	-
+100804	-	2392973	fenfang557
+100810	-	302887	-	reworded
+100818	-	302879	-
+100824	bunbuku	302873	CK	reworded
+100843	-	302854	-
+100845	-	302852	CM	reworded
+100880	-	302817	-	reworded
+100924	-	302773	-	reworded
+100935	-	302762	rul
+100939	-	302758	CM	reworded
+100977	-	302720	CK
+100987	-	302710	-	reworded
+101007	-	302689	papabear	reworded
+101137	-	302559	mattlb92	reworded
+101186	-	302510	-	reworded
+101220	-	302476	mattlb92
+101230	-	302466	mattlb92	reworded
+101252	-	302444	CK	reworded
+101263	-	302433	CK
+101286	bunbuku	302410	CM
+101297	-	302399	CK	reworded
+101321	-	302375	sundown
+101326	-	302370	-	reworded
+101330	-	302366	AlanF_US	reworded
+101333	-	302364	rul	reworded
+101338	bunbuku	302358	CK
+101354	-	302342	-	reworded
+101365	-	302331	-
+101399	-	302297	CK
+101402	-	302294	CK	reworded
+101413	-	302283	CK	reworded
+101435	-	302260	CK	reworded
+101464	-	302231	CM
+101495	-	302200	CK
+101552	-	302142	CK
+101557	-	302137	CK
+101609	-	302084	CM	reworded
+101617	-	302076	CK
+101623	-	302070	-	reworded
+101624	bunbuku	302069	CK
+101626	bunbuku	302067	CK
+101628	-	302065	rul	reworded
+101645	-	302048	-
+101651	-	302042	CK
+101659	mookeee	302034	-	reworded
+101685	bunbuku	302008	CK
+101708	bunbuku	301984	CK	reworded
+101720	-	301972	CK
+101725	-	301968	CK
+101765	small_snow	301928	CK
+101777	bunbuku	301916	CK
+101806	-	301887	CK	reworded
+101824	-	301869	CM	reworded
+101850	-	301843	CM
+101854	-	301839	-	reworded
+101870	-	301823	-	reworded
+101915	tommy__san	301778	-
+101917	bunbuku	485111	Scott
+101935	mookeee	301758	CK
+101941	-	301752	CK
+101942	bunbuku	295588	CK
+101956	-	301738	CM	reworded
+101960	-	301733	CM
+101988	bunbuku	301706	CK
+102020	-	301674	-	reworded
+102044	-	301650	-
+102067	small_snow	301626	CK
+102097	-	301597	Hellerick
+102118	-	301576	-	reworded
+102120	bunbuku	301574	CK
+102136	-	301558	CK
+102149	-	301545	-	reworded
+102152	-	301542	sundown
+102177	-	301517	-	reworded
+102179	mookeee	301515	CK
+102197	bunbuku	301497	CK
+102237	-	301457	-	reworded
+102248	mookeee	296030	CM	reworded
+102264	-	301430	-	reworded
+102278	-	301416	CK
+102334	-	301360	-	reworded
+102360	-	301334	CS	reworded
+102365	bunbuku	301329	CK
+102372	-	301322	Dejo	reworded
+102375	-	301319	CK
+102378	mookeee	301316	-	reworded
+102396	-	301298	CM
+102402	bunbuku	301292	-	reworded
+102407	bunbuku	301287	CK	reworded
+102421	-	301273	CK
+102427	-	301267	CK	reworded
+102433	-	301261	CK
+102462	bunbuku	301232	CK
+102465	-	301229	CK
+102479	-	301215	CK
+102507	-	301187	araneo	reworded
+102514	-	301180	-	reworded
+102525	bunbuku	301169	CK
+102540	-	293499	CK
+102554	-	301140	CM
+102560	-	68098	CM	reworded
+102563	-	301131	-	reworded
+102577	-	301116	CK
+102591	-	301103	CM
+102596	-	301098	CK
+102606	bunbuku	301088	CC	reworded
+102612	-	301082	-	reworded
+102717	-	300977	-	reworded
+102719	bunbuku	300975	CK	reworded
+102761	-	300933	CM
+102795	mookeee	300899	CK
+102808	-	300886	CK
+102812	-	300882	-	reworded
+102820	bunbuku	453409	saasmath
+102842	-	300852	sundown	reworded
+102865	bunbuku	300829	CK
+102891	bunbuku	300803	CK
+102903	bunbuku	300791	CK
+102907	-	300787	CK	reworded
+102926	-	300768	CK
+102929	-	300765	CK
+102942	-	300752	-	reworded
+102952	-	300742	-
+102972	-	300721	-	reworded
+102977	-	300717	CM	reworded
+102979	-	300715	Eldad
+103006	-	300687	CM
+103019	bunbuku	300674	CK
+103023	bunbuku	300670	CK
+103024	-	300669	-	reworded
+103057	-	300636	-	reworded
+103157	-	300536	CM
+103158	-	300534	CK
+103174	-	300519	-	reworded
+103175	-	300518	CK
+103194	-	300499	-	reworded
+103201	-	300492	-	reworded
+103205	small_snow	300488	CM	reworded
+103214	KK_kaku_	300479	CK	reworded
+103260	-	300433	CK
+103320	bunbuku	286060	CK
+103347	small_snow	300346	CM
+103395	-	300299	-	reworded
+103411	KK_kaku_	300282	-	reworded
+103422	-	300271	-	reworded
+103432	-	300261	Dejo	reworded
+103454	Kaede	300239	-
+103455	-	270991	-	reworded
+103462	-	300231	-
+103520	-	300173	CM	reworded
+103555	-	300138	CK	reworded
+103567	-	300126	-	reworded
+103576	-	300117	CK
+103577	-	300116	CK	reworded
+103603	-	300090	CS	reworded
+103606	-	300087	shekitten	reworded
+103613	-	300081	CK	reworded
+103617	-	300076	-	reworded
+103621	-	300072	CK	reworded
+103738	bunbuku	269482	CK
+103744	bunbuku	299949	CK
+103762	bunbuku	299930	CK
+103775	mookeee	299919	AlanF_US	reworded
+103776	-	299917	-	reworded
+103784	mookeee	299909	CK
+103795	-	299897	CK
+103803	-	299889	-	reworded
+103806	-	299886	-	reworded
+103837	-	299855	CK
+103849	-	299842	CM	reworded
+103850	-	299843	CK
+103855	-	299837	-	reworded
+103894	-	299798	sundown	reworded
+103939	bunbuku	299753	CK
+103952	bunbuku	299740	CM	reworded
+103970	-	299722	sundown	reworded
+103971	mookeee	299721	CK	reworded
+103983	-	299709	CK	reworded
+103995	bunbuku	289807	CK
+104037	-	299656	-	reworded
+104045	bunbuku	299646	CK
+104093	-	299599	CK
+104096	-	299596	CK
+104137	-	299554	sundown	reworded
+104147	-	299544	-
+104178	-	299513	-	reworded
+104181	-	299510	CK
+104185	-	299506	CK
+104218	mookeee	299473	CM
+104225	-	299466	CK	reworded
+104232	-	299459	CK
+104239	bunbuku	299444	CK
+104241	Kaede	299450	CK
+104246	mookeee	299445	CM	reworded
+104253	-	299438	CK
+104304	-	299387	CK
+104331	-	299360	CK
+104334	bunbuku	299357	CK
+104335	-	299356	CK
+104346	-	299345	-	reworded
+104362	-	299329	CK	reworded
+104369	bunbuku	299322	CM	reworded
+104382	-	299309	CK
+104385	-	299306	CK
+104386	bunbuku	291730	CK
+104413	-	299278	CK
+104415	-	299276	CM	reworded
+104421	-	299270	CK	reworded
+104435	-	299256	Jesse	reworded
+104439	-	299252	-	reworded
+104440	-	299250	-
+104441	mookeee	299251	CK	reworded
+104454	bunbuku	299237	CK
+104457	-	299234	-
+104458	-	299233	CK
+104468	-	299223	CK
+104471	-	299220	CM
+104473	-	299218	CK
+104483	-	299208	-
+104487	bunbuku	299203	mamat
+104517	-	299174	-
+104609	xtofu80	299080	CM
+104630	-	299060	CK	reworded
+104632	tommy_san	299058	CK
+104666	-	299024	CK
+104686	mookeee	299004	CM
+104687	-	299003	shekitten	reworded
+104693	-	298997	-	reworded
+104696	-	298994	CK	reworded
+104711	-	298979	CK
+104766	-	298924	CK	reworded
+104792	-	298898	-	reworded
+104815	-	288183	-	reworded
+104824	-	298866	-
+104869	-	298821	CH
+104882	-	298807	CK
+104904	small_snow	298785	CK
+104927	-	298762	CM	reworded
+104941	-	298748	CK	reworded
+104972	Ianagisacos	298717	-
+105053	-	298636	CK	reworded
+105098	-	298591	-
+105125	-	298563	CK	reworded
+105179	-	298510	Jesse	reworded
+105220	-	7015451	JimBreen	reworded
+105234	-	298458	CK	reworded
+105240	-	298449	-	reworded
+105247	bunbuku	298442	CK
+105273	-	298416	-	reworded
+105280	-	298409	CK	reworded
+105338	-	298351	-	reworded
+105451	-	298238	-	reworded
+105506	-	298183	CM	reworded
+105533	bunbuku	298156	CK
+105578	-	298109	-	reworded
+105588	mookeee	298100	CK
+105597	-	298093	-
+105675	-	298012	-	reworded
+105686	bunbuku	298001	CK
+105710	bunbuku	297977	CK	reworded
+105714	bunbuku	297973	CK
+105721	bunbuku	303763	CK
+105723	bunbuku	303763	CK
+105734	-	297953	-	reworded
+105736	-	297945	-	reworded
+105757	bunbuku	297930	CK
+105805	-	297882	-
+105815	-	297872	CK
+105831	-	297856	CM	reworded
+105856	-	297831	CK	reworded
+105879	-	297808	-	reworded
+105918	-	297768	CM	reworded
+105945	xtofu80	409114	blay_paul
+105961	-	297725	CK
+105963	-	297723	CM	reworded
+105994	-	297692	-
+106029	-	297657	CK	reworded
+106036	-	297650	-	reworded
+106041	-	297645	CK
+106042	-	297644	CK
+106068	-	297618	CK
+106127	-	297559	CK	reworded
+106208	-	297478	CS
+106213	-	297473	adjusting
+106241	small_snow	297445	CM	reworded
+106259	-	297428	CK
+106277	-	297408	-	reworded
+106295	-	297390	CK	reworded
+106305	-	288102	CK	reworded
+106339	-	297347	CM	reworded
+106372	-	297314	CM
+106454	-	297232	CK	reworded
+106483	-	297203	CK	reworded
+106491	-	297194	CM
+106493	small_snow	297193	CH	reworded
+106504	-	297182	-	reworded
+106505	bunbuku	297181	CK	reworded
+106507	-	297179	CM	reworded
+106632	-	297055	al_ex_an_der	reworded
+106707	-	296979	-	reworded
+106735	-	296951	-	reworded
+106740	-	296890	CK
+106781	-	296905	CM	reworded
+106784	bunbuku	296902	CK
+106829	-	296857	CK
+106832	small_snow	296854	CK
+106838	-	296848	CK
+106840	-	296846	CM
+106863	-	296823	CK
+106865	-	296821	-	reworded
+106889	-	1192414	CK
+106961	-	296725	CM
+106991	bunbuku	296695	CK
+107009	-	296677	CK
+107100	-	296586	CK
+107245	-	296441	-	reworded
+107254	-	296432	CM
+107279	-	296407	CK
+107282	-	296404	-	reworded
+107335	-	296351	-	reworded
+107366	-	296320	CK
+107395	-	2840492	JimBreen	reworded
+107400	-	296286	CM	reworded
+107412	-	296274	CK	reworded
+107420	-	12143887	stephenmk
+107427	tommy__san	296259	CM	reworded
+107436	bunbuku	296249	CK
+107440	-	296246	CK
+107453	bunbuku	296232	-	reworded
+107533	-	296153	CK
+107537	bunbuku	296149	CK	reworded
+107569	-	296116	CK
+107610	bunbuku	296075	Eldad
+107611	-	296074	CM	reworded
+107618	-	296067	-	reworded
+107622	bunbuku	296063	AlanF_US	reworded
+107627	-	296058	CK	reworded
+107635	bunbuku	296051	CM	reworded
+107646	-	296039	CK
+107650	-	296036	CK	reworded
+107691	bunbuku	295994	CK
+107692	-	295993	-	reworded
+107704	bunbuku	295981	CK
+107710	-	295975	CM
+107720	-	295961	-	reworded
+107842	-	295843	CK	reworded
+107942	-	295743	CK
+107950	mookeee	295735	CM
+107954	-	295731	CK	reworded
+107956	-	295729	CM	reworded
+107968	-	295718	-	reworded
+108021	-	295665	darinmex
+108030	-	295656	CK
+108033	bunbuku	295653	CK
+108045	-	295642	voxbubnya	reworded
+108091	-	295595	CK	reworded
+108094	-	295592	CK
+108220	bunbuku	295466	CK
+108223	bunbuku	295463	CM	reworded
+108241	-	295445	-
+108252	-	295434	-	reworded
+108266	-	295419	mraz	reworded
+108269	bunbuku	295417	CK
+108287	-	295399	-	reworded
+108319	bunbuku	295366	CK	reworded
+108323	-	295364	CK
+108343	-	295343	CK
+108364	bunbuku	295322	CM
+108431	-	295254	CK
+108455	-	295231	CM	reworded
+108466	-	295220	CM
+108469	-	295217	CK
+108474	-	295212	-
+108486	-	295200	CM
+108502	bunbuku	295184	CK
+108504	-	295182	CM	reworded
+108527	-	295159	-	reworded
+108542	-	295144	-	reworded
+108546	small_snow	295140	-	reworded
+108550	bunbuku	295136	CK
+108554	bunbuku	295132	CK
+108601	small_snow	295086	CK	reworded
+108606	mookeee	295080	CM
+108612	bunbuku	295073	CK
+108613	-	295074	-
+108633	-	295056	-	reworded
+108655	arnab	295034	-	reworded
+108671	bunbuku	295018	CH	reworded
+108703	bunbuku	294986	CK
+108710	bunbuku	286501	CK
+108714	-	294975	-
+108717	bunbuku	294972	CK	reworded
+108718	-	294971	CM	reworded
+108810	bunbuku	294879	CK	reworded
+108903	-	294789	CK
+108919	-	294771	CM	reworded
+108932	-	294759	AlanF_US	reworded
+108973	-	294716	CK
+108977	bunbuku	294713	CK
+108981	-	294709	-	reworded
+109000	-	294689	-	reworded
+109005	-	294685	-
+109007	-	294683	CK
+109026	-	294664	Shiawase
+109036	-	294654	CK
+109068	-	294622	CK
+109109	-	294581	CS
+109126	-	294564	CM
+109174	-	294516	CM	reworded
+109179	bunbuku	294511	CK
+109184	bunbuku	294506	CK
+109189	-	294502	CM
+109207	-	294482	-	reworded
+109218	fcbond	294472	CK	reworded
+109252	-	294439	CK
+109258	-	294432	-
+109291	bunbuku	288094	CK	reworded
+109302	helmfer	294388	CK
+109314	-	294376	CM
+109315	-	294375	-	reworded
+109336	-	294354	CK
+109353	-	294337	CK	reworded
+109454	-	294236	CK
+109487	-	294203	-	reworded
+109516	-	294174	CK	reworded
+109520	-	294170	CK
+109525	-	294165	-	reworded
+109533	-	294157	CK	reworded
+109536	-	294154	CK
+109549	-	294141	CK	reworded
+109559	-	294127	CM
+109588	bunbuku	294102	CK
+109595	bunbuku	294095	CK
+109601	-	294088	CM	reworded
+109708	-	293982	Dejo	reworded
+109745	small_snow	293945	CM	reworded
+109769	-	293921	CK
+109775	mookeee	293915	CK
+109791	-	293899	-	reworded
+109830	bunbuku	293859	CK	reworded
+109879	bunbuku	293810	CK
+109918	bunbuku	293771	CK	reworded
+109951	small_snow	293738	CK
+109955	bunbuku	293734	CK	reworded
+109958	-	293730	-	reworded
+109979	-	293709	sundown	reworded
+110005	-	293683	CK	reworded
+110027	-	293661	CK	reworded
+110033	-	293655	CK
+110037	bunbuku	293651	CM	reworded
+110038	Blanka_Meduzo	293650	Eldad
+110039	bunbuku	293649	CK	reworded
+110088	KK_kaku_	293600	CK
+110092	-	293596	CK
+110180	-	293508	AlanF_US	reworded
+110189	-	293499	CK
+110199	-	293485	-	reworded
+110207	-	293481	CK	reworded
+110234	-	293454	CM	reworded
+110243	-	293445	-	reworded
+110252	-	293436	CM	reworded
+110261	-	293427	CK
+110273	-	293415	CM
+110295	-	293393	-	reworded
+110301	Alba	293387	CK	reworded
+110325	-	293363	CK
+110326	bunbuku	293362	CK	reworded
+110331	-	293357	CK
+110334	-	293354	CK	reworded
+110339	-	293348	CN	reworded
+110349	-	293338	CK
+110365	-	293322	CM
+110393	-	293294	CK
+110418	-	293269	Dejo	reworded
+110503	-	293183	CK
+110521	-	293165	-	reworded
+110547	Blanka_Meduzo	293139	-	reworded
+110556	-	293130	Dejo	reworded
+110604	bunbuku	293082	CK
+110608	KK_kaku_	293078	CK	reworded
+110616	-	293070	CK
+110644	-	293042	CK	reworded
+110646	-	293040	CK
+110675	bunbuku	293011	CK
+110699	-	292987	-
+110744	bunbuku	292943	mamat	reworded
+110786	-	292900	-	reworded
+110790	-	292895	CM	reworded
+110793	-	292893	-	reworded
+110817	bunbuku	292869	CK
+110829	-	292857	-	reworded
+110837	bunbuku	292849	CK
+110847	-	292839	voxbubnya
+110911	-	292775	CK	reworded
+110946	-	292740	CK
+110963	-	292723	Jesse	reworded
+110971	-	292715	CM	reworded
+110974	bunbuku	292711	CK
+110976	-	292710	CM
+110981	-	292705	CK
+110991	-	292696	CK
+110992	-	292694	-	reworded
+111027	bunbuku	292659	CK
+111080	-	292606	CK	reworded
+111100	-	292586	-	reworded
+111133	-	292552	CM	reworded
+111140	bunbuku	292545	CK
+111148	-	292537	CM	reworded
+111166	small_snow	292518	CK
+111172	-	292513	CK	reworded
+111174	-	292511	CM	reworded
+111179	-	292505	CK
+111181	-	292503	CK
+111202	bunbuku	292481	CK
+111220	-	292464	CK
+111259	bunbuku	292424	CK
+111280	-	292403	CM	reworded
+111317	-	292366	CM	reworded
+111343	-	292340	CM
+111367	-	292316	CK	reworded
+111420	-	292263	CK	reworded
+111443	-	292241	CK
+111444	bunbuku	292239	CK
+111482	mookeee	292201	papabear
+111484	-	292200	CK	reworded
+111491	-	292193	CK	reworded
+111531	-	292152	Zifre	reworded
+111682	bunbuku	292000	CK
+111697	-	291986	-	reworded
+111698	-	291985	-	reworded
+111737	arnab	291942	-	reworded
+111885	-	291792	-
+111887	bunbuku	291790	CM
+111900	-	291776	-	reworded
+111931	bunbuku	291747	CK	reworded
+111988	-	291690	CK
+112008	-	291670	CM	reworded
+112064	-	291614	CK	reworded
+112074	-	291604	CM	reworded
+112076	-	291602	CK
+112123	-	291555	-	reworded
+112142	bunbuku	291536	CK
+112171	-	291507	-	reworded
+112182	-	291496	CK
+112184	mookeee	291494	-	reworded
+112214	-	291464	-	reworded
+112290	-	291387	-	reworded
+112302	-	291375	-	reworded
+112304	-	291373	CM	reworded
+112313	mookeee	291364	CM
+112366	-	291311	CK
+112376	-	291301	CK
+112412	-	291265	CK	reworded
+112415	bunbuku	291262	CK	reworded
+112458	-	291219	CK
+112482	-	291195	CK
+112500	mookeee	291177	CM	reworded
+112504	small_snow	291173	CK
+112541	-	291136	-	reworded
+112544	-	291133	-	reworded
+112549	bunbuku	291128	CK
+112568	-	291107	CM
+112575	-	291101	-	reworded
+112577	-	291099	CK
+112621	-	291055	-
+112643	bunbuku	291033	CK
+112656	-	291020	-	reworded
+112663	-	291013	CK
+112664	-	291012	-	reworded
+112666	-	291010	-
+112683	-	290993	-
+112688	-	290988	-	reworded
+112693	bunbuku	290983	CK
+112702	-	290974	CK
+112724	mookeee	290952	sundown	reworded
+112727	-	290949	CK
+112744	-	290932	CK
+112761	-	290915	-	reworded
+112770	bunbuku	290906	CK
+112791	small_snow	290885	CM	reworded
+112803	-	290873	CK	reworded
+112807	-	290869	CK
+112808	-	290868	CK
+112846	-	290830	CM	reworded
+112849	-	290827	CK
+112873	-	290803	-	reworded
+112939	-	290737	CK	reworded
+112983	-	290692	-	reworded
+112991	-	290684	CK
+112998	-	290677	CM	reworded
+113002	-	290673	menaud	reworded
+113006	mookeee	290669	CK
+113013	-	290662	CM	reworded
+113046	-	290629	-
+113078	-	290597	CK
+113097	bunbuku	290578	CK	reworded
+113099	-	290576	CK	reworded
+113156	-	290517	CM
+113161	-	290513	CM	reworded
+113168	-	290507	CK
+113169	-	290505	CK
+113174	-	290500	-
+113186	bunbuku	290488	CK
+113188	-	290486	Eldad
+113198	-	290476	CM	reworded
+113207	-	290467	-	reworded
+113215	-	290459	CK
+113247	-	290427	-
+113339	-	290334	-	reworded
+113349	-	290324	CK
+113360	-	290313	CK
+113365	-	290308	CK	reworded
+113388	-	290285	CK	reworded
+113423	-	290250	-	reworded
+113432	arnab	290241	CM	reworded
+113444	-	290229	CK	reworded
+113481	-	290192	-	reworded
+113531	-	290142	CM	reworded
+113534	-	290139	CK
+113616	-	290056	CK
+113621	-	290052	-	reworded
+113644	-	290029	-
+113666	-	290007	-
+113705	-	289968	-	reworded
+113711	-	289962	CK
+113715	-	289958	Lumi
+113782	-	289891	CM	reworded
+113800	-	289873	CM	reworded
+113826	-	289847	-	reworded
+113851	-	289822	CK
+113852	-	289821	CK
+113860	-	289813	-
+113906	small_snow	289767	CK
+113932	bunbuku	289741	CK	reworded
+113946	small_snow	289727	AlanF_US
+113958	bunbuku	289714	CK
+114080	-	289591	CK
+114085	-	289587	-	reworded
+114137	bunbuku	289535	CM	reworded
+114150	KK_kaku_	289522	Zifre
+114153	-	289519	CK
+114236	xtofu80	289436	CK	reworded
+114285	-	289387	TracyPoff
+114344	-	289328	CM	reworded
+114350	-	289322	CM
+114408	-	289263	CM
+114419	-	289252	CK	reworded
+114440	-	289231	-	reworded
+114487	-	289184	CK	reworded
+114571	bunbuku	289100	CC
+114603	-	289069	CK
+114666	-	289005	-
+114677	-	288994	CK	reworded
+114686	-	288985	-
+114779	-	288892	CK
+114799	small_snow	288872	CK	reworded
+114893	-	288778	-	reworded
+114945	-	288726	secokit	reworded
+114979	-	288692	-	reworded
+115005	bunbuku	288666	CK
+115028	-	288643	CK
+115115	bunbuku	288556	CK
+115186	-	508806	kebukebu
+115269	bunbuku	288401	CK
+115360	-	288311	-	reworded
+115363	-	288306	CK	reworded
+115366	-	288305	-	reworded
+115376	-	288295	-	reworded
+115418	bunbuku	288252	CM	reworded
+115422	-	288247	CK
+115460	-	288210	CK
+115468	bunbuku	288202	CK	reworded
+115469	-	288201	CK
+115491	-	288179	-	reworded
+115505	-	288165	shekitten	reworded
+115612	-	288058	-
+115616	-	288054	shekitten
+115620	-	288050	CK	reworded
+115753	-	287917	-	reworded
+115760	-	287910	-	reworded
+115766	-	287904	Dejo	reworded
+115776	-	287894	-	reworded
+115824	-	287846	-	reworded
+115827	bunbuku	287843	CK	reworded
+115839	mookeee	287831	-	reworded
+115842	-	287828	-	reworded
+115928	-	287741	CK
+115947	-	287722	-	reworded
+115966	-	287703	Dejo	reworded
+115967	-	287702	CK	reworded
+116012	small_snow	411238	CK
+116075	-	287594	CM	reworded
+116078	-	287591	CK
+116082	-	287586	handsomelyian	reworded
+116097	-	287572	CK
+116144	-	287525	CK	reworded
+116175	-	287494	-
+116176	-	287493	CM	reworded
+116182	-	287487	-	reworded
+116187	-	287482	-	reworded
+116191	-	287478	CK
+116195	-	287474	shekitten
+116256	-	287413	CK
+116257	-	287412	CK
+116278	-	373271	kotobaboke
+116292	-	287377	CK	reworded
+116309	-	287360	CK
+116323	-	287346	CS	reworded
+116334	-	287335	-	reworded
+116368	mookeee	287301	CK
+116407	-	287262	Dejo	reworded
+116418	small_snow	287251	CK	reworded
+116443	-	287226	CM	reworded
+116515	-	287154	-	reworded
+116518	-	286713	CK
+116545	-	285858	CK	reworded
+116601	-	287069	CK
+116659	bunbuku	287009	CM
+116668	-	287000	CM
+116677	-	286991	-	reworded
+116697	-	286971	CM
+116720	-	286949	-
+116750	-	286918	minshirui	reworded
+116755	-	286913	-
+116772	-	286896	CK	reworded
+116799	-	286869	-	reworded
+116876	-	286792	CM	reworded
+116883	-	286785	-	reworded
+116884	-	286784	CK
+116938	-	286729	CM
+116953	-	286714	-	reworded
+116954	-	286713	CK
+116984	-	286473	-	reworded
+116991	-	286676	CM
+117024	-	286642	CM
+117053	-	286613	-	reworded
+117080	-	286586	CK
+117128	-	286538	-
+117160	-	286505	-	reworded
+117174	-	286491	-	reworded
+117212	-	286453	CM	reworded
+117217	-	286449	CK
+117312	-	286352	CM
+117314	KK_kaku_	286350	-	reworded
+117325	-	286339	CM	reworded
+117352	-	286312	CM	reworded
+117387	-	286277	mamat	reworded
+117390	-	286274	-	reworded
+117425	-	286239	-
+117440	-	286224	-	reworded
+117447	-	286217	CK
+117450	-	286214	CK
+117461	-	286203	CM	reworded
+117481	-	286183	sundown
+117496	-	286168	orcrist	reworded
+117509	-	286155	-	reworded
+117537	-	286127	-	reworded
+117541	stephenmk	286123	-	reworded
+117542	mookeee	286117	CK
+117654	-	286010	CM
+117659	-	286005	-	reworded
+117733	-	285931	-	reworded
+117758	-	335983	Orane
+117780	-	285884	CK	reworded
+117797	-	285867	-	reworded
+117806	-	285858	CK	reworded
+117820	-	285844	CM	reworded
+117824	-	285840	CM	reworded
+117869	-	285795	CM
+117903	bunbuku	285761	CK
+117993	bunbuku	285671	CK
+118017	-	285647	CK	reworded
+118036	-	285628	Bilberry
+118092	-	285572	CM
+118115	-	285549	CM	reworded
+118135	-	285529	CM
+118173	-	285487	CM	reworded
+118182	-	285482	CK	reworded
+118192	tommy__san	285472	CM
+118249	-	285415	CK
+118257	-	285407	shekitten	reworded
+118282	-	285381	CK
+118293	-	285370	CK
+118301	-	285362	CK
+118305	-	285358	sundown	reworded
+118332	-	285331	CK	reworded
+118396	-	285267	CK
+118398	-	285265	-	reworded
+118414	Kaede	285249	CM	reworded
+118441	-	285222	CM
+118490	-	285173	-	reworded
+118529	mookeee	285134	CK	reworded
+118552	-	285111	CM	reworded
+118566	-	285097	CH
+118595	-	285067	Eldad	reworded
+118614	-	285049	CM	reworded
+118631	bunbuku	285033	CK	reworded
+118664	Blanka_Meduzo	284999	CM
+118668	-	284996	CM	reworded
+118710	-	284953	CK
+118730	tommy_san	284933	CH
+118734	-	284929	-	reworded
+118748	-	284915	sundown	reworded
+118766	-	284897	CM
+118778	tommy__san	284885	CH
+118789	-	284874	-	reworded
+118797	bunbuku	284866	BE
+118806	-	620989	CH	reworded
+118809	-	284854	CM	reworded
+118817	mookeee	284846	-	reworded
+118842	-	284821	CK
+118907	-	284755	-
+118958	-	284705	CM	reworded
+118977	-	284686	CM	reworded
+119043	KK_kaku_	284620	CK
+119167	-	284496	CM	reworded
+119174	-	284489	CH	reworded
+119231	-	284432	CM	reworded
+119250	-	284413	-	reworded
+119321	bunbuku	284342	-	reworded
+119333	bunbuku	284330	CM	reworded
+119479	-	284184	CK
+119488	small_snow	284175	-	reworded
+119647	-	284015	-	reworded
+119685	-	283977	CH	reworded
+119707	-	283955	CM	reworded
+120050	-	283888	CM	reworded
+120162	-	283843	CM	reworded
+120197	-	283812	CM	reworded
+120226	-	283783	CK	reworded
+120280	-	283728	-	reworded
+120298	bunbuku	283711	CK
+120300	-	283709	-
+120340	-	2726666	WestofEden	reworded
+120461	bunbuku	283548	CK	reworded
+120503	tommy__san	283507	CM
+120635	-	283373	-	reworded
+120638	-	283370	-	reworded
+120719	-	283289	-	reworded
+120890	-	283118	-	reworded
+120921	-	283087	-	reworded
+121054	-	282954	CM
+121126	small_snow	282881	CK
+121162	-	282844	-	reworded
+121169	-	282837	CK
+121195	-	282811	-
+121213	-	282793	sundown
+121225	-	282781	-
+121260	-	282746	-	reworded
+121302	-	282704	shekitten
+121312	KK_kaku_	279408	-	reworded
+121343	-	282663	CM
+121370	orzage	282635	-
+121398	-	282608	CK
+121429	-	282577	-
+121469	-	282537	-
+121474	-	282532	-
+121485	small_snow	282520	CK
+121569	-	282436	-	reworded
+121586	-	282419	-
+121612	-	282393	CK
+121627	-	282378	CM
+121628	-	12142772	stephenmk
+121691	-	282314	-
+121695	-	282310	CK	reworded
+121699	-	282306	-	reworded
+121708	-	282297	pip	reworded
+121718	-	282288	-	reworded
+121719	Blanka_Meduzo	282286	-
+121728	-	282277	CM
+121748	mookeee	282257	CM	reworded
+121753	-	282252	CM
+121757	-	282248	-	reworded
+121761	-	282244	human600
+121786	-	282219	-	reworded
+121882	-	282123	-	reworded
+121886	-	282117	-
+121887	-	282117	-
+121890	-	282114	Eldad
+121917	bunbuku	282085	CM	reworded
+121943	Sim5634	282063	CK
+121948	mookeee	282055	CM	reworded
+121950	-	282053	AlanF_US	reworded
+121965	bunbuku	282038	CK
+121988	Sim5634	282014	CM
+121991	Sim5634	282012	CM
+122047	-	281956	-
+122062	bunbuku	281941	CK
+122070	bunbuku	54380	CK
+122083	-	281920	CC	reworded
+122138	mookeee	281865	CK
+122154	mookeee	281849	CK
+122161	-	281842	CK
+122235	-	281768	al_ex_an_der
+122274	small_snow	281729	CM	reworded
+122344	-	281659	shanghainese	reworded
+122356	-	281647	CK
+122375	-	281628	CM	reworded
+122393	-	281610	CK	reworded
+122396	-	281607	CK
+122400	-	281603	-	reworded
+122409	Blanka_Meduzo	281594	-	reworded
+122419	-	281584	Zifre
+122434	-	281287	-
+122436	-	281567	-
+122440	-	281480	Eldad
+122458	-	281545	Safari
+122463	-	281540	CK
+122519	-	281484	sundown
+122563	-	281440	CM
+122585	-	281418	CK	reworded
+122595	-	281407	CK
+122616	-	281387	-	reworded
+122629	-	281374	CK
+122664	-	281338	-	reworded
+122749	-	281253	-	reworded
+122789	-	281213	Lumi_alt	reworded
+122845	-	281157	-
+122847	arnab	281155	CK	reworded
+122849	KK_kaku_	281153	CM	reworded
+122850	arnab	281152	CK
+122859	-	281143	CK
+122860	-	281142	CK
+122872	-	281130	CK	reworded
+122883	-	281119	sundown	reworded
+122887	-	281115	CM	reworded
+122900	small_snow	281102	CK
+122936	-	281066	CM	reworded
+122956	-	281046	CK	reworded
+122959	bunbuku	281043	CK
+122964	small_snow	281038	CM
+122974	-	281026	rul	reworded
+122981	-	281021	adjusting
+123006	-	280997	-	reworded
+123029	small_snow	280971	CK
+123063	-	280937	CK
+123077	-	280923	-	reworded
+123082	Blanka_Meduzo	280841	CK
+123087	small_snow	280913	CK
+123088	-	280912	CM
+123091	-	280909	CK
+123119	arnab	280881	CM	reworded
+123160	-	280840	sundown
+123187	-	280813	-	reworded
+123214	-	7788189	JimBreen	reworded
+123222	-	280777	CK	reworded
+123239	Blanka_Meduzo	280760	Eldad
+123242	-	280756	-
+123276	small_snow	280722	-	reworded
+123292	-	280706	CK
+123321	-	280677	sundown	reworded
+123352	-	280646	CK	reworded
+123371	-	280627	CM
+123379	-	280619	-	reworded
+123380	-	280618	CK
+123423	-	280574	CM
+123494	-	280503	CK
+123497	-	280500	-
+123501	-	280496	CK
+123550	bunbuku	280446	CM
+123551	small_snow	280447	-
+123585	-	280412	-
+123592	-	280405	-
+123593	-	280404	mirorakonto	reworded
+123595	-	280402	pip
+123596	bunbuku	280401	CC	reworded
+123619	-	280378	CK
+123622	bunbuku	280375	CK
+123631	-	280366	-	reworded
+123641	KK_kaku_	280354	CK	reworded
+123651	-	280345	CK	reworded
+123656	-	280340	CM
+123668	-	280326	-	reworded
+123698	-	280297	Zifre
+123700	-	280295	-	reworded
+123738	bunbuku	280257	CK
+123746	-	280249	CM
+123751	bunbuku	280244	CK
+123757	KK_kaku_	280238	-	reworded
+123791	mookeee	280204	CK
+123793	-	280202	CK
+123810	-	280185	-	reworded
+123812	-	280183	CK
+123882	-	280113	-	reworded
+123887	bunbuku	280108	CK
+123915	-	280080	CK
+123970	bunbuku	280025	CK	reworded
+123976	-	280019	CK
+124026	-	279969	CK
+124030	-	279965	CM
+124111	-	279884	CK
+124113	-	279882	marcelostockle
+124124	-	279870	CK
+124132	-	279862	CC
+124136	-	279858	-
+124140	-	279854	CK	reworded
+124151	xtofu80	279842	CM	reworded
+124179	-	279815	CK
+124196	small_snow	279798	CK
+124211	small_snow	279783	-	reworded
+124266	-	279728	CK
+124267	-	279727	CK
+124321	-	279673	CK
+124348	-	279646	sundown
+124359	-	279635	-
+124381	-	279613	-	reworded
+124397	-	279597	-	reworded
+124410	bunbuku	279583	CK
+124449	-	279545	-	reworded
+124464	mookeee	279530	-
+124517	-	279477	-	reworded
+124524	mookeee	279470	CK	reworded
+124536	-	279459	-
+124574	small_snow	279420	CM
+124585	bunbuku	279409	CK
+124595	-	279399	-	reworded
+124613	-	279381	CK
+124619	arnab	279374	CK
+124659	small_snow	456381	lukaszpp
+124683	-	279311	CK
+124690	-	279304	CK
+124753	KK_kaku_	279241	Delian
+124773	mookeee	279221	CK
+124806	bunbuku	279187	CK
+124834	-	279159	CK
+124838	small_snow	279155	CK
+124859	-	279134	CK
+124878	-	-	-	reworded
+124898	-	279095	CK
+124927	bunbuku	279066	-
+124946	-	279047	-	reworded
+124952	-	279042	-	reworded
+124956	small_snow	279037	-
+124958	small_snow	279035	CK
+124975	-	279018	-	reworded
+125005	-	278988	-	reworded
+125022	-	278971	-	reworded
+125041	-	278952	-	reworded
+125042	-	278951	-	reworded
+125087	-	278906	CM	reworded
+125101	small_snow	278892	CK
+125109	-	278884	CK
+125151	-	278842	-	reworded
+125208	bunbuku	278785	CK
+125229	-	278764	-	reworded
+125236	-	278757	-
+125245	-	278748	CK
+125246	-	278747	-
+125255	-	278738	CM
+125257	bunbuku	278736	mcq	reworded
+125301	-	278691	-	reworded
+125302	-	278692	CM
+125307	-	278686	CK
+125309	mookeee	278684	CM	reworded
+125314	-	278678	-	reworded
+125315	-	278679	CM	reworded
+125330	bunbuku	278662	CK	reworded
+125331	KK_kaku_	278663	CK	reworded
+125350	-	278644	CK
+125368	-	278625	-	reworded
+125385	-	278607	CK
+125434	-	278558	CK
+125444	bunbuku	278549	CK
+125454	bunbuku	278538	CM	reworded
+125481	KK_kaku_	278513	CK
+125488	-	278504	-	reworded
+125493	-	278499	CK
+125508	bunbuku	278484	sundown
+125516	-	278476	sundown	reworded
+125517	tommy_san	278475	AlanF_US	reworded
+125528	bunbuku	278464	CK	reworded
+125537	-	278455	CK
+125541	-	278451	-
+125546	mookeee	278446	CM
+125561	small_snow	39753	CK
+125566	-	278426	CK
+125570	KK_kaku_	278422	-	reworded
+125571	-	278421	CK	reworded
+125585	-	278407	-
+125624	-	278368	-	reworded
+125674	-	278318	sacredceltic
+125699	bunbuku	278293	-	reworded
+125705	-	278287	-	reworded
+125708	-	278284	-
+125709	-	278282	-	reworded
+125725	-	278267	CM	reworded
+125770	-	278222	-	reworded
+125772	KK_kaku_	278220	CK
+125784	-	278208	CK
+125790	-	278202	fekundulo
+125797	small_snow	278195	mamat
+125827	-	278165	-
+125860	-	278132	CK
+125873	-	278119	CK
+125890	-	278102	-	reworded
+125917	-	278075	rosellek	reworded
+125922	-	278069	CK
+125924	small_snow	278068	Chris87	reworded
+125925	-	275353	-	reworded
+125934	-	278058	-	reworded
+125947	-	278045	CK
+126005	-	277985	mamat
+126041	-	277952	-	reworded
+126081	-	277911	-	reworded
+126084	-	277908	CK
+126109	mookeee	277883	CM
+126131	bunbuku	277861	CK
+126147	-	277845	CK	reworded
+126169	wat	277822	CM	reworded
+126175	tommy__san	277817	-	reworded
+126176	-	277816	-	reworded
+126177	-	277815	CM
+126198	small_snow	277794	CM	reworded
+126242	bunbuku	512299	CM
+126269	small_snow	277723	-	reworded
+126273	-	277719	CM	reworded
+126301	-	277691	Zifre	reworded
+126304	small_snow	277688	-
+126317	-	277675	-	reworded
+126363	-	277628	CM
+126366	-	66318	CK
+126378	small_snow	277613	CK
+126420	-	277570	CK
+126441	xtofu80	277549	xtofu80
+126459	-	277531	CM	reworded
+126493	KK_kaku_	277496	CK
+126504	-	277486	-	reworded
+126596	small_snow	277451	CK
+126623	tommy__san	277425	CM
+126630	-	277418	-
+126640	-	277413	CK	reworded
+126698	bunbuku	277392	CK
+126760	-	277330	-
+126789	bunbuku	277301	-
+126824	-	277266	sundown	reworded
+126828	-	277262	CK
+126838	-	277252	CM	reworded
+126849	KK_kaku_	277241	CM	reworded
+126868	bunbuku	277221	CK
+126882	-	3712465	JimBreen	reworded
+126896	-	277194	CK
+126902	-	277188	CK
+126903	small_snow	277187	-
+126906	KK_kaku_	277184	-	reworded
+126907	-	277183	-
+126931	-	277159	CM
+126939	xtofu80	277151	Zifre	reworded
+126960	KK_kaku_	277130	Dejo
+127012	-	277078	CK
+127015	bunbuku	277075	CK
+127016	-	277074	CK
+127020	-	277070	-	reworded
+127021	-	277069	CK	reworded
+127035	small_snow	277055	CM
+127060	-	277030	CK
+127144	-	276945	-
+127151	-	276937	-	reworded
+127152	-	276938	CK	reworded
+127185	-	276904	-	reworded
+127187	-	276902	CM
+127196	KK_kaku_	276893	-
+127217	-	276872	CK	reworded
+127234	-	276855	CK
+127236	small_snow	276853	CK
+127251	bunbuku	276838	CK	reworded
+127273	-	276816	CM
+127278	-	276811	CK
+127316	small_snow	276773	CK
+127325	-	276764	Eldad
+127330	-	276759	pip
+127350	bunbuku	276739	Swift	reworded
+127358	-	276731	CM	reworded
+127374	-	276715	CM	reworded
+127411	mookeee	276702	CK
+136809	-	276425	CK
+136891	-	276345	CK
+136925	-	276311	-	reworded
+136939	mookeee	276297	CM
+137026	bunbuku	276210	CK
+137033	-	276203	CM	reworded
+137049	-	276187	-
+137061	KK_kaku_	276175	CK
+137064	-	276172	CK
+137114	bunbuku	276122	CK
+137139	-	276097	AlanF_US	reworded
+137142	-	276094	-	reworded
+137150	-	276086	CK
+137154	-	276082	CK
+137163	-	276073	CK
+137166	-	276070	-	reworded
+137233	-	276003	-
+137235	-	276001	-	reworded
+137246	-	275990	CK	reworded
+137250	-	275986	CM
+137285	mookeee	275951	CM
+137287	-	275949	CM
+137310	-	275926	-	reworded
+137319	-	275917	CK
+137341	-	275894	CK
+137362	-	275874	CK	reworded
+137399	-	275837	-	reworded
+137403	-	275833	CK	reworded
+137433	-	275803	-	reworded
+137460	-	275776	CK
+137461	-	275775	-	reworded
+137471	-	275765	CK	reworded
+137475	-	275761	CK
+137483	-	275753	-	reworded
+137490	-	275746	CK
+137529	-	275707	Scott
+137532	-	275704	CK
+137561	small_snow	2241354	JimBreen
+137591	-	275644	CK	reworded
+137599	small_snow	275637	-	reworded
+137672	-	275564	CM
+137673	small_snow	275563	CK	reworded
+137683	-	275553	CM
+137735	-	275502	Dejo	reworded
+137760	-	275476	-	reworded
+137762	-	275473	CM	reworded
+137764	-	275472	-	reworded
+137772	KK_kaku_	275464	CM	reworded
+137777	-	275459	-	reworded
+137788	KK_kaku_	275448	-
+137792	-	275444	-	reworded
+137806	-	275430	-	reworded
+137810	KK_kaku_	275426	CN
+137812	bunbuku	275424	CM
+137826	Sim5634	275410	CK
+137837	small_snow	275399	CK
+137838	small_snow	275398	shekitten
+137857	mookeee	275379	CS	reworded
+137893	-	275343	CM	reworded
+137895	-	275341	CK
+137920	-	275316	CK
+137944	-	275292	CC
+137945	tommy_san	275291	CK
+137958	-	275278	CK
+137960	wat	275276	bourdu
+137961	-	275275	CM	reworded
+137995	-	275240	CK	reworded
+137997	-	275238	-	reworded
+138042	-	275193	-	reworded
+138074	-	64135	CK
+138081	-	275154	CM
+138098	-	275138	CK
+138130	-	275105	sundown
+138131	bunbuku	275104	CM	reworded
+138150	-	275085	CM	reworded
+138156	small_snow	275079	CK
+138160	bunbuku	275075	CM
+138189	pqrwte	275046	orcrist
+138276	-	274959	-	reworded
+138284	-	274951	JimBreen
+138294	-	274940	-	reworded
+138310	-	274925	-	reworded
+138350	-	274885	-	reworded
+138359	-	274876	CK
+138387	-	274848	-
+138395	-	274840	-
+138432	-	274803	CM	reworded
+138442	-	274793	-	reworded
+138479	-	274756	-
+138480	chawaywang	274755	-	reworded
+138554	-	274681	CK	reworded
+138574	bunbuku	274661	CK
+138802	-	274606	CK	reworded
+139148	-	274583	CK
+139249	-	274561	-
+139620	small_snow	274543	-	reworded
+139687	-	274526	CK
+139777	bunbuku	274501	CK
+139873	Ianagisacos	274468	CK
+139883	small_snow	274458	CM
+139892	-	274457	-	reworded
+139909	-	274440	Dejo	reworded
+139949	bunbuku	274430	CK
+139951	bunbuku	274428	CK
+140058	wakatyann630	274425	CK
+140078	tommy_san	274404	CK
+140209	bunbuku	442538	blay_paul
+140223	bunbuku	274350	CK
+140253	-	274320	CK
+140272	-	274301	-	reworded
+140305	-	274268	CK
+140314	mookeee	274259	-	reworded
+140338	bunbuku	274235	CC	reworded
+140398	small_snow	274175	CM
+140399	-	274174	CM	reworded
+140400	-	274173	-	reworded
+140407	KK_kaku_	274166	CK
+140436	bunbuku	274137	CM
+140468	-	274105	CM
+140472	-	274101	cburgmer
+140477	-	274096	-	reworded
+140504	-	274068	pip
+140505	-	274068	pip	reworded
+140577	-	273995	CK
+140593	-	273980	voxbubnya	reworded
+140601	-	273972	sundown	reworded
+140614	-	273959	CM
+140624	Kaede	273949	CC	reworded
+140711	mookeee	273862	CK	reworded
+140720	JGGG	273853	CK
+140731	-	273842	AlanF_US	reworded
+140761	small_snow	273812	CK	reworded
+140765	bunbuku	273808	CM
+140792	-	273780	CM	reworded
+140808	mookeee	273764	CK	reworded
+140810	-	273762	CM
+140864	-	273708	-	reworded
+140868	-	36639	CarpeLanam
+140886	wakatyann630	273685	CK
+140911	-	273660	CK
+140915	xtofu80	273657	-	reworded
+140936	bunbuku	273636	CM
+140952	-	273620	sundown
+140993	-	273579	CK
+141009	-	273563	CK
+141036	-	273536	CK	reworded
+141042	-	273530	voxbubnya	reworded
+141064	-	273508	CM
+141088	mookeee	273484	-	reworded
+141112	tommy__san	273460	sundown
+141114	KK_kaku_	273458	sundown
+141116	-	273456	sundown
+141122	-	273450	CK
+141127	-	273445	CK
+141133	-	273439	sundown	reworded
+141137	-	273435	sundown
+141143	KK_kaku_	273429	sundown	reworded
+141150	-	273422	sundown
+141187	KK_kaku_	273385	-
+141197	bunbuku	273374	CM
+141202	-	273370	CK
+141205	-	273367	orcrist	reworded
+141206	tommy__san	273366	voxbubnya
+141211	-	273361	CK
+141259	-	530605	CK
+141286	-	273286	CK	reworded
+141314	-	273257	CK
+141316	-	273255	-
+141317	-	273254	CM
+141320	-	273251	CM
+141325	-	273246	CM	reworded
+141344	-	273227	sundown
+141351	-	273220	CK	reworded
+141358	KK_kaku_	273213	orcrist	reworded
+141361	-	273210	CK
+141363	-	273208	-	reworded
+141374	tommy__san	273197	Luornu
+141377	-	273195	sundown
+141388	bunbuku	273183	CK
+141401	-	273170	CK
+141420	-	273151	-	reworded
+141440	-	273131	-	reworded
+141455	bunbuku	273115	-	reworded
+141500	bunbuku	273070	CK
+141504	-	273066	CK
+141505	-	273065	-
+141507	-	273063	CK	reworded
+141511	-	273059	-	reworded
+141540	bunbuku	273030	CK
+141607	KK_kaku_	272963	CK
+141663	-	272907	CK	reworded
+141678	-	272892	CK	reworded
+141681	-	272889	CM	reworded
+141696	-	272874	CN
+141716	-	272854	-
+141861	-	272709	-	reworded
+141880	small_snow	272690	CK
+141895	-	272675	-
+141928	small_snow	272642	Luornu
+141957	KK_kaku_	12271251	CK
+141986	small_snow	272584	CK
+142018	KK_kaku_	272552	CM	reworded
+142019	KK_kaku_	272551	Luornu
+142038	small_snow	272532	-
+142041	bunbuku	272529	sundown	reworded
+142056	-	272514	-	reworded
+142059	-	272511	CM	reworded
+142085	-	272485	Luornu
+142096	-	272474	CM
+142102	-	272468	CM	reworded
+142106	-	272463	CK	reworded
+142112	-	272458	-
+142113	bunbuku	272457	CM
+142123	-	272447	-	reworded
+142125	-	272445	CK	reworded
+142149	-	272421	CK
+142162	-	272408	CK
+142171	tommy__san	272399	Luornu	reworded
+142173	-	45833	-	reworded
+142175	tommy__san	272395	CK
+142203	-	272367	Luornu
+142206	-	272364	Luornu	reworded
+142220	-	272350	Dejo
+142278	-	272292	CK	reworded
+142304	-	272266	-	reworded
+142305	KK_kaku_	272265	CK
+142326	KK_kaku_	272244	CK	reworded
+142330	-	272240	-	reworded
+142333	-	272237	rul	reworded
+142349	-	272221	-
+142358	bunbuku	272212	CK	reworded
+142359	-	272211	CK
+142475	small_snow	272095	AlanF_US	reworded
+142476	KK_kaku_	272094	sacredceltic	reworded
+142481	-	272089	CK
+142491	-	272079	-
+142498	-	272072	sundown	reworded
+142502	-	272068	-	reworded
+142534	-	272036	CK
+142535	-	272035	CK
+142545	-	272025	-	reworded
+142652	-	271918	Jesse	reworded
+142674	-	271896	-
+142680	-	271890	-
+142688	-	271882	Jesse
+142701	small_snow	271869	CN
+142709	bunbuku	271861	CK
+142713	Scott	271857	Scott	reworded
+142725	-	271845	CK
+142728	-	271842	Scott
+142776	-	271793	-	reworded
+142782	-	271787	Zifre	reworded
+142811	-	271758	-	reworded
+142835	-	271734	Jesse	reworded
+142868	bunbuku	271702	CK	reworded
+142869	bunbuku	271700	Zifre
+142870	bunbuku	271699	CK
+142876	-	271679	CK
+142897	-	271672	-
+142955	small_snow	271613	CM	reworded
+142964	bunbuku	271604	-
+142976	-	271592	-	reworded
+142977	bunbuku	271591	CK
+142982	-	271586	CK
+143025	small_snow	271543	CC
+143045	-	271518	CM
+143046	-	271522	CK
+143049	-	12142854	stephenmk
+143070	-	271498	CM	reworded
+143078	-	271490	CK
+143098	-	271470	CM	reworded
+143101	-	271467	CK	reworded
+143104	-	271464	CM
+143116	mookeee	271452	CK
+143130	-	271438	CK	reworded
+143183	-	271385	CM
+143205	-	271363	CM	reworded
+143229	-	271339	CM	reworded
+143292	-	54398	CK	reworded
+143299	-	271268	-	reworded
+143307	-	271261	-	reworded
+143315	bunbuku	271252	-
+143336	-	271231	-
+143337	-	271230	sundown	reworded
+143360	-	271207	-	reworded
+143385	-	271182	-
+143405	bunbuku	271162	CK
+143436	-	271131	-	reworded
+143457	bunbuku	271110	CK	reworded
+143467	tommy__san	271100	-	reworded
+143506	small_snow	271061	CK	reworded
+143516	mookeee	271051	CK
+143528	bunbuku	789928	CK
+143543	-	271025	-	reworded
+143550	-	271017	CK	reworded
+143553	-	271018	CK	reworded
+143583	-	270984	-	reworded
+143600	-	270967	CK	reworded
+143601	-	270966	-
+143605	KK_kaku_	268934	CK	reworded
+143609	-	270957	CK	reworded
+143623	-	270944	CK	reworded
+143632	bunbuku	270935	CK	reworded
+143647	bunbuku	270920	CK
+143653	small_snow	270914	CM	reworded
+143665	-	270902	Dejo	reworded
+143669	-	270898	CM	reworded
+143670	-	270897	shekitten	reworded
+143688	bunbuku	270879	CK	reworded
+143733	-	270833	CK
+143735	-	270831	-	reworded
+143736	-	270829	CK
+143740	mookeee	270826	CK
+143749	-	270817	-	reworded
+143750	-	270816	CK
+143759	-	270807	Dejo	reworded
+143761	-	270805	CK
+143762	-	270804	-
+143769	-	270797	Auride
+143805	-	270761	CK
+143812	-	270754	CM
+143823	-	270743	rul	reworded
+143825	bunbuku	270741	CK
+143839	mookeee	270726	CK	reworded
+143849	mookeee	270717	CM
+143859	-	270707	Eldad
+143874	-	270692	CK
+143893	bunbuku	270673	CK
+143895	-	270671	adjusting
+143903	tommy_san	39937	mraz	reworded
+143907	-	270659	-	reworded
+143912	-	270654	-	reworded
+143916	-	270650	-
+143923	-	270643	-	reworded
+143944	-	270622	CM	reworded
+143950	tommy_san	270616	CK
+143956	KK_kaku_	270610	-
+143974	KK_kaku_	270592	shekitten
+143996	KK_kaku_	270570	CM
+144018	-	38717	CK	reworded
+144033	-	270533	-	reworded
+144049	-	270517	CK	reworded
+144062	-	270504	CM
+144063	KK_kaku_	270503	AlanF_US	reworded
+144107	-	270459	CM	reworded
+144146	-	270420	CK	reworded
+144152	-	270414	shekitten
+144172	-	270394	-
+144184	-	270381	-	reworded
+144185	-	270382	-	reworded
+144195	-	270371	CK
+144198	KK_kaku_	270367	orge
+144204	-	270361	CM
+144215	-	270350	-	reworded
+144222	-	270343	-
+144224	-	270341	-	reworded
+144266	-	270299	-	reworded
+144279	-	270286	al_ex_an_der	reworded
+144338	-	270227	-	reworded
+144359	-	270206	-
+144395	-	270170	CK	reworded
+144417	-	270148	CK
+144460	-	270105	CK
+144470	-	270095	shekitten	reworded
+144530	-	270035	-	reworded
+144570	tommy__san	269993	jakov	reworded
+144572	small_snow	269992	CK	reworded
+144634	KK_kaku_	269930	JimBreen
+144706	-	269858	CK
+144707	mookeee	269857	-	reworded
+144718	-	269846	CM
+144727	-	269837	CK	reworded
+144756	-	269808	CM	reworded
+144778	-	269786	-
+144779	small_snow	269785	-	reworded
+144797	-	269767	CK	reworded
+144817	-	269726	CK
+144835	-	269729	CK	reworded
+144904	mookeee	269660	CK
+144909	-	269655	CK
+144912	-	269652	-	reworded
+144966	-	269597	Swift	reworded
+145006	-	269557	-	reworded
+145008	small_snow	269555	orcrist
+145013	small_snow	269550	jayefes65	reworded
+145042	small_snow	269521	CK
+145048	-	269515	CM
+145050	-	269513	-	reworded
+145087	-	269477	-	reworded
+145089	-	269474	-
+145100	-	269463	CK
+145102	-	269461	-	reworded
+145122	-	269441	-	reworded
+145130	-	269433	-	reworded
+145140	-	269423	-	reworded
+145159	-	269404	CK	reworded
+145196	small_snow	269367	-	reworded
+145209	-	269354	-	reworded
+145214	-	269349	CK
+145227	mookeee	269336	CM	reworded
+145235	KK_kaku_	269328	-
+145252	mookeee	269311	CM	reworded
+145256	-	269307	CM	reworded
+145259	-	269304	-
+145304	-	269258	mervert1	reworded
+145305	-	269258	mervert1	reworded
+145332	KK_kaku_	269231	CM	reworded
+145347	-	269216	CM	reworded
+145351	-	269212	AlanF_US	reworded
+145359	-	269204	CK
+145362	-	269201	CM
+145370	-	269193	-
+145378	-	269185	CK
+145395	-	269168	CK
+145413	-	269150	CM	reworded
+145436	-	269127	-	reworded
+145455	-	269108	-
+145487	small_snow	258813	CK
+145502	-	269061	CK
+145507	-	269056	-	reworded
+145512	bunbuku	269051	CM	reworded
+145549	-	269013	CM	reworded
+145560	bunbuku	269002	CM
+145566	bunbuku	268996	CK
+145579	bunbuku	268983	CM
+145591	-	268971	-
+145611	-	268951	CK	reworded
+145621	-	268941	CK	reworded
+145625	-	268937	-	reworded
+145628	tommy__san	268934	CK	reworded
+145629	bunbuku	268933	CK
+145648	bunbuku	268914	CK
+145704	-	268848	CM	reworded
+145720	small_snow	268842	CK	reworded
+145744	small_snow	268818	CM	reworded
+145751	mookeee	268811	CM
+145773	-	268774	rul
+145782	-	452255	enwilson
+145807	-	268755	Eldad
+145818	bunbuku	268744	CK
+145874	mookeee	268688	CK
+145889	bunbuku	268673	CK
+145930	-	268632	CK
+145958	-	268604	-	reworded
+145978	tommy__san	268584	-	reworded
+145984	-	268578	-
+145986	-	268576	-	reworded
+146018	small_snow	268544	CK	reworded
+146033	-	268529	-	reworded
+146043	bunbuku	268519	CK
+146058	-	268504	-
+146076	small_snow	268486	-	reworded
+146085	bunbuku	268477	CK
+146091	-	268471	-	reworded
+146106	KK_kaku_	268456	-	reworded
+146127	-	268435	CM
+146135	-	268427	-
+146154	-	268408	-	reworded
+146171	-	268391	-	reworded
+146188	-	268374	CM	reworded
+146190	-	268372	CM
+146195	-	268367	-	reworded
+146208	bunbuku	268354	CK
+146223	-	268339	CK
+146249	bunbuku	268313	CK
+146258	-	268304	-	reworded
+146274	KK_kaku_	268288	-	reworded
+146294	-	268268	-	reworded
+146313	-	268249	CK	reworded
+146329	-	268233	-	reworded
+146391	small_snow	268171	CK	reworded
+146435	-	268127	-
+146436	small_snow	268126	CK
+146438	-	268124	-
+146443	-	268118	sundown	reworded
+146450	-	268112	CM	reworded
+146452	blay_paul	268110	CK	reworded
+146462	mookeee	268100	CM
+146465	-	268097	-
+146472	-	268090	CK
+146481	bunbuku	268081	CK
+146509	-	268053	CK
+146512	-	268050	-
+146513	-	268049	CK
+146521	-	268041	-	reworded
+146539	KK_kaku_	268023	CK
+146556	-	268006	CK
+146566	-	267995	-
+146578	-	267984	CK
+146590	-	267972	CK
+146598	-	267964	-	reworded
+146614	-	267948	-	reworded
+146615	-	267947	-
+146626	-	267936	-	reworded
+146631	-	267930	CK
+146636	-	267925	CK	reworded
+146675	-	267886	-	reworded
+146699	-	267862	-
+146715	terrywallwork	267846	-	reworded
+146735	mookeee	267826	CK
+146742	-	267819	CK	reworded
+146825	Ianagisacos	267736	CK
+146844	-	267717	Zifre
+146856	-	267705	CK
+146867	bunbuku	258672	CK
+146888	-	267673	CM
+146895	-	267666	AlanF_US	reworded
+146919	-	267642	CK
+146942	-	267619	-	reworded
+146961	small_snow	267600	CK
+146969	KK_kaku_	267592	Dejo
+147026	-	267536	-	reworded
+147097	-	267464	papabear
+147116	-	267445	-
+147123	-	267438	CK	reworded
+147134	-	267427	-	reworded
+147158	small_snow	267403	-
+147170	Blanka_Meduzo	267391	-	reworded
+147173	tommy__san	267364	Swift
+147195	KK_kaku_	267366	-	reworded
+147209	bunbuku	267352	CK
+147212	-	267349	CK
+147216	KK_kaku_	267345	-
+147226	-	267335	CM
+147286	-	267274	-
+147294	-	267266	-	reworded
+147320	-	267240	CK
+147330	bunbuku	267230	CK
+147345	-	267215	CK
+147359	-	267201	TRANG
+147390	-	267170	CK
+147396	-	267164	-	reworded
+147400	tommy__san	267160	CK
+147402	-	267158	CK
+147405	-	267155	CM	reworded
+147412	-	267148	CK
+147413	bunbuku	267147	CK
+147434	-	267126	-	reworded
+147436	-	267124	-	reworded
+147440	-	267120	-	reworded
+147460	bunbuku	267100	CM
+147464	-	267096	sundown
+147467	bunbuku	267093	CK	reworded
+147489	-	267071	-	reworded
+147495	small_snow	64601	CK
+147499	-	267061	-	reworded
+147506	bunbuku	267054	CK
+147511	-	267046	-	reworded
+147513	small_snow	267047	voxbubnya
+147514	-	267046	-	reworded
+147531	-	267029	CK
+147544	-	267016	CM
+147567	tommy_san	266993	CM	reworded
+147600	-	266961	CM
+147623	-	266937	-	reworded
+147661	-	266899	Alkrasnov	reworded
+147715	-	266845	CK
+147755	bunbuku	266805	CK
+147775	-	266786	CK	reworded
+147792	bunbuku	266768	CK
+147830	-	266730	-
+147835	tommy__san	266725	CM
+147901	-	266658	CK
+147917	bunbuku	490358	CK
+147939	small_snow	266621	CM	reworded
+147969	-	266590	-	reworded
+147976	-	266583	-	reworded
+147991	bunbuku	266568	CK	reworded
+147997	-	266562	-
+148020	-	266539	-	reworded
+148063	-	266496	-	reworded
+148069	-	266490	-	reworded
+148102	small_snow	266457	CK	reworded
+148103	-	266456	shekitten
+148108	-	266451	CK
+148162	mookeee	266397	Adelpa	reworded
+148180	-	266378	-	reworded
+148202	KK_kaku_	266357	-	reworded
+148206	-	5165604	CarpeLanam
+148208	small_snow	266351	CK
+148215	small_snow	266344	CM
+148239	-	266320	CM	reworded
+148261	-	17349	BraveSentry	reworded
+148271	-	266288	-
+148274	-	266285	CM	reworded
+148276	-	266283	-	reworded
+148282	small_snow	266277	CK	reworded
+148302	-	266257	-
+148309	-	266250	CK	reworded
+148324	-	266235	CM
+148370	-	266189	sundown	reworded
+148390	bunbuku	266168	CK
+148407	-	266152	-	reworded
+148414	-	266145	CK	reworded
+148416	-	266143	-	reworded
+148447	-	266112	CM
+148475	-	40811	CM	reworded
+148478	tommy__san	266081	CM	reworded
+148487	-	266072	-	reworded
+148525	bunbuku	266034	CK	reworded
+148539	bunbuku	266020	CK
+148638	small_snow	265920	-
+148667	-	265892	CM	reworded
+148668	-	265891	-	reworded
+148679	small_snow	265880	CK
+148693	-	265866	-	reworded
+148695	-	265864	CM
+148699	mookeee	251602	CK
+148704	-	265855	-	reworded
+148708	-	265851	rul	reworded
+148732	-	265827	CK	reworded
+148763	-	265796	-	reworded
+148779	mookeee	1212372	CK
+148800	-	265759	CM	reworded
+148810	-	265749	AlanF_US	reworded
+148828	small_snow	265731	CK
+148840	-	265718	CM	reworded
+148866	-	265692	-	reworded
+148906	-	265652	CK
+148909	bunbuku	265649	CK
+148911	-	265647	Eldad
+148913	-	265645	CM
+148935	bunbuku	265623	CK
+148938	bunbuku	265620	CK
+148958	mookeee	265600	CK
+148976	-	265582	CK	reworded
+148988	-	265450	CM
+148994	-	265564	CM	reworded
+149013	-	265545	-	reworded
+149040	small_snow	265518	ArizonaJim	reworded
+149047	-	265511	-
+149053	-	265505	CK
+149065	-	265493	CM	reworded
+149084	-	265474	CK	reworded
+149116	-	265442	CM	reworded
+149121	small_snow	265436	CK
+149137	-	265421	CM
+149138	small_snow	265420	CK
+149140	-	265418	CK
+149162	-	265396	CK
+149183	-	265375	-	reworded
+149234	-	265324	CK	reworded
+149254	KK_kaku_	265304	-
+149284	-	265275	-	reworded
+149359	tommy_san	265199	CK
+149465	-	265092	AlanF_US
+149544	mookeee	265013	sundown	reworded
+149550	-	265008	-	reworded
+149555	-	265002	-	reworded
+149613	-	264945	CK
+149632	-	264926	CM	reworded
+149676	-	264882	-	reworded
+149679	small_snow	264879	Zifre	reworded
+149709	-	264849	-	reworded
+149745	-	239913	CM
+149808	bunbuku	264749	CK	reworded
+149809	-	264750	-
+149817	-	264741	CK
+149832	-	264726	CK
+149977	-	264581	CK
+149978	-	264580	CK	reworded
+150028	-	264529	CK
+150037	-	264520	CK	reworded
+150041	-	264516	CM	reworded
+150047	-	264510	CM	reworded
+150096	-	264461	-	reworded
+150107	-	264450	sundown	reworded
+150126	-	264431	CK	reworded
+150159	-	264398	-	reworded
+150166	-	264391	-	reworded
+150173	-	264384	CM
+150174	-	264383	CK
+150176	-	264381	Eldad
+150178	-	37629	CM	reworded
+150196	-	264361	CM	reworded
+150227	-	264330	CN
+150400	-	264157	CM
+150474	bunbuku	264082	CK
+150475	small_snow	264082	CK
+150493	bunbuku	264064	CK
+150500	small_snow	264057	CC	reworded
+150609	bunbuku	263949	CK	reworded
+150623	-	263935	-	reworded
+150647	-	263910	CK
+150649	-	263908	CK	reworded
+150660	fcbond	263897	-	reworded
+150687	-	263870	CM	reworded
+150694	-	263863	CM
+150699	KK_kaku_	263858	sundown	reworded
+150703	KK_kaku_	263854	CM	reworded
+150707	-	40988	Swift
+150746	-	263811	sundown	reworded
+150759	bunbuku	263798	CK
+150767	bunbuku	263790	CM
+150769	KK_kaku_	263788	CK	reworded
+150781	bunbuku	263775	CM	reworded
+150789	-	263768	CK	reworded
+150801	-	263756	CK	reworded
+150809	-	18358	Dejo
+150815	small_snow	263742	CM
+150842	-	263715	CM	reworded
+150843	-	263714	CK
+150918	mookeee	263637	CK
+150919	Blanka_Meduzo	263638	CK
+150920	-	263639	CK	reworded
+150927	-	263629	-	reworded
+150932	bunbuku	263624	CK	reworded
+150937	-	263619	CK
+150939	-	263617	CK
+150948	KK_kaku_	503853	CK
+150970	-	263586	rul	reworded
+150978	small_snow	263577	CK	reworded
+150980	-	263576	CK
+150981	-	263575	CM
+151003	tommy__san	263553	CM	reworded
+151014	-	263542	Zifre
+151018	-	263538	-	reworded
+151037	bunbuku	263519	CK
+151128	small_snow	263428	-	reworded
+151143	-	263413	-	reworded
+151145	bunbuku	263411	CK
+151178	-	263378	CK	reworded
+151182	-	263374	CK
+151189	-	263367	-	reworded
+151203	KK_kaku_	263354	CM
+151205	bunbuku	263352	CK
+151206	-	263350	CK
+151221	-	263335	-	reworded
+151223	-	263333	-
+151254	-	263302	CK
+151270	bunbuku	249403	CK
+151288	-	263268	CM	reworded
+151304	-	263252	-
+151321	-	263235	-
+151339	-	263217	-	reworded
+151364	-	263192	Eldad
+151378	-	263178	mraz	reworded
+151395	mookeee	263161	CK
+151419	-	263137	CK
+151422	-	263134	-	reworded
+151443	bunbuku	263113	CK
+151484	-	263072	CC	reworded
+151489	-	263067	-	reworded
+151533	-	263023	-	reworded
+151543	-	263013	-	reworded
+151561	-	262995	CK
+151577	-	262979	-	reworded
+151580	-	262976	CC
+151644	bunbuku	23095	CK
+151645	bunbuku	262911	CH	reworded
+151691	-	262865	-	reworded
+151744	tommy__san	262811	CK
+151745	-	262810	CK
+151785	mookeee	248786	CK
+151837	bunbuku	262718	CK
+151844	bunbuku	262710	CK
+151904	bunbuku	262650	CK
+151905	-	262649	CK
+151944	-	9315807	JimBreen
+151979	-	262574	-	reworded
+152033	-	262520	-
+152076	-	262476	CK	reworded
+152087	-	262466	CK
+152096	-	262455	CK
+152098	bunbuku	262454	CM
+152142	-	262409	sundown	reworded
+152176	-	262376	CM	reworded
+152195	-	262355	pne
+152241	-	262309	sundown	reworded
+152309	-	262241	CK
+152363	-	262187	CK	reworded
+152364	-	249480	CM
+152381	tommy__san	262169	CK
+152441	bunbuku	262109	-	reworded
+152521	-	262029	-	reworded
+152526	-	262024	CK
+152533	-	262016	sacredceltic	reworded
+152562	-	261987	CK
+152593	-	261956	CK
+152664	-	261885	-	reworded
+152673	-	261876	shekitten	reworded
+152679	tommy_san	261870	CK
+152681	small_snow	261868	CK
+152712	small_snow	261837	CK
+152721	-	261828	CK	reworded
+152733	small_snow	261797	CK
+152734	-	261815	CK
+152777	-	261772	CK
+152794	-	261754	pne	reworded
+152804	bunbuku	261744	CK
+152818	-	249371	CM	reworded
+152839	-	261708	CK
+152843	-	261704	-
+152874	bunbuku	261672	CK
+152889	-	261657	CM
+152908	-	261637	CK
+152914	-	261632	CM
+152915	-	261630	CK
+152949	-	261596	CK
+152966	-	261579	ddnktr
+153047	bunbuku	253120	CK
+153068	bunbuku	261476	CC	reworded
+153075	-	261469	CK
+153091	-	261453	CM
+153094	small_snow	261450	CK
+153105	-	261439	CK
+153106	-	261438	FlamingTofu	reworded
+153108	bunbuku	261436	CK
+153125	small_snow	261419	CK
+153226	-	261318	CK
+153231	-	261312	-	reworded
+153279	-	261265	sundown
+153295	bunbuku	261249	CK
+153306	small_snow	261238	CK	reworded
+153328	-	261215	CK
+153352	-	261192	CK	reworded
+153353	-	261191	CK	reworded
+153367	-	1540500	JimBreen	reworded
+153399	-	261145	CK	reworded
+153403	mookeee	261142	CK
+153421	-	261123	CK	reworded
+153476	-	261068	-
+153486	-	261057	CK
+153555	-	260988	CM	reworded
+153571	-	260973	CK
+153573	-	260971	CH	reworded
+153581	-	260963	-	reworded
+153653	-	260891	-	reworded
+153660	-	260884	CK	reworded
+153682	-	260861	CM	reworded
+153693	-	260850	-	reworded
+153790	-	260753	CK
+153801	-	260742	-	reworded
+153829	-	260714	-	reworded
+153832	-	260711	-	reworded
+153846	bunbuku	260697	CK	reworded
+153849	mookeee	260694	-	reworded
+153860	-	260683	-
+153864	bunbuku	260678	CK
+153896	-	260647	CK	reworded
+153905	-	260637	CM	reworded
+153967	-	260576	CK	reworded
+153978	-	260565	AlanF_US	reworded
+153980	-	260563	-	reworded
+153981	-	260562	shekitten	reworded
+154056	-	260487	-	reworded
+154090	-	260453	CK
+154092	-	260452	Zifre	reworded
+154102	tommy__san	260441	CM
+154158	-	260385	-	reworded
+154195	bunbuku	260348	CM
+154258	-	260285	CK	reworded
+154265	-	260278	CK
+154306	bunbuku	260237	CK	reworded
+154341	-	260201	CK	reworded
+154354	-	260189	-	reworded
+154492	-	260049	-	reworded
+154542	bunbuku	259998	CK
+154547	-	259993	CK
+154640	bunbuku	259900	CK
+154648	-	259892	-
+154676	-	259864	CK
+154687	-	259853	CK	reworded
+154689	-	259851	CK
+154716	-	259824	CM	reworded
+154731	mookeee	259809	CN
+154765	-	259774	CK
+154769	-	259770	CK
+154789	-	259752	-	reworded
+154790	-	259750	-
+154822	-	259717	CK
+154835	-	259703	CK	reworded
+154837	bunbuku	259702	CK
+154866	small_snow	259673	CN
+154872	-	259667	CK
+154876	-	259663	CN
+154894	-	259645	CN
+154933	-	259606	sundown
+154954	-	259585	-	reworded
+154971	bunbuku	259568	CK
+154974	-	259565	sundown	reworded
+155011	-	259528	-	reworded
+155038	-	259501	CK	reworded
+155082	KK_kaku_	259458	-	reworded
+155123	bunbuku	259417	CK	reworded
+155125	-	259414	-	reworded
+155180	bunbuku	259359	CK	reworded
+155185	-	259354	CM
+155193	-	259346	CM
+155207	KK_kaku_	259332	Dejo
+155225	-	1176417	CK
+155231	-	259308	-	reworded
+155234	-	259305	CK
+155242	-	259298	-	reworded
+155253	-	259286	CM	reworded
+155284	-	259255	CK
+155382	bunbuku	259156	CK
+155416	-	259122	CK
+155422	KK_kaku_	259116	CK	reworded
+155434	small_snow	259104	sundown	reworded
+155527	mookeee	259011	AlanF_US
+155538	small_snow	259000	-	reworded
+155548	small_snow	258990	CK
+155593	-	258945	CK
+155623	bunbuku	258915	shanghainese
+155634	tommy_san	258904	CC	reworded
+155659	-	258878	CK	reworded
+155678	bunbuku	258859	CM	reworded
+155680	-	258857	Swift	reworded
+155689	bunbuku	258848	CK
+155703	-	258834	CK	reworded
+155705	-	258832	CM
+155717	small_snow	258817	CK
+155723	small_snow	258814	CC
+155725	bunbuku	258812	CK	reworded
+155733	-	258804	CK
+155744	-	258793	-	reworded
+155745	mookeee	258792	CK
+155768	bunbuku	258770	CK
+155776	tommy__san	258761	-	reworded
+155796	bunbuku	258741	CK
+155804	-	258733	CK	reworded
+155891	-	258646	Aoshiroi	reworded
+155935	-	258601	CK
+155940	-	258596	-	reworded
+155949	-	258587	CK	reworded
+155984	-	258552	CK
+156008	small_snow	258527	CK
+156009	mookeee	258528	-	reworded
+156010	-	258526	CK	reworded
+156037	bunbuku	258499	CK
+156052	bunbuku	258484	CK
+156070	KK_kaku_	258465	CK	reworded
+156122	-	258413	CK
+156183	-	258351	CK
+156198	-	258336	AlanF_US
+156203	-	258331	-	reworded
+156228	bunbuku	258306	CK
+156234	-	258300	-	reworded
+156253	-	258281	CK	reworded
+156434	-	258100	CK
+156443	-	258091	CK	reworded
+156466	small_snow	258068	CK
+156518	bunbuku	258016	CK
+156540	-	257994	slyfin	reworded
+156597	-	257937	-	reworded
+156604	-	257930	-	reworded
+156622	-	257912	CK
+156638	arnab	257896	CK
+156653	-	257881	-	reworded
+156687	-	257847	CK
+156721	bunbuku	257813	CK	reworded
+156744	bunbuku	257790	CK
+156832	bunbuku	257701	CM	reworded
+156844	bunbuku	257689	Eldad
+156855	-	257679	CK	reworded
+156861	-	257673	CK
+156879	small_snow	257654	CC
+156999	mookeee	257535	CN
+157163	-	257370	CK	reworded
+157165	bunbuku	257368	CK
+157170	mookeee	257363	CK	reworded
+157190	tommy__san	257343	CM
+157218	-	257315	-
+157228	small_snow	257305	AlanF_US
+157249	-	257284	-	reworded
+157251	bunbuku	257282	CC	reworded
+157267	tommy_san	257266	CK
+157303	bunbuku	257230	CM
+157304	-	257229	-
+157312	bunbuku	257222	CC	reworded
+157354	-	257179	-
+157365	-	257168	CM	reworded
+157374	-	257159	CK	reworded
+157413	-	257120	-	reworded
+157430	-	257102	-	reworded
+157434	-	257098	-	reworded
+157510	-	257021	CK
+157512	bunbuku	257019	CK
+157528	bunbuku	257003	CK
+157543	-	256988	Dejo	reworded
+157551	-	256980	-	reworded
+157565	-	256966	-	reworded
+157583	-	256948	CM	reworded
+157609	-	256922	-	reworded
+157615	-	256916	AlanF_US
+157665	-	256866	-	reworded
+157697	bunbuku	256834	CK
+157704	-	256827	-	reworded
+157808	-	256723	CK
+157816	bunbuku	256715	CC
+157825	-	256706	CK
+157888	-	256642	CK	reworded
+157906	-	256624	CK
+157953	-	256577	CK
+157958	bunbuku	256572	CK	reworded
+157978	-	256552	-
+158002	-	256528	CK
+158016	bunbuku	256514	CK
+158018	-	256512	CK	reworded
+158029	-	256501	-
+158041	-	256489	-	reworded
+158111	-	256416	CK	reworded
+158181	-	256349	sundown	reworded
+158186	small_snow	256344	CK
+158213	bunbuku	256317	CK
+158222	tommy_san	256308	CN
+158229	-	256301	sundown
+158234	-	256296	CK	reworded
+158251	-	256279	CK
+158385	bunbuku	256145	CK
+158429	-	256101	-	reworded
+158458	-	256071	CK
+158491	-	256038	CK
+158594	-	255935	CM	reworded
+158601	-	255927	CK
+158621	-	255907	-	reworded
+158640	-	255888	CK	reworded
+158661	bunbuku	255867	CK
+158731	-	255797	CK
+158741	KK_kaku_	255787	CK
+158754	-	255775	CK
+158843	bunbuku	255684	CK	reworded
+158871	-	255656	CK
+158891	bunbuku	255637	CK
+158918	-	255608	CK
+158927	bunbuku	255599	CK	reworded
+158938	-	255588	CN
+158945	-	255581	CK
+158983	bunbuku	255543	CK
+159008	trotter	255517	shekitten
+159022	tommy_san	255503	CK
+159080	bunbuku	255445	CK
+159088	-	255437	-	reworded
+159099	-	255426	-	reworded
+159112	KK_kaku_	255413	CK
+159177	bunbuku	255348	CC
+159194	-	255330	CM
+159215	-	255309	CM
+159230	small_snow	255294	CK
+159254	-	255270	CK
+159320	-	255203	CK
+159340	-	255183	CK
+159349	-	255174	-	reworded
+159388	small_snow	255135	CM
+159419	-	255104	-	reworded
+159424	KK_kaku_	255099	CK	reworded
+159481	bunbuku	248196	CK
+159515	bunbuku	255008	CM
+159520	-	255003	CK
+159548	-	254975	CK	reworded
+159581	-	254942	CK	reworded
+159602	-	254921	CK	reworded
+159645	-	254878	CK	reworded
+159712	small_snow	254810	CK
+159773	KK_kaku_	42234	CK
+159786	-	254736	-
+159791	-	254731	-	reworded
+159872	bunbuku	254650	CN	reworded
+159898	-	254624	-	reworded
+159902	-	254620	papabear
+159914	-	254608	CN
+159917	-	254605	-	reworded
+159921	-	254601	CK
+159922	-	254600	CK	reworded
+159969	-	254552	-
+159984	-	254538	CK
+159998	-	253379	CK	reworded
+160010	-	254512	CK
+160012	-	254510	-	reworded
+160033	small_snow	8573674	JimBreen
+160037	-	254485	-	reworded
+160105	bunbuku	254416	CK	reworded
+160106	-	983789	CK
+160191	arnab	254330	ddnktr	reworded
+160201	arnab	254320	CM	reworded
+160208	arnab	254313	CM	reworded
+160254	-	254267	-	reworded
+160255	-	254266	CM	reworded
+160303	-	254218	-	reworded
+160376	bunbuku	254145	CM	reworded
+160381	-	254140	-	reworded
+160407	-	254113	-	reworded
+160436	-	254085	CK
+160459	-	254062	CM	reworded
+160499	small_snow	254022	CK	reworded
+160503	-	254018	CM
+160525	-	253996	CC
+160574	bunbuku	253946	CK
+160629	-	253891	-	reworded
+160665	KK_kaku_	253855	CK	reworded
+160679	bunbuku	253841	-	reworded
+160690	bunbuku	253830	CK
+160710	-	253810	-	reworded
+160805	-	253713	CK	reworded
+160850	-	253668	CM	reworded
+160869	-	253620	CK	reworded
+160888	-	253630	hecko	reworded
+160923	bunbuku	253595	-	reworded
+160928	-	253590	CK
+161065	-	253453	CN
+161092	-	253426	-	reworded
+161157	-	253361	CK	reworded
+161173	small_snow	253345	mamat
+161180	-	253338	-	reworded
+161194	bunbuku	253324	-	reworded
+161309	bunbuku	253209	CK
+161310	mookeee	253208	CC	reworded
+161315	small_snow	253202	CK
+161338	-	253179	CK	reworded
+161395	-	253122	CM	reworded
+161397	KK_kaku_	253120	CK
+161408	-	253109	-	reworded
+161412	bunbuku	253105	CK	reworded
+161415	-	253102	CK
+161417	Kaede	66214	CC	reworded
+161441	-	253075	CN
+161442	-	253074	-	reworded
+161486	-	252134	-	reworded
+161597	-	68825	-	reworded
+161647	-	252869	-	reworded
+161653	bunbuku	252863	CM
+161656	-	252860	-	reworded
+161698	-	252818	-	reworded
+161715	-	63997	CK
+161749	-	31609	CK
+162012	-	252503	CK
+162015	-	252499	-	reworded
+162054	-	252461	-
+162168	-	252347	CK
+162206	-	252308	CK
+162207	-	252307	CK
+162212	tommy_san	252301	CK
+162220	bunbuku	252294	CK
+162222	MethodGT	252292	CK
+162229	-	252285	Dejo	reworded
+162236	-	252278	CK
+162243	bunbuku	252271	CC	reworded
+162261	bunbuku	252253	CK
+162267	-	252247	-	reworded
+162278	-	252236	CK	reworded
+162306	tommy_san	252208	CK
+162337	-	252177	CK	reworded
+162377	-	252137	-	reworded
+162425	-	252088	CK
+162444	-	252070	CK
+162507	-	252007	CK
+162522	-	251992	-	reworded
+162584	tommy_san	251930	sacredceltic
+162609	-	251905	shekitten
+162620	small_snow	251894	CK	reworded
+162624	-	251890	-	reworded
+162626	-	251888	-
+162643	bunbuku	251872	CK	reworded
+162657	-	251857	CK
+162664	-	251850	CK
+162716	bunbuku	251797	-	reworded
+162738	bunbuku	251777	U2FS	reworded
+162800	-	251713	Zifre	reworded
+162811	-	251702	CK	reworded
+162815	-	251698	-	reworded
+162847	bunbuku	251666	CK
+162940	-	251573	-
+162943	-	251570	CK
+162945	-	251568	CK
+162960	-	251553	CM
+162971	-	251542	sundown	reworded
+162974	-	251539	-
+163102	bunbuku	251410	CK
+163138	-	251374	CK
+163140	-	251372	CK
+163149	-	251363	CK
+163186	-	251326	CN
+163190	bunbuku	251322	CK
+163203	-	251309	-	reworded
+163312	tommy_san	251200	CK
+163365	small_snow	251147	CK
+163369	small_snow	251143	CK
+163376	-	251135	CK
+163396	-	251115	Lumi
+163409	arnab	251103	CK
+163410	arnab	251102	CM
+163453	-	251059	CK
+163466	-	251046	-	reworded
+163492	bunbuku	251020	-	reworded
+163496	mookeee	251016	CN
+163535	small_snow	250977	CK
+163536	-	250976	CK
+163667	-	250845	-	reworded
+163678	-	250833	-	reworded
+163724	-	250787	CM
+163789	bunbuku	250722	CK
+163796	bunbuku	250714	CK	reworded
+163801	bunbuku	250708	CK
+163804	-	250707	CK
+163827	-	250683	-	reworded
+163849	tommy__san	321482	-	reworded
+163965	tommy__san	250545	CK
+164036	-	250474	-	reworded
+164087	-	250423	shekitten
+164122	-	250388	CK
+164140	-	250370	-	reworded
+164142	-	250368	CK	reworded
+164147	-	250363	shekitten	reworded
+164165	kylewii	250345	CK	reworded
+164171	-	250339	Eldad	reworded
+164229	-	250280	mamat
+164258	bunbuku	250252	CK
+164261	bunbuku	250248	CK
+164263	-	250246	CK
+164274	tommy_san	250235	CK
+164280	-	250229	CK
+164337	-	250172	CK
+164364	-	250145	CK
+164402	-	250106	-	reworded
+164412	-	250096	CK
+164502	Blanka_Meduzo	250006	CK
+164503	-	250005	Dejo	reworded
+164524	-	249984	CM	reworded
+164529	-	249979	-
+164568	-	249939	-	reworded
+164645	-	249862	CK
+164663	-	249844	-	reworded
+164722	-	249785	-	reworded
+164783	bunbuku	249724	CK	reworded
+164822	-	249685	CK	reworded
+164869	-	249638	-	reworded
+164883	-	249624	CM	reworded
+164886	bunbuku	249621	CK
+164898	-	249609	-	reworded
+164973	-	1973021	davearms
+165028	-	249478	-	reworded
+165038	-	249468	CH
+165044	-	249462	CN	reworded
+165075	-	249431	-	reworded
+165110	-	249396	CK
+165145	bunbuku	249361	CK
+165158	-	249348	-
+165182	-	249324	CK
+165184	-	249322	-	reworded
+165227	mookeee	249279	-	reworded
+165282	-	249224	-	reworded
+165287	-	249218	CH
+165320	-	249185	CK	reworded
+165326	-	249179	-
+165374	-	247820	CK	reworded
+165378	KK_kaku_	249127	CK
+165390	-	249115	CK
+165436	KK_kaku_	249069	pip
+165459	-	249046	CK
+165471	small_snow	249034	CK
+165477	bunbuku	249028	CM
+165506	mookeee	248999	-	reworded
+165529	-	248976	CK	reworded
+165546	mookeee	248959	CK
+165556	small_snow	248949	-	reworded
+165569	-	248936	sundown	reworded
+165590	KK_kaku_	248915	CN
+165627	bunbuku	248878	CK
+165668	KK_kaku_	248837	CK
+165692	-	22935	CM
+165707	bunbuku	248798	-	reworded
+165719	mookeee	248786	CK	reworded
+165728	bunbuku	248777	CK	reworded
+165743	-	248762	CM
+165744	-	248761	-	reworded
+165745	-	248760	CK	reworded
+165746	bunbuku	248759	-
+165829	small_snow	248675	CK
+165882	-	248622	-	reworded
+165940	-	248564	-	reworded
+165971	-	248533	-	reworded
+165980	-	248524	CK
+166008	mookeee	248496	CM
+166009	-	248495	CK
+166015	bunbuku	248489	CK
+166018	-	248486	CK
+166052	-	248452	CN
+166098	bunbuku	248406	CK	reworded
+166100	-	248404	CK
+166101	-	248403	CK
+166186	-	248318	CK
+166197	-	248308	CK
+166204	-	248299	CM	reworded
+166274	bunbuku	248230	CM
+166340	-	248164	-	reworded
+166350	-	248153	CK	reworded
+166358	-	248145	-	reworded
+166383	-	248120	-	reworded
+166410	pierrephi	248093	CM	reworded
+166422	bunbuku	23095	CK
+166426	-	248077	CK
+166438	-	248065	CC
+166513	-	247989	CK
+166588	-	247914	-
+166590	-	247912	CK
+166601	-	247901	-
+166609	-	247893	CK	reworded
+166624	-	247878	CK	reworded
+166715	-	247787	CK
+166735	-	247767	-	reworded
+166736	bunbuku	36512	CK	reworded
+166753	-	247749	CK	reworded
+166793	-	247709	-	reworded
+166804	-	247698	Swift	reworded
+166836	-	247666	CM	reworded
+166942	tommy__san	247560	CK
+166960	-	247542	CK	reworded
+167000	-	247502	Dejo	reworded
+167047	-	247455	CK
+167082	-	57728	CC	reworded
+167090	small_snow	247412	sundown	reworded
+167098	-	247404	-	reworded
+167252	-	247249	CK	reworded
+167436	-	247065	CM	reworded
+167442	-	247059	CM	reworded
+167539	-	246961	-	reworded
+167611	-	246889	CK	reworded
+167691	-	246809	CM
+167692	-	246808	CK
+167749	-	246750	CK	reworded
+167756	-	246743	CK
+167780	-	246719	CK
+167822	-	246677	CK	reworded
+167829	bunbuku	246670	CK
+167846	-	246652	al_ex_an_der	reworded
+168003	bunbuku	246493	CM
+168031	-	246465	CK	reworded
+168150	-	246345	Babelball
+168155	-	246337	papabear	reworded
+168185	tommy__san	246309	sundown
+168205	-	246289	CK	reworded
+168206	-	246288	CK
+168207	-	246287	CM
+168217	-	246277	-
+168237	-	246256	CK
+168241	tommy_san	246252	CM
+168244	bunbuku	246249	CK
+168249	-	246244	-	reworded
+168250	-	246242	AlanF_US	reworded
+168312	bunbuku	246181	CK
+168316	-	246177	-	reworded
+168329	-	246164	CK
+168331	-	246162	CM	reworded
+168332	-	246160	-	reworded
+168334	-	246159	-	reworded
+168343	tommy__san	246150	-	reworded
+168357	-	246136	-	reworded
+168360	-	246133	-	reworded
+168369	tigro1973	246123	sundown
+168375	-	246117	CM
+168382	-	246110	-
+168404	bunbuku	246088	CK
+168474	-	246017	CK
+168482	small_snow	246010	CK
+168487	-	246005	-
+168525	bunbuku	245966	CK
+168530	-	245962	voxbubnya
+168604	-	245888	CM	reworded
+168623	-	245866	Dejo	reworded
+168676	bunbuku	245815	CK
+168686	-	245804	-	reworded
+168714	tommy__san	245777	CK
+168719	-	245772	CK	reworded
+168737	-	245754	-
+168845	-	245645	-
+168856	small_snow	245634	CK
+168929	small_snow	245560	-	reworded
+168954	-	21231	CK	reworded
+168955	tommy__san	245532	CP	reworded
+168968	-	245519	Zifre
+168979	bunbuku	245508	CK	reworded
+168994	bunbuku	245493	CK
+168996	-	245491	-	reworded
+169003	-	245484	-	reworded
+169008	-	245479	CK
+169013	arnab	245474	-
+169088	-	245399	-	reworded
+169095	bunbuku	245392	CM
+169107	-	245380	CK	reworded
+169110	-	245375	CM	reworded
+169114	-	245373	-
+169125	KK_kaku_	245362	-	reworded
+169127	wakatyann630	245360	CK
+169173	-	245314	CK	reworded
+169219	-	245268	papabear	reworded
+169247	-	245239	-	reworded
+169281	-	245204	-	reworded
+169295	tommy__san	245191	-	reworded
+169299	-	245187	CM	reworded
+169300	-	245186	-
+169301	-	245185	CK
+169314	-	245172	Zifre
+169351	-	245134	CK
+169387	-	44024	orcrist	reworded
+169437	-	245048	CK
+169440	small_snow	245046	-
+169506	-	244980	-	reworded
+169510	mookeee	244976	CM	reworded
+169512	bunbuku	244969	CK
+169529	-	244957	CK	reworded
+169533	-	244953	CM
+169564	bunbuku	244921	CK	reworded
+169577	small_snow	244909	CK	reworded
+169654	bunbuku	69373	shekitten	reworded
+169661	-	244825	CK
+169667	bunbuku	244819	adjusting
+169712	bunbuku	244774	CM	reworded
+169713	-	244773	Luornu
+169812	-	244674	CK
+169839	-	244647	CK
+169863	bunbuku	244623	CK	reworded
+169868	tommy__san	244618	CK
+169900	huizi99	244586	CK
+169961	small_snow	244525	CK	reworded
+169985	-	244501	CK
+170138	-	244346	CN
+170156	-	244327	CK
+170161	-	1541855	JimBreen	reworded
+170170	-	244314	-
+170177	-	244307	CK	reworded
+170201	bunbuku	244283	CK
+170206	-	244278	sundown
+170250	-	244234	papabear
+170253	-	244231	-	reworded
+170255	tommy__san	244229	CK	reworded
+170266	-	244218	-	reworded
+170270	-	244214	shekitten
+170284	-	244199	CK
+170288	Yassan	244195	papabear	reworded
+170292	KK_kaku_	244191	CK
+170293	-	244190	-	reworded
+170297	-	244186	-	reworded
+170326	-	244157	CK
+170359	-	244124	-	reworded
+170408	tommy__san	244075	sundown	reworded
+170450	-	244032	-
+170456	-	244027	-	reworded
+170519	mookeee	22966	CK
+170534	-	243947	-
+170535	-	243948	CK	reworded
+170536	KK_kaku_	243946	AlanF_US
+170566	-	243916	-
+170570	-	2307	Dejo
+170577	KK_kaku_	243905	CM	reworded
+170580	-	243902	-
+170622	bunbuku	243860	CK	reworded
+170670	tommy__san	243812	CK
+170732	-	243749	-	reworded
+170775	-	243705	-	reworded
+170804	small_snow	243676	CN
+170810	-	243670	-	reworded
+170815	-	243665	-	reworded
+170837	-	243643	shekitten	reworded
+170862	bunbuku	243618	CK	reworded
+170864	KK_kaku_	243616	-	reworded
+170873	bunbuku	243607	CK
+170878	-	1312579	Eldad
+170898	bunbuku	243582	CM
+171001	-	243478	-	reworded
+171017	mookeee	243463	CM	reworded
+171080	mookeee	243398	CK
+171150	bunbuku	243327	CK
+171152	-	243325	-	reworded
+171153	-	243324	CK	reworded
+171164	-	243313	-	reworded
+171184	bunbuku	243293	CK	reworded
+171222	-	243255	CK
+171230	-	243247	CK	reworded
+171263	mookeee	243214	-	reworded
+171292	small_snow	243184	Dejo	reworded
+171295	mookeee	243181	CK
+171300	-	243177	-	reworded
+171315	bunbuku	243162	CK
+171317	-	243159	CK
+171338	-	243137	-	reworded
+171346	-	243129	CM	reworded
+171359	-	243116	CK
+171367	-	243108	CK
+171373	-	243102	-
+171384	small_snow	243091	-	reworded
+171414	bunbuku	243061	CK	reworded
+171417	small_snow	243057	-	reworded
+171427	-	243048	CM
+171429	-	243046	CN	reworded
+171440	-	243034	xtofu80	reworded
+171475	-	243000	Lumi
+171478	-	242998	CK
+171487	-	242987	Eldad	reworded
+171491	KK_kaku_	242983	CK	reworded
+171517	-	242425	CK
+171520	mookeee	242956	CK
+171528	small_snow	242947	CC
+171537	bunbuku	242939	CK	reworded
+171543	tommy_san	242932	CK
+171576	bunbuku	242899	CK
+171597	-	242878	CK
+171608	-	242869	CM	reworded
+171660	KK_kaku_	242815	-	reworded
+171676	-	242798	-	reworded
+171717	-	242758	adjusting	reworded
+171778	-	51842	CK
+171822	KK_kaku_	242653	Swift
+171867	-	242608	CM	reworded
+171869	-	242605	-	reworded
+171911	-	242563	AlanF_US	reworded
+171912	mookeee	242564	CK
+171968	-	242507	-	reworded
+171973	bunbuku	242502	CC
+171980	-	242495	CK	reworded
+172146	-	242329	CK
+172166	xtofu80	242309	CK
+172173	bunbuku	242301	CK
+172187	-	242288	CK
+172194	-	242281	CM	reworded
+172216	bunbuku	242259	CM
+172268	tommy__san	242206	CK	reworded
+172277	-	242198	sundown
+172291	small_snow	242185	CK
+172302	-	242173	CM
+172345	bunbuku	242130	CK
+172356	-	242119	-	reworded
+172375	-	242101	CK
+172415	small_snow	242060	CK
+172420	-	242055	CK
+172435	small_snow	242040	-	reworded
+172443	-	242032	-	reworded
+172454	small_snow	242021	CC	reworded
+172460	-	242015	CK
+172478	-	241997	-
+172500	small_snow	241975	Lumi_alt	reworded
+172518	bunbuku	241957	CK
+172536	-	65878	CK
+172550	-	241925	CM
+172576	-	241899	-	reworded
+172680	bunbuku	241795	CK
+172740	small_snow	241734	-
+172752	tommy__san	241722	CM
+172807	bunbuku	241666	CK
+172860	-	241613	CM	reworded
+172879	KK_kaku_	241594	sundown
+172882	small_snow	241591	CK
+172888	KK_kaku_	241585	-	reworded
+172911	arnab	241562	papabear
+172959	small_snow	241514	CK
+172960	-	241513	-
+172969	-	241504	CK
+172981	-	241492	CM	reworded
+173005	-	241468	-
+173026	-	241447	-	reworded
+173033	-	241440	CM	reworded
+173071	-	241401	CK	reworded
+173072	-	241400	-
+173075	-	241397	-	reworded
+173077	-	241395	-
+173078	tommy__san	241394	-	reworded
+173080	-	241391	-	reworded
+173083	-	241389	-	reworded
+173115	-	241356	-	reworded
+173125	-	241346	CM	reworded
+173150	-	241321	CK
+173167	-	241304	CM	reworded
+173181	-	241290	-	reworded
+173198	-	241273	sundown	reworded
+173214	-	241257	-	reworded
+173222	bunbuku	241249	CK
+173224	-	241247	CM
+173237	-	241234	CM	reworded
+173254	-	241217	CK
+173267	mookeee	241204	Eldad	reworded
+173278	-	241193	-	reworded
+173292	-	241179	-	reworded
+173334	-	241136	CK
+173340	-	241131	voxbubnya
+173350	-	241120	CK	reworded
+173391	-	241079	CM	reworded
+173437	small_snow	241033	Dejo
+173445	-	241026	CK	reworded
+173447	-	241023	al_ex_an_der	reworded
+173479	bunbuku	240991	CK
+173481	huizi99	240989	CK
+173484	-	240984	Eldad
+173494	-	813321	CM
+173516	-	240954	CM
+173518	-	240952	Eldad	reworded
+173523	-	240947	CK
+173529	-	240941	CK	reworded
+173533	-	240937	liashi	reworded
+173536	-	240934	-	reworded
+173544	-	240926	-	reworded
+173551	-	240919	-	reworded
+173558	-	240912	CM
+173619	-	240851	-
+173629	-	240841	-	reworded
+173635	-	240835	CM	reworded
+173646	-	240824	-
+173662	bunbuku	240806	CK
+173741	mookeee	240729	-	reworded
+173749	-	240721	-	reworded
+173771	bunbuku	240698	CK
+173783	-	240687	CK
+173789	-	240682	sundown	reworded
+173792	-	240678	-	reworded
+173841	tommy__san	1584073	CK	reworded
+173879	-	2863859	JimBreen	reworded
+173895	KK_kaku_	240575	sundown	reworded
+173915	bunbuku	240555	CK
+173929	-	240541	Swift	reworded
+173955	-	240515	CM	reworded
+173964	-	240505	CM	reworded
+173990	-	240480	CM	reworded
+174005	-	240465	Lumi_alt
+174014	bunbuku	240456	CK
+174023	-	240447	sundown	reworded
+174079	-	240391	-	reworded
+174089	-	240381	-
+174095	-	240375	-	reworded
+174157	-	240313	-	reworded
+174163	-	240307	Lumi	reworded
+174173	-	240297	CK
+174180	-	240290	CM
+174216	bunbuku	240253	CK
+174232	-	240237	trotter	reworded
+174244	-	240225	CK	reworded
+174304	small_snow	240165	Zifre	reworded
+174366	bunbuku	240103	CK
+174432	-	240037	-
+174440	bunbuku	240029	CK	reworded
+174455	-	240014	CM
+174462	-	240007	Miktsoanit	reworded
+174466	Sim5634	240002	-	reworded
+174467	bunbuku	240003	CM	reworded
+174478	-	239991	CK
+174492	bunbuku	48137	CM
+174493	-	239976	-
+174502	-	239967	CK
+174513	bunbuku	1222981	CK
+174536	bunbuku	239933	CK
+174540	bunbuku	239929	CK
+174549	small_snow	239920	CK
+174560	KK_kaku_	239909	shanghainese	reworded
+174575	KK_kaku_	239894	CK
+174584	-	239886	CK
+174585	-	239884	-	reworded
+174590	-	239879	-	reworded
+174593	-	239876	Zifre
+174610	-	239859	CM	reworded
+174615	KK_kaku_	239854	-
+174675	-	239794	CM	reworded
+174676	-	239793	CK
+174696	-	239772	Dejo
+174698	-	239770	CM
+174713	KK_kaku_	239755	CM
+174792	-	239676	-	reworded
+174804	-	239664	CK
+174823	mookeee	239645	CM
+174861	small_snow	239606	CK
+174885	-	239582	CM	reworded
+174931	-	239536	CM	reworded
+174932	-	239535	CK	reworded
+174936	-	239531	CK
+174975	-	239492	sundown
+174977	-	239490	-	reworded
+174979	-	239488	CK
+174982	-	239485	-	reworded
+174984	-	9779163	JimBreen	reworded
+175001	-	239466	CK
+175020	-	239448	CK	reworded
+175034	bunbuku	239433	CK	reworded
+175051	-	239416	kebukebu
+175062	bunbuku	239404	CK
+175081	-	239385	CM	reworded
+175111	-	239355	CK	reworded
+175122	-	239344	-	reworded
+175142	small_snow	239324	CK	reworded
+175146	huizi99	239320	CK
+175147	-	239319	-
+175164	-	239302	CK
+175199	small_snow	239267	CK
+175200	tommy__san	239266	AlanF_US	reworded
+175202	tommy__san	239264	-	reworded
+175222	-	239244	-	reworded
+175242	-	239224	shekitten
+175252	-	239214	CK
+175256	-	239210	shekitten	reworded
+175260	small_snow	239206	shekitten	reworded
+175275	blay_paul	239191	blay_paul
+175288	-	239178	CK
+175320	-	48285	CK
+175337	-	239129	CK
+175343	bunbuku	239123	CK
+175348	-	239118	CK	reworded
+175350	-	239116	CK
+175378	small_snow	239088	CK	reworded
+175386	Ianagisacos	239078	orcrist
+175392	-	239074	CK	reworded
+175395	-	239070	CM
+175400	-	239065	sundown	reworded
+175431	-	239033	CN
+175437	small_snow	239028	shekitten	reworded
+175470	-	238995	-	reworded
+175473	-	238992	-	reworded
+175505	-	238960	CK
+175535	bunbuku	238930	CK
+175551	bunbuku	238914	CN
+175596	tommy__san	238869	CK	reworded
+175605	KK_kaku_	238860	CK	reworded
+175608	tommy__san	238857	CK
+175610	small_snow	238855	CK	reworded
+175618	-	238846	-	reworded
+175619	-	238847	al_ex_an_der	reworded
+175621	-	238844	shekitten
+175631	arnab	238834	jakov
+175638	bunbuku	238828	CK
+175650	arnab	238815	CM
+175653	tommy__san	238812	-	reworded
+175679	-	238786	sundown
+175696	arnab	238769	CK
+175699	kame	238766	timmartin
+175700	arnab	238765	CK
+175753	-	238712	sundown
+175771	-	238694	CK
+175810	-	238655	CK	reworded
+175860	small_snow	238605	CK
+175900	-	238565	-	reworded
+175904	-	238561	-	reworded
+175925	-	238541	CK
+175948	-	238517	-
+175954	-	238511	CK
+175959	-	238506	sundown	reworded
+175995	KK_kaku_	238470	CM	reworded
+175997	-	238467	CK
+176026	-	238439	-	reworded
+176041	-	238424	-	reworded
+176087	bunbuku	238139	CK
+176090	-	238375	-	reworded
+176100	-	238365	jakov
+176107	-	238358	CK
+176133	-	238331	CK	reworded
+176146	-	238319	CK	reworded
+176155	-	238310	-
+176173	-	238292	-
+176188	bunbuku	48477	CK
+176197	KK_kaku_	238268	-
+176202	-	238263	-	reworded
+176203	-	238262	-
+176223	-	238242	CK	reworded
+176224	-	238239	-	reworded
+176261	-	238202	CK
+176265	-	238199	-	reworded
+176278	-	238186	-	reworded
+176279	-	238185	CK	reworded
+176285	-	238180	CM	reworded
+176290	-	238174	CK
+176309	-	238155	-	reworded
+176320	-	238144	-	reworded
+176351	bunbuku	238113	CK	reworded
+176355	-	48464	CK
+176376	-	238089	CM	reworded
+176382	-	238082	CM	reworded
+176390	-	238074	-	reworded
+176401	-	238063	CM
+176433	-	238031	CM	reworded
+176435	-	238028	-	reworded
+176445	-	238019	CK
+176468	-	237996	CK
+176489	-	237975	-	reworded
+176535	-	237929	-	reworded
+176543	tommy_san	237921	CM	reworded
+176590	bunbuku	237873	CK
+176591	-	237872	CK
+176640	-	237823	-	reworded
+176650	-	237812	CK
+176654	-	48597	CK
+176656	-	237806	CK
+176657	-	237805	sundown	reworded
+176662	-	237800	CK
+176663	-	48597	CK
+176674	-	237788	-	reworded
+176677	-	237785	CM	reworded
+176680	-	237782	adjusting	reworded
+176682	-	237780	CM
+176689	KK_kaku_	237773	CK	reworded
+176691	-	237771	Auride	reworded
+176696	-	237766	-	reworded
+176701	-	237761	rul	reworded
+176713	-	237749	-	reworded
+176714	bunbuku	237748	CK
+176717	-	237745	CK
+176752	-	237710	CK
+177011	-	15859	CK
+177042	-	15890	Lisandro586	reworded
+177085	-	15933	CK
+177103	-	15951	Eldad
+177166	-	16015	Swift	reworded
+177211	-	16061	CK	reworded
+177217	small_snow	500541	blay_paul
+177221	-	16070	CK	reworded
+177263	-	16113	CK
+177368	bunbuku	16218	CK	reworded
+177372	-	16222	kebukebu	reworded
+177379	-	16229	CN	reworded
+177387	bunbuku	16237	CK
+177393	tommy__san	16242	Zifre	reworded
+177435	-	16285	CK	reworded
+177469	small_snow	16320	adjusting
+177501	-	16350	CK	reworded
+177552	bunbuku	16403	CK
+177613	-	16465	CK
+177669	-	16521	CK
+177709	-	16560	Swift
+177756	-	16050	Swift
+177768	-	16620	Zifre	reworded
+177901	-	16753	CC	reworded
+177913	mookeee	16765	CK
+177936	-	16788	orcrist	reworded
+177953	-	16805	Dejo	reworded
+177960	-	375488	CK
+177992	-	16844	CK	reworded
+177996	-	16848	Stalwartlover	reworded
+178013	-	16866	Zifre	reworded
+178016	-	16868	papabear	reworded
+178018	-	16870	CM
+178035	-	16885	CK
+178084	-	16935	Fanki
+178098	bunbuku	16950	CK
+178109	-	16961	CM	reworded
+178114	-	395439	CK
+178135	-	16986	rul
+178186	-	17038	papabear	reworded
+178272	-	17124	papabear	reworded
+178312	-	17164	Zifre	reworded
+178335	KK_kaku_	17187	CK	reworded
+178341	-	17193	Zifre	reworded
+178376	-	17228	Swift	reworded
+178402	-	17254	Swift	reworded
+178430	-	17282	Swift	reworded
+178457	-	17308	CK
+178476	-	17329	corvard	reworded
+178510	small_snow	17362	CK
+178551	-	17403	CK	reworded
+178644	-	17497	Zifre	reworded
+178656	-	17509	Zifre	reworded
+178667	bunbuku	17519	CK
+178737	mookeee	17589	CK
+178739	-	17593	dawnbreaksopen	reworded
+178933	bunbuku	17787	CK
+178997	-	17852	Zifre
+179019	bunbuku	17874	BraveSentry
+179144	bunbuku	18000	CK	reworded
+179245	-	18101	BraveSentry
+179251	small_snow	18108	BraveSentry
+179252	bunbuku	18109	brauliobezerra
+179253	KK_kaku_	18110	Zifre
+179258	-	18115	Zifre
+179273	-	18130	Zifre	reworded
+179279	arnab	18135	CK
+179301	-	18157	papabear
+179321	-	18177	CK
+179343	-	18200	AlanF_US	reworded
+179349	small_snow	18206	CK
+179378	KK_kaku_	18236	Zifre
+179424	-	18281	AMIKEMA	reworded
+179429	-	18287	auxitt	reworded
+179455	-	18313	CK
+179474	-	18332	Zifre	reworded
+179475	-	18333	Eldad
+179524	-	18382	CK
+179525	-	18383	AlanF_US
+179528	Christophe	18386	CK	reworded
+179532	mookeee	18391	Zifre	reworded
+179537	mookeee	18395	Zifre
+179560	-	18417	CK
+179561	-	18419	J_S
+179565	-	18422	CK
+179573	-	18431	Zifre	reworded
+179621	-	18479	J_S
+179632	-	18490	Zifre	reworded
+179646	-	18504	Zifre	reworded
+179651	bunbuku	18508	CK	reworded
+179680	KK_kaku_	18514	CK	reworded
+179683	bunbuku	18514	CK	reworded
+179689	small_snow	18548	CK
+179705	-	18565	CK	reworded
+179712	-	18571	CK	reworded
+179726	Blanka_Meduzo	18587	CK
+179729	KK_kaku_	18505	orcrist
+179736	small_snow	18595	Swift	reworded
+179746	-	18554	Zifre	reworded
+179747	small_snow	18606	AlanF_US	reworded
+179760	small_snow	18619	Zifre
+179795	-	18654	Zifre
+179829	KK_kaku_	18688	Zifre
+179834	-	18694	CK
+179856	bunbuku	18715	CH
+179874	KK_kaku_	18734	piksea	reworded
+179929	-	18788	Zifre	reworded
+179965	-	18824	Zifre	reworded
+180054	-	18914	Zifre	reworded
+180083	-	18943	CM	reworded
+180084	tommy_san	18944	CK
+180096	mookeee	18956	AlanF_US
+180116	-	18976	LittleBoy
+180122	-	18982	CK	reworded
+180123	-	18983	spockofvulcan
+180127	-	18987	zhekka	reworded
+180131	-	18991	shekitten	reworded
+180139	-	18997	jmfcomo	reworded
+180161	bunbuku	19022	shekitten	reworded
+180166	bunbuku	19027	LittleBoy
+180217	tommy__san	19079	CK	reworded
+180219	-	19081	CK
+180301	-	19097	U2FS
+180316	-	19107	shekitten	reworded
+180319	-	19110	Duck	reworded
+180343	KK_kaku_	19118	Sokian	reworded
+180366	-	19138	shekitten	reworded
+180388	-	19160	CH	reworded
+180456	-	19188	shekitten
+180462	-	19195	CK
+180482	-	19208	shekitten
+180504	-	19219	CK
+180541	-	19234	fishda
+180578	-	19245	shekitten
+180581	bunbuku	19248	mccarras	reworded
+180622	-	19258	shekitten	reworded
+180882	-	19268	CK
+181517	KK_kaku_	19269	al_ex_an_der	reworded
+181522	tommy__san	19274	al_ex_an_der	reworded
+181873	-	19319	CN
+182097	small_snow	19347	CC	reworded
+182120	tommy__san	19366	CK
+182132	-	19372	fishda	reworded
+182133	-	19375	Dejo
+182204	-	7960464	JimBreen
+182223	small_snow	19432	CK	reworded
+182269	-	19460	CK
+182295	wat	19478	CK
+182323	-	19502	Objectivesea
+182330	-	19510	CK	reworded
+182332	-	19512	CK
+182350	KK_kaku_	19527	CK
+182360	KK_kaku_	19538	shekitten
+182361	-	19537	fishda	reworded
+182363	-	19540	CK
+182402	-	19579	shekitten	reworded
+182438	bunbuku	19611	CK	reworded
+182611	-	19748	Swift
+182643	bunbuku	19776	CK
+182676	-	19807	shekitten	reworded
+182725	-	19852	shekitten	reworded
+182726	-	19854	AlanF_US
+182763	-	19883	RJH	reworded
+182765	bunbuku	19885	shekitten	reworded
+182766	mookeee	19887	auxitt	reworded
+182772	small_snow	19891	CM	reworded
+182817	bunbuku	19937	CK
+182843	-	19963	fishda	reworded
+182886	bunbuku	20007	CK	reworded
+182893	bunbuku	20014	CK	reworded
+182900	-	19984	CK
+182904	-	20025	CK	reworded
+182905	-	20026	CK
+182907	-	20028	CK	reworded
+182946	KK_kaku_	20065	CK
+182952	mookeee	20073	AlanF_US	reworded
+182955	-	20076	fishda	reworded
+182965	-	20086	Swift
+183002	-	20122	CK
+183030	small_snow	20151	CK
+183033	mookeee	20155	Zifre	reworded
+183034	-	20156	mccarras	reworded
+183070	-	20193	CK	reworded
+183071	-	20192	Truthwatch3r	reworded
+183132	-	20254	CC
+183135	bunbuku	20257	CK
+183136	bunbuku	20258	Objectivesea	reworded
+183142	-	20264	AlanF_US	reworded
+183150	-	20271	CK	reworded
+183215	-	20337	Truthwatch3r	reworded
+183217	-	20339	Objectivesea
+183218	KK_kaku_	20340	CK
+183230	bunbuku	20352	CK
+183231	bunbuku	20353	CK
+183254	small_snow	20377	sundown
+183316	small_snow	20439	CK	reworded
+183318	-	20441	CK
+183342	-	20466	arademaker
+183343	-	20465	fishda	reworded
+183345	-	20468	CK	reworded
+183347	-	20470	CK	reworded
+183370	-	20493	fishda	reworded
+183385	-	20508	CK
+183395	-	20518	CK	reworded
+183410	bunbuku	20533	Eldad
+183414	bunbuku	20535	CK
+183451	bunbuku	20574	CK
+183538	bunbuku	20661	CK
+183584	-	20707	blay_paul	reworded
+183602	-	20724	CK
+183661	-	20784	Zifre	reworded
+183662	-	20785	Zifre
+183670	-	20793	CK	reworded
+183690	-	20813	shekitten
+183693	Lurid	20816	CK	reworded
+183700	-	20823	Zifre
+183703	bunbuku	20826	AlanF_US	reworded
+183716	-	20839	CK	reworded
+183721	-	20844	Zifre	reworded
+183743	-	20866	CK
+183754	mookeee	20877	shekitten	reworded
+183762	small_snow	20884	CK
+183793	-	20916	Zifre
+183808	bunbuku	20930	CK
+183812	huizi99	20935	CK
+183815	-	20938	fishda
+183819	small_snow	20943	auxitt	reworded
+183827	-	20951	Zifre	reworded
+183843	-	20967	ToxicFriu	reworded
+183844	-	20968	CK	reworded
+183846	-	20970	CK
+183852	-	20976	Zifre
+183859	-	20983	Zifre	reworded
+183862	-	20986	CK
+183885	bunbuku	21011	CM
+183891	small_snow	21016	CK	reworded
+183893	-	21018	CK	reworded
+183906	-	21032	kremel
+183920	-	21044	CE
+183948	jth	21074	Dejo	reworded
+183950	-	21076	Swift
+183952	-	21078	CK	reworded
+183969	-	21096	CK	reworded
+183982	-	21108	Swift	reworded
+183991	-	21120	Swift	reworded
+184049	-	21177	CK	reworded
+184055	-	21183	CK	reworded
+184068	-	21196	CK
+184075	-	21203	CK
+184077	-	21204	CK
+184082	-	21210	CK
+184096	-	21224	CK	reworded
+184099	-	21227	CK	reworded
+184103	mookeee	21231	CK
+184105	-	21233	fishda	reworded
+184110	mookeee	21238	CK
+184113	bunbuku	21241	CM
+184120	small_snow	21248	fishda
+184128	-	21256	fishda	reworded
+184130	-	21258	CK	reworded
+184132	-	21260	CK
+184188	-	21316	magnificentgoddess	reworded
+184190	-	21318	shekitten
+184226	tommy_san	1866535	Spamster	reworded
+184235	-	21363	B_C
+184242	-	21370	letsgolanguages	reworded
+184267	bunbuku	21395	CK
+184305	mookeee	21433	fishda
+184338	-	21466	secnyt
+184361	-	21489	Stalwartlover	reworded
+184373	bunbuku	21501	CK
+184379	small_snow	21507	kremel	reworded
+184409	small_snow	21537	CK
+184429	-	21556	Eldad
+184433	small_snow	21561	CK	reworded
+184444	small_snow	21572	Zifre
+184483	-	21611	Zifre
+184509	-	21637	Zifre	reworded
+184527	-	21655	Zifre	reworded
+184539	bunbuku	21667	CK	reworded
+184555	bunbuku	21683	CS
+184565	bunbuku	21692	CK	reworded
+184597	-	21725	shekitten
+184629	-	21758	CK
+184639	-	21767	CK
+184661	-	21789	Objectivesea	reworded
+184667	-	21795	gin
+184681	KK_kaku_	21809	User105223	reworded
+184689	-	21817	CK
+184703	-	21832	Eldad	reworded
+184720	KK_kaku_	21848	shekitten	reworded
+184731	bunbuku	21859	CK
+184852	-	21983	CK
+184864	small_snow	21995	CK
+184920	-	22052	shekitten	reworded
+184931	KK_kaku_	11420719	DJ_Saidez	reworded
+184933	-	22064	Lurid	reworded
+184970	-	22101	CK	reworded
+185016	bunbuku	22147	CK	reworded
+185027	bunbuku	22158	bekindtoall
+185028	-	22159	CK
+185029	-	22160	U2FS
+185035	bunbuku	22166	CK	reworded
+185060	-	22191	Grst4Ntmlgystz485791	reworded
+185068	-	22199	Swift	reworded
+185082	bunbuku	22213	CK
+185090	Blanka_Meduzo	22221	CK
+185092	-	22223	Grst4Ntmlgystz485791	reworded
+185094	bunbuku	22225	CK
+185095	-	22226	Luornu	reworded
+185097	-	22227	CK
+185098	tommy__san	22229	CK
+185106	-	22237	Grst4Ntmlgystz485791
+185141	-	22272	catimini	reworded
+185144	-	22275	CK
+185154	-	22285	auxitt
+185166	KK_kaku_	22297	CK	reworded
+185170	-	22301	CK
+185180	-	22311	gin
+185181	bunbuku	22312	Melvin05
+185239	-	22371	bekindtoall	reworded
+185246	-	22379	CK	reworded
+185249	-	22381	CK	reworded
+185315	-	22447	CK
+185326	-	22458	letsgolanguages	reworded
+185353	wat	22485	bekindtoall	reworded
+185360	mookeee	22492	GiggyMantis	reworded
+185390	-	22522	CH
+185412	-	22544	ToxicFriu	reworded
+185422	-	22554	GiggyMantis	reworded
+185430	-	22442	CK
+185431	-	22442	CK
+185442	-	22574	CK	reworded
+185457	KK_kaku_	355631	Hautis	reworded
+185479	-	22611	CK	reworded
+185487	-	22619	meidan	reworded
+185513	small_snow	22645	CK
+185519	bunbuku	22651	CK
+185521	-	22654	CM
+185537	-	22669	CK
+185552	mookeee	22684	aka_aj	reworded
+185562	z000	22694	CH	reworded
+185582	-	22714	Zifre	reworded
+185608	bunbuku	22740	CK	reworded
+185624	mookeee	22757	tsani	reworded
+185632	-	22764	ToxicFriu	reworded
+185640	-	22772	CK	reworded
+185647	-	22779	Ivan24	reworded
+185679	-	22811	CK	reworded
+185683	-	22815	Dejo
+185684	bunbuku	22816	CK
+185694	-	22826	CK
+185703	-	22835	auxitt	reworded
+185709	-	22840	CK	reworded
+185710	-	22842	CK
+185721	-	22853	CK	reworded
+185725	-	22857	letsgolanguages	reworded
+185742	-	22874	CK	reworded
+185750	xtofu80	22882	kremel
+185782	-	22914	CK	reworded
+185795	-	22926	CK	reworded
+185806	-	22938	CK	reworded
+185836	bunbuku	22968	CK	reworded
+185841	-	22973	auxitt	reworded
+185866	-	22998	CK
+185868	-	23000	kremel
+185878	kotobuki	23010	spockofvulcan	reworded
+185882	-	23015	CK	reworded
+185901	-	23033	CK
+185912	-	23044	NoahAB	reworded
+185921	-	23052	CK	reworded
+185922	-	23054	al_ex_an_der	reworded
+185926	-	23058	Swift	reworded
+185955	-	23087	NoahAB	reworded
+185972	bunbuku	23104	CC
+186003	-	23135	CK	reworded
+186006	-	23138	shekitten	reworded
+186019	-	23151	Ivan24
+186029	-	23162	CK
+186042	-	23175	CK
+186060	-	23193	CK
+186107	-	23240	CH	reworded
+186109	-	23242	al_ex_an_der	reworded
+186119	-	23253	Swift	reworded
+186146	bunbuku	23280	CK
+186185	-	23319	Swift
+186200	-	23334	Swift	reworded
+186225	-	23360	kremel
+186246	-	23381	Zifre
+186259	Blanka_Meduzo	23394	Swift
+186275	-	23410	Swift	reworded
+186278	-	23414	Swift
+186288	-	23424	CK
+186292	-	23428	CK
+186295	-	23431	CK
+186300	-	23436	auxitt	reworded
+186319	-	23454	Swift	reworded
+186322	-	23457	Swift	reworded
+186336	-	23472	CK
+186438	-	23574	CK	reworded
+186439	bunbuku	23575	CK
+186446	-	23582	auxitt	reworded
+186451	-	23587	CK	reworded
+186459	small_snow	23594	CK
+186476	-	23611	CK
+186512	KK_kaku_	23648	letsgolanguages
+186523	-	23659	CK
+186529	-	23665	CK
+186542	bunbuku	23678	CK
+186553	-	23689	CC	reworded
+186559	bunbuku	23695	CK
+186562	small_snow	23698	Eldad	reworded
+186570	-	23706	CK	reworded
+186587	small_snow	23723	CM
+186590	-	23726	boink	reworded
+186593	-	23729	auxitt	reworded
+186596	bunbuku	23732	CK
+186605	small_snow	23741	CK	reworded
+186610	-	23746	Objectivesea	reworded
+186625	-	23761	CK
+186626	-	23762	auxitt	reworded
+186646	bunbuku	23782	CK
+186655	-	23791	CM
+186684	bunbuku	23813	CK	reworded
+186687	tommy__san	23823	CK
+186706	-	23842	CK	reworded
+186714	-	4496353	CK
+186727	-	23863	CK
+186741	-	23877	Dejo
+186745	-	23881	shekitten	reworded
+186753	-	23889	auxitt	reworded
+186766	-	23902	CK	reworded
+186771	bunbuku	23907	CK	reworded
+186772	-	23908	Dejo
+186774	tommy__san	23910	Dejo	reworded
+186775	-	23911	CK
+186809	-	23946	auxitt	reworded
+186864	-	24001	shekitten	reworded
+186867	-	24004	Ivan24
+186870	-	24008	shekitten	reworded
+186878	-	24015	Ivan24	reworded
+186913	bunbuku	24050	CK
+186959	-	24096	CK
+186978	small_snow	24115	CK
+186992	-	24130	auxitt	reworded
+187006	tommy__san	24143	Zifre
+187036	-	24173	CM	reworded
+187052	-	24189	CK
+187060	small_snow	24197	CK
+187063	-	24200	CK
+187112	small_snow	24250	CM
+187129	-	24266	auxitt	reworded
+187146	-	24283	zmah47jr	reworded
+187153	-	24290	ToxicFriu	reworded
+187165	bunbuku	24302	Zifre	reworded
+187188	bunbuku	24307	CK	reworded
+187210	bunbuku	1415683	CK
+187277	-	24414	RJH	reworded
+187283	KK_kaku_	24420	CK
+187360	KK_kaku_	24497	CK
+187403	-	24540	CK
+187417	-	24553	CK
+187431	tommy__san	24568	CK
+187448	bunbuku	24585	CK
+187463	-	24602	Luornu	reworded
+187464	small_snow	24601	mamat
+187468	-	24605	boink	reworded
+187499	-	24636	CK
+187524	-	24661	CM
+187608	bunbuku	24746	CK	reworded
+187642	-	24780	CK	reworded
+187663	small_snow	24803	CK
+187685	-	24823	CK
+187700	-	16502	CK
+187703	-	537811	blay_paul
+187708	-	24848	Luornu	reworded
+187747	-	24886	speedwell	reworded
+187759	verbum	1288	CK
+187781	-	24920	CK	reworded
+187812	-	24951	Eldad	reworded
+187903	-	25042	CK
+187976	small_snow	25115	carlosalberto	reworded
+187985	-	25124	CH
+188002	KK_kaku_	913535	Scott	reworded
+188051	bunbuku	25190	CK
+188091	-	25230	Luornu	reworded
+188117	bunbuku	25256	CK
+188119	bunbuku	25258	CK
+188179	jmdesp	25319	jmdesp	reworded
+188220	-	25360	CK
+188222	-	25362	CK
+188232	-	25371	sundown	reworded
+188239	small_snow	25379	CK
+188240	bunbuku	-	-
+188240	bunbuku	25380	CK
+188253	-	25394	CK
+188277	KK_kaku_	25419	CK
+188284	-	25426	CK	reworded
+188330	-	25473	Bilberry
+188394	bunbuku	25538	CK
+188421	small_snow	25564	CK	reworded
+188425	bunbuku	25568	auxitt
+188427	-	25569	CK
+188429	-	25572	Eldad	reworded
+188430	-	25573	Luornu
+188447	-	25590	Luornu	reworded
+188449	mookeee	25592	hcbowman
+188468	bunbuku	25611	CK
+188478	-	25621	CK	reworded
+188484	-	25614	madhatter5	reworded
+188492	-	25636	auxitt	reworded
+188494	-	25638	Zifre
+188497	-	25642	AMIKEMA	reworded
+188508	-	25652	CK
+188511	-	25655	CK
+188543	small_snow	25688	auxitt
+188547	tommy__san	25692	AlanF_US	reworded
+188549	small_snow	25696	Teangloir
+188566	-	25711	CK
+188581	-	25726	trieuho	reworded
+188604	-	25749	CK
+188607	-	25753	shekitten
+188626	small_snow	25771	CK	reworded
+188633	bunbuku	25779	CK
+188650	bunbuku	25796	CK
+188666	-	22322	CK
+188677	small_snow	25823	CK
+188678	small_snow	25824	CK
+188685	small_snow	25831	CK
+188700	-	25846	AlanF_US
+188711	-	25857	AlanF_US
+188715	-	25861	auxitt	reworded
+188717	-	2092132	JimBreen
+188724	-	25871	CK
+188743	-	19946	Dreamk33
+188745	-	25891	CK
+188753	-	25899	Luornu	reworded
+188767	-	25913	CK
+188770	tommy__san	25916	CK
+188792	-	25938	CK	reworded
+188794	small_snow	25940	Auride	reworded
+188808	small_snow	25955	CK	reworded
+188907	small_snow	26054	CK
+188949	-	26095	CK
+188964	small_snow	26112	bluepie88	reworded
+188967	-	26115	auxitt	reworded
+188968	-	26114	CK
+188973	-	26120	timmartin
+188997	-	26143	CN
+189005	-	26152	auxitt
+189008	-	26155	CN
+189014	-	26161	CK	reworded
+189069	-	26216	CK	reworded
+189084	-	26231	CK	reworded
+189118	-	26265	CK
+189119	-	26265	CK
+189138	-	26284	CK
+189162	-	26309	Objectivesea
+189163	-	26310	CK	reworded
+189164	-	26311	speedwell
+189231	bunbuku	26378	CK
+189261	-	26408	sacredceltic
+189327	small_snow	26474	keegi	reworded
+189353	bunbuku	26501	slyfin
+189354	small_snow	26502	CK	reworded
+189358	-	26506	speedwell	reworded
+189359	-	26507	CK
+189362	small_snow	26510	keegi
+189379	mookeee	26530	CK
+189417	-	26568	auxitt
+189427	-	26578	auxitt
+189440	-	26591	auxitt	reworded
+189441	-	26592	CK
+189484	mookeee	26635	frpzzd	reworded
+189491	small_snow	26642	Tangobango	reworded
+189510	small_snow	26662	shekitten	reworded
+189518	-	26670	blay_paul	reworded
+189528	-	26680	blay_paul
+189543	bunbuku	26696	CK
+189563	-	26716	CK
+189574	-	26727	CK
+189587	-	26740	CK
+189616	bunbuku	26767	CK
+189660	small_snow	26813	CK	reworded
+189662	-	26815	sundown	reworded
+189677	-	26830	leo_eich65	reworded
+189697	-	26851	mexicanhere
+189704	-	26858	CK
+189705	mookeee	26859	CK	reworded
+189757	bunbuku	26911	CM	reworded
+189844	-	27000	Lily_at_School	reworded
+189853	-	27009	shekitten	reworded
+189868	-	27024	frpzzd	reworded
+189885	-	27041	CK
+189890	small_snow	27046	CK
+189891	-	27047	CK
+189892	KK_kaku_	27048	CK
+189904	bunbuku	27060	CK	reworded
+189908	bunbuku	27064	CK
+189928	-	27084	sundown	reworded
+189937	-	27093	CK
+189953	-	27108	CK
+189957	-	27113	al_ex_an_der
+189962	-	570322	Scott	reworded
+189968	tommy__san	27124	CK
+189992	-	27148	CM	reworded
+189995	small_snow	27152	Luornu	reworded
+190001	-	27157	CK	reworded
+190013	-	27169	sundown	reworded
+190014	KK_kaku_	27170	CK	reworded
+190024	bunbuku	27180	CK
+190027	-	27183	CK
+190035	bunbuku	456157	lukaszpp
+190039	-	27195	al_ex_an_der	reworded
+190043	small_snow	27198	CK
+190077	-	27233	auxitt	reworded
+190093	mookeee	27249	CK
+190098	bunbuku	27254	CK
+190133	small_snow	1224481	CK
+190141	bunbuku	27298	CK
+190201	-	27359	CK	reworded
+190232	small_snow	-	-	reworded
+190232	small_snow	27390	zvzuibqx	reworded
+190240	bunbuku	27397	CK
+190320	-	27478	CK
+190334	-	27492	auxitt	reworded
+190362	-	27520	CH
+190440	-	27599	Objectivesea	reworded
+190473	-	27634	ToxicFriu	reworded
+190488	KK_kaku_	27649	auxitt
+190498	-	27659	CK
+190598	-	27758	CK	reworded
+190614	small_snow	27774	Babelball
+190619	-	27779	CK	reworded
+190620	-	27781	frpzzd
+190654	-	27814	AlanF_US	reworded
+190663	-	27821	CK
+190669	bunbuku	27829	CK
+190725	bunbuku	27885	CK
+190733	-	27893	Luornu	reworded
+190753	-	27914	CK	reworded
+190767	-	27926	CK
+190768	-	27929	speedwell	reworded
+190771	-	27931	CK	reworded
+190778	-	27938	CK	reworded
+190787	-	27947	frpzzd
+190800	-	27960	CK
+190825	-	27985	Lumi
+190834	tommy_san	27994	CK
+190934	-	28094	CK
+190960	-	28120	CK
+191000	-	28159	CK
+191010	KK_kaku_	28170	CK	reworded
+191041	bunbuku	28201	-	reworded
+191048	bunbuku	28208	AlanF_US	reworded
+191052	mookeee	28212	CK
+191072	-	28232	CM
+191074	-	28234	CK
+191079	-	28239	CK
+191083	-	28243	AMIKEMA	reworded
+191099	mookeee	28259	CK
+191113	-	28273	CK
+191119	-	28279	Dejo	reworded
+191129	-	28289	CK	reworded
+191137	-	28297	al_ex_an_der	reworded
+191182	-	28342	CK
+191186	-	28346	CM
+191205	small_snow	28365	CK
+191217	small_snow	28379	CK
+191219	-	28380	Kat
+191227	KK_kaku_	28388	Dejo
+191233	-	28394	CK
+191244	-	28405	Dejo	reworded
+191256	-	28416	Eldad	reworded
+191267	small_snow	28428	CK	reworded
+191304	small_snow	28465	Swift	reworded
+191347	small_snow	28509	Swift
+191366	-	28528	Dejo	reworded
+191409	-	28571	CK	reworded
+191413	-	28575	CM
+191463	-	28625	CK
+191501	bunbuku	28664	CK	reworded
+191517	-	28679	Swift	reworded
+191531	-	28694	Swift	reworded
+191545	small_snow	28706	CM
+191555	-	28719	CK	reworded
+191556	-	28718	CM
+191591	-	28754	CK	reworded
+191595	mookeee	28758	al_ex_an_der	reworded
+191603	-	28767	Dejo	reworded
+191606	-	28769	AlanF_US	reworded
+191611	-	28774	CK	reworded
+191629	-	28792	CM
+191634	-	28797	CK
+191645	-	28808	CK	reworded
+191690	bunbuku	28853	trieuho	reworded
+191711	-	28875	Dejo
+191748	-	28910	CK
+191751	small_snow	28913	CS
+191808	small_snow	28970	AlanF_US	reworded
+191813	-	28975	CK
+191878	-	374651	CK
+191885	-	29047	CM	reworded
+191903	-	29065	Dejo	reworded
+191943	bunbuku	29104	CK
+191962	-	29124	CM	reworded
+191978	-	29140	blay_paul
+191980	KK_kaku_	29142	CK
+191995	-	29158	CK	reworded
+192022	mookeee	29184	CM	reworded
+192031	-	29193	CK	reworded
+192056	-	29218	Yepthatscool
+192059	bunbuku	29221	CK	reworded
+192064	-	29225	trieuho	reworded
+192068	small_snow	29230	CM	reworded
+192070	small_snow	29232	CM	reworded
+192095	-	29257	CN
+192144	-	29307	CK
+192166	-	29329	trieuho	reworded
+192197	-	29361	bmorsello	reworded
+192219	Blanka_Meduzo	29383	CK
+192236	-	29399	Dejo
+192239	KK_kaku_	29402	CK
+192267	-	29429	CM	reworded
+192280	bunbuku	29443	CK
+192282	-	29445	Dejo
+192296	small_snow	29459	kwes2	reworded
+192300	-	29463	Dejo
+192319	-	29482	Dejo
+192339	-	29502	User19745	reworded
+192340	-	3620497	JimBreen
+192346	-	29509	CK
+192354	bunbuku	29518	CK
+192362	small_snow	29526	CK	reworded
+192369	-	29533	LittleBoy	reworded
+192401	-	29565	CN
+192484	tommy__san	29648	CM
+192504	bunbuku	29668	CK	reworded
+192511	-	29675	AlanF_US	reworded
+192526	-	29690	Dejo
+192532	bunbuku	29696	CK
+192538	bunbuku	29702	CP
+192570	-	29734	zvzuibqx
+192577	-	29741	CK
+192582	-	29746	Dejo	reworded
+192617	tommy__san	29780	CK
+192624	-	29787	xiaomo	reworded
+192668	-	29832	User19745	reworded
+192707	-	29872	CK
+192727	KK_kaku_	29893	Catriona	reworded
+192728	-	29894	Zifre	reworded
+192733	bunbuku	29899	CK	reworded
+192764	-	29930	CK	reworded
+192778	-	29944	al_ex_an_der	reworded
+192818	-	29973	CM	reworded
+192821	mookeee	29986	CK	reworded
+192859	-	30025	zzxjoanw
+192915	-	30081	CK	reworded
+192918	-	30084	CM
+192930	bunbuku	30096	CM	reworded
+192932	-	30098	CM
+192933	-	30099	CN
+192965	-	30131	CK
+192972	mookeee	30131	CK
+193045	mookeee	30210	Lars224	reworded
+193052	mookeee	30217	CM
+193053	mookeee	30218	CK	reworded
+193057	small_snow	30222	Dejo	reworded
+193058	-	30223	Mar1L	reworded
+193059	-	30224	Dejo	reworded
+193072	tommy__san	30237	orcrist
+193074	-	30239	CK
+193096	-	20094	Zifre	reworded
+193098	-	30263	AlanF_US	reworded
+193117	mookeee	30282	Dejo	reworded
+193141	bunbuku	30306	CP
+193165	small_snow	30330	orcrist
+193171	small_snow	30336	CK	reworded
+193180	-	30345	Dejo	reworded
+193181	-	30346	CM
+193195	-	30360	MSWindowsinside	reworded
+193206	-	30371	CK
+193207	bunbuku	30372	CK	reworded
+193234	small_snow	30399	CK
+193265	-	30430	Dejo	reworded
+193266	bunbuku	30431	CK
+193344	-	30509	CK
+193354	-	30519	AlanF_US	reworded
+193756	-	30924	CM	reworded
+193757	-	30925	orcrist
+193758	bunbuku	30926	Dejo
+193878	-	31046	CK
+193957	-	31125	CK
+193964	-	31132	AlanF_US	reworded
+194040	-	31209	CK
+194097	bunbuku	31266	CK	reworded
+194112	-	31281	slyfin	reworded
+194128	small_snow	31297	CK	reworded
+194137	small_snow	31306	CK
+194152	bunbuku	31321	CK	reworded
+194174	small_snow	31343	AlanF_US
+194201	bunbuku	31371	CK	reworded
+194219	-	31392	CK	reworded
+194266	bunbuku	350898	human600
+194343	-	31516	AlanF_US	reworded
+194368	-	31541	AlanF_US	reworded
+194375	arnab	31549	CK
+194381	small_snow	31553	Eldad	reworded
+194390	bunbuku	31563	CK
+194440	-	31614	CK
+194488	bunbuku	31661	CK
+194578	-	31750	CM	reworded
+194625	small_snow	31798	CK	reworded
+194630	-	31803	CP	reworded
+194636	-	31810	CP	reworded
+194658	-	31831	CN	reworded
+194691	bunbuku	31864	Eldad
+194699	-	31872	CK
+194727	KK_kaku_	31900	CN
+194900	-	10533489	CK	reworded
+194922	-	32096	ToxicFriu	reworded
+195031	KK_kaku_	32205	CK	reworded
+195039	KK_kaku_	32213	CK
+195074	small_snow	32247	AlanF_US
+195103	-	32277	CK
+195132	-	32306	Dejo	reworded
+195190	-	32364	mcq
+195194	-	32368	CN
+195215	-	32389	CN
+195235	-	32409	Dejo
+195236	Blanka_Meduzo	32410	mcq	reworded
+195239	bunbuku	32413	CK	reworded
+195261	bunbuku	32435	CK	reworded
+195271	small_snow	32445	bmorsello	reworded
+195319	Kaede	32493	Catriona	reworded
+195374	KK_kaku_	32548	Dejo	reworded
+195395	-	32568	CK
+195414	bunbuku	32588	CK
+195433	bunbuku	32606	CK
+195437	bunbuku	32612	CM
+195461	KK_kaku_	32636	CK
+195481	tommy__san	32655	CK
+195559	-	32733	CM	reworded
+195595	small_snow	32769	CM	reworded
+195635	-	32809	CK	reworded
+195639	-	32813	AlanF_US	reworded
+195666	-	32840	CK	reworded
+195669	bunbuku	32843	carlosalberto	reworded
+195675	-	32841	Zifre
+195676	small_snow	32851	CM	reworded
+195710	-	32885	une_monica
+195817	-	32992	CK
+195823	-	32998	AlanF_US	reworded
+195851	-	33026	AlanF_US	reworded
+195855	small_snow	2073712	CK
+195859	bunbuku	33033	CK	reworded
+195869	bunbuku	33044	CK	reworded
+195871	-	33047	CK	reworded
+195963	-	33138	AlanF_US	reworded
+196043	-	33219	CN
+196050	-	33227	orcrist	reworded
+196060	-	33235	CN
+196088	bunbuku	33264	CN
+196101	-	33279	AlanF_US	reworded
+196152	bunbuku	33328	CK	reworded
+196227	-	33401	CK	reworded
+196246	bunbuku	33423	CK
+196248	small_snow	33425	CK
+196264	small_snow	33443	CM	reworded
+196309	-	33487	CK
+196311	bunbuku	33489	CK	reworded
+196329	blay_paul	33507	CK	reworded
+196384	-	33561	bonney12	reworded
+196405	-	33584	AlanF_US	reworded
+196449	bunbuku	33628	CK
+196457	-	33636	CN
+196474	tommy__san	33653	CM	reworded
+196483	-	19555	CK
+196493	-	33671	CM
+196504	bunbuku	33682	CK
+196535	small_snow	33714	CK
+196538	huizi99	33718	CK	reworded
+196551	small_snow	33730	AlanF_US	reworded
+196557	-	33736	robbieheslop	reworded
+196559	small_snow	33738	CK
+196583	-	33763	AlanF_US
+196611	-	33790	CN
+196612	-	33791	CP	reworded
+196618	mookeee	33797	CP	reworded
+196639	small_snow	33818	CK
+196641	KK_kaku_	33820	CM	reworded
+196645	-	33824	CK
+196663	-	33842	CN
+196752	bunbuku	33931	CN
+196789	bunbuku	33968	CK
+196813	-	33992	AlanF_US	reworded
+196831	small_snow	10548221	JimBreen
+196878	wat	34057	orcrist	reworded
+196887	-	34066	AlanF_US
+196993	-	34173	CN
+196997	-	34176	CK	reworded
+197006	Scott	34186	Scott	reworded
+197036	bunbuku	34216	CK
+197087	-	34268	Swift
+197103	KK_kaku_	34284	Lumi	reworded
+197116	KK_kaku_	34298	Dejo
+197123	-	34304	CN
+197169	small_snow	34351	AlanF_US	reworded
+197175	-	34357	Swift
+197180	small_snow	34362	AlanF_US
+197213	bunbuku	34395	CK
+197258	small_snow	34440	AlanF_US
+197268	KK_kaku_	34450	Swift	reworded
+197315	-	34500	CN
+197333	-	34518	Swift
+197338	tommy__san	34522	CN	reworded
+197354	-	34536	CP	reworded
+197360	-	34546	CN
+197363	-	34549	CN
+197457	-	34643	CM	reworded
+197477	-	34663	AlanF_US
+197567	-	34753	CM
+197588	-	34774	CK	reworded
+197614	KK_kaku_	34800	AlanF_US	reworded
+197622	-	34808	CK	reworded
+197637	-	34823	orcrist	reworded
+197673	-	34859	Swift
+197683	-	34869	AlanF_US
+197700	-	34887	CN
+197743	-	34931	CM
+197745	wakatyann630	34933	CM
+197756	-	34944	CK
+197760	-	34948	AlanF_US
+197790	tommy__san	955383	CK
+197802	bunbuku	34990	CK	reworded
+197834	Scott	1537882	Scott
+197841	-	35030	CN
+197898	-	35087	AlanF_US	reworded
+197942	bunbuku	35131	CK
+197945	small_snow	35135	AlanF_US	reworded
+197962	-	35151	orcrist
+197993	bunbuku	35182	CK
+197997	-	35186	CM
+198028	-	35216	AlanF_US	reworded
+198049	small_snow	35238	CK
+198077	bunbuku	35267	CK
+198096	bunbuku	35285	CK	reworded
+198098	small_snow	35287	CK
+198114	bunbuku	35305	CK
+198151	mookeee	35341	CK
+198161	small_snow	35351	CC	reworded
+198174	bunbuku	35366	CK
+198179	bunbuku	35371	AlanF_US	reworded
+198233	small_snow	35425	CK
+198282	bunbuku	35474	CK
+198292	tommy_san	35484	Nyans	reworded
+198318	-	35510	Eldad
+198322	-	35514	Delian	reworded
+198348	wakatyann630	35541	spockofvulcan	reworded
+198394	-	35585	CM
+198405	-	35595	Dejo	reworded
+198411	-	35602	CK
+198434	small_snow	35625	Sleekkat	reworded
+198441	-	35632	Sleekkat	reworded
+198513	wat	35706	AlanF_US	reworded
+198527	KK_kaku_	35720	orcrist
+198562	KK_kaku_	35756	CM	reworded
+198605	-	35798	CK
+198622	-	35815	Joffrey	reworded
+198654	-	35843	AlanF_US
+198657	bunbuku	35850	Dejo
+198715	-	35908	CK
+198719	small_snow	35912	AlanF_US	reworded
+198721	-	35914	AlanF_US	reworded
+198732	-	35925	AlanF_US
+198734	-	35927	Jesse	reworded
+198748	-	35942	CM	reworded
+198750	-	35944	CK
+198755	-	35950	CK	reworded
+198763	-	35958	CK
+198800	-	35996	CK	reworded
+198806	-	36002	AlanF_US	reworded
+198847	-	36044	Mediabat
+198852	-	36049	magnificentgoddess
+198868	-	36066	CH
+198923	-	36121	CM	reworded
+198948	-	36146	AlanF_US
+198954	bunbuku	36151	CK
+198955	-	36152	Tangobango	reworded
+199011	-	36208	CP	reworded
+199019	tommy__san	12457344	stephenmk
+199023	-	21685	speedwell	reworded
+199052	small_snow	36250	gin	reworded
+199061	small_snow	36258	CK
+199073	tommy__san	36271	CM
+199149	-	36348	CH
+199153	bunbuku	36352	CK
+199174	-	36373	CK	reworded
+199202	-	36403	CK
+199207	-	36407	CK
+199255	-	36442	CK
+199300	-	36502	sundown	reworded
+199301	-	36503	CM	reworded
+199304	-	20094	Zifre	reworded
+199341	-	36543	Delian	reworded
+199358	-	36560	RoyalBee
+199368	small_snow	36569	AlanF_US	reworded
+199407	bunbuku	1112558	CK
+199422	-	36624	CM	reworded
+199478	-	36680	CK
+199480	-	36682	CK	reworded
+199530	-	36732	Dejo	reworded
+199610	-	36812	CE
+199617	-	36819	CK	reworded
+199625	-	36827	Zifre
+199654	-	36856	Dejo	reworded
+199667	-	36869	CK	reworded
+199686	-	36888	CM	reworded
+199687	-	36889	CM
+199691	-	36893	CM
+199704	bunbuku	36906	CK	reworded
+199718	-	36920	CK	reworded
+199720	-	36922	CM
+199750	bunbuku	36953	CK
+199752	-	36955	CK
+199759	bunbuku	36959	CK
+199774	-	36978	CM	reworded
+199814	-	37016	CK
+199848	bunbuku	37050	CK
+199869	mookeee	37071	CK
+199899	-	910519	Shiawase	reworded
+199901	-	37102	CM
+199940	-	37141	CK
+199944	KK_kaku_	37145	CK
+199951	bunbuku	37152	CK
+199962	bunbuku	37163	CK
+199966	bunbuku	37167	CK	reworded
+200020	-	37221	CK
+200041	h_aibe	37242	CK	reworded
+200084	-	37285	CK
+200110	-	37310	CM
+200143	-	37344	CK
+200149	-	37350	CarpeLanam	reworded
+200162	-	37363	CK
+200168	Lurid	643677	CK
+200177	-	37378	CN
+200181	small_snow	37383	CN
+200184	bunbuku	37385	CK
+200253	-	37454	CK	reworded
+200256	-	37457	AlanF_US	reworded
+200276	bunbuku	37477	CM	reworded
+200291	-	37492	AlanF_US	reworded
+200295	-	37496	CM	reworded
+200305	mookeee	37506	mailohilohi	reworded
+200308	-	37509	CK	reworded
+200316	-	37517	CK	reworded
+200324	-	37525	CK
+200327	bunbuku	37528	CK
+200332	-	37487	CS
+200339	small_snow	37528	CK
+200440	KK_kaku_	37641	Ricardo14
+200472	bunbuku	37673	CM	reworded
+200556	-	37757	mailohilohi	reworded
+200612	small_snow	37813	CK	reworded
+200628	-	37829	Leglaine
+200688	small_snow	2699832	CK
+200694	-	37896	AlanF_US	reworded
+200732	tommy__san	37934	CM	reworded
+200749	bunbuku	502511	CK
+200754	small_snow	37956	CK
+200821	-	38024	CM	reworded
+200866	bunbuku	38058	CK
+200872	-	38076	CM	reworded
+200917	bunbuku	38082	CK
+200947	-	38151	CK
+200948	bunbuku	38152	CK
+200971	bunbuku	38176	CK
+201011	-	38216	Zifre	reworded
+201020	KK_kaku_	38225	-
+201041	-	38246	CK
+201088	bunbuku	38294	Zifre
+201130	KK_kaku_	38336	CK
+201143	-	38349	handsomelyian
+201176	small_snow	38383	AlanF_US	reworded
+201221	-	38428	Jesse	reworded
+201227	small_snow	38434	AlanF_US
+201240	-	38447	Alkrasnov
+201265	-	38472	blay_paul
+201323	mookeee	38531	CK	reworded
+201380	bunbuku	38590	CM
+201384	-	38594	Lumi
+201388	small_snow	30188	CM	reworded
+201447	-	8103449	JimBreen
+201448	KK_kaku_	38658	CK
+201465	-	1838	TRANG
+201483	bunbuku	38694	CK
+201521	-	38731	CN
+201563	-	38774	CK	reworded
+201569	-	36489	CK
+201575	-	38784	CK	reworded
+201607	bunbuku	38817	CK
+201645	bunbuku	38820	CK
+201657	bunbuku	38867	CK	reworded
+201675	-	38885	CK
+201729	small_snow	38940	CK
+201731	bunbuku	38943	CK
+201740	-	38951	shekitten	reworded
+201744	tommy__san	38955	CN
+201753	KK_kaku_	38964	sacredceltic
+201819	-	39029	Swift	reworded
+201871	bunbuku	39082	CM
+201873	bunbuku	39084	CK
+201887	-	39098	handsomelyian	reworded
+201888	-	39099	AlanF_US
+201897	bunbuku	39108	CK
+201919	small_snow	22089	CK
+201950	-	39161	CK
+201970	small_snow	38525	CK
+201975	bunbuku	39186	CK
+201979	-	39190	Zifre	reworded
+202002	-	39213	CN
+202003	-	39215	handsomelyian
+202005	-	39216	CK
+202064	-	39276	-	reworded
+202095	-	39307	phiz	reworded
+202096	-	39308	CM
+202119	-	39331	AlanF_US	reworded
+202126	bunbuku	39338	CN
+202137	-	39349	AlanF_US	reworded
+202166	-	39378	CK
+202171	-	39383	Eldad
+202198	-	39410	CK
+202206	KK_kaku_	39418	CM
+202245	bunbuku	39457	CK
+202248	KK_kaku_	39460	zumley
+202257	tommy_san	39470	CK
+202294	bunbuku	39506	CK
+202342	-	39553	orcrist
+202356	-	39567	wwkudu
+202401	-	39612	CM
+202431	-	39642	AlanF_US	reworded
+202432	-	39643	AlanF_US
+202437	bunbuku	39648	CK
+202449	-	39660	adjusting	reworded
+202470	-	39681	shekitten	reworded
+202513	-	39741	AlanF_US
+202519	small_snow	39748	CK
+202527	-	39759	AlanF_US	reworded
+202547	bunbuku	39779	CM	reworded
+202555	mookeee	39789	Plodder	reworded
+202560	-	39794	handsomelyian
+202564	KK_kaku_	39798	Zifre	reworded
+202579	bunbuku	39813	Swift
+202585	KK_kaku_	39820	Swift
+202596	-	39830	Dejo
+202606	small_snow	39840	CM
+202612	-	39846	Swift
+202633	-	39853	orcrist	reworded
+202649	arnab	39883	CM
+202652	-	39886	CM	reworded
+202654	arnab	39888	CK	reworded
+202670	-	39904	CK
+202699	-	39934	-	reworded
+202706	small_snow	39942	AlanF_US
+202730	small_snow	39965	CK
+202805	small_snow	40040	Dejo
+202829	-	40064	CK	reworded
+202835	KK_kaku_	40070	-
+202858	bunbuku	40093	orcrist	reworded
+202860	KK_kaku_	40095	CK
+202930	-	40165	CK
+202943	-	40178	orcrist
+202988	-	40224	AlanF_US	reworded
+202992	small_snow	40227	Eldad
+203014	-	40249	CK
+203027	-	40262	-
+203040	-	40276	al_ex_an_der
+203041	-	40275	magnificentgoddess	reworded
+203042	-	40277	-
+203043	bunbuku	40278	CK
+203060	small_snow	40296	CK
+203062	small_snow	40297	CM
+203075	-	40309	-	reworded
+203085	-	40320	CK	reworded
+203094	-	40329	Swift
+203208	-	40444	shekitten
+203217	-	40453	-	reworded
+203229	bunbuku	24530	CK	reworded
+203238	small_snow	40474	CK
+203271	-	40507	CM	reworded
+203273	-	40509	-	reworded
+203293	bunbuku	40529	CK
+203297	-	40532	CM	reworded
+203358	KK_kaku_	407195	blay_paul	reworded
+203363	-	40601	orcrist	reworded
+203365	-	40604	CM	reworded
+203424	bunbuku	40662	CK
+203438	KK_kaku_	40676	-
+203442	-	40679	CK	reworded
+203450	-	40688	Swift
+203482	-	40695	Zifre
+203493	-	40731	Swift
+203536	-	40774	rul	reworded
+203597	arnab	40835	orcrist
+203616	arnab	40854	CC
+203624	arnab	40862	CK	reworded
+203626	-	40864	CN	reworded
+203635	small_snow	40873	CK
+203661	arnab	40899	CM	reworded
+203678	small_snow	40916	CK
+203724	small_snow	40963	CK	reworded
+203747	small_snow	40987	timmartin	reworded
+203757	-	40997	CM
+203835	-	41076	CM	reworded
+203850	tommy__san	1170417	CK	reworded
+203868	bunbuku	41109	CK
+203873	-	41114	Swift	reworded
+203874	-	41115	Swift
+203875	-	41116	Swift	reworded
+203883	small_snow	41124	sundown	reworded
+203888	small_snow	41129	al_ex_an_der	reworded
+203904	bunbuku	41146	CK
+203958	bunbuku	41200	-	reworded
+204003	-	41245	-	reworded
+204005	-	41248	sundown	reworded
+204044	-	41286	CM
+204072	bunbuku	41314	CC	reworded
+204105	-	41347	AlanF_US	reworded
+204133	small_snow	41375	CK
+204156	-	41398	CM	reworded
+204158	-	41400	CC
+204204	-	41446	Swift	reworded
+204297	-	41507	Swift	reworded
+204322	-	41563	Swift
+204342	-	41583	Swift
+204364	-	41606	rul	reworded
+204445	-	41687	-	reworded
+204449	bunbuku	41691	CK
+204450	bunbuku	31222	furagwa
+204481	-	41723	-	reworded
+204484	small_snow	41726	timmartin	reworded
+204491	-	41733	CK	reworded
+204496	-	41737	shekitten	reworded
+204499	-	41740	CK	reworded
+204500	-	41741	CK
+204563	-	41804	CM
+204574	-	41815	CK
+204593	small_snow	41834	CM	reworded
+204604	-	41845	AlanF_US	reworded
+204608	-	41849	CK
+204631	-	41872	-	reworded
+204711	-	41952	adjusting	reworded
+204726	-	41967	auxitt	reworded
+204760	-	42001	-	reworded
+204763	-	42004	orcrist	reworded
+204782	-	42024	shekitten	reworded
+204801	-	42043	timmartin
+204808	-	42051	CK
+204816	arnab	42058	CK
+204823	small_snow	42065	AlanF_US	reworded
+204826	small_snow	42068	CK
+204870	-	42112	-	reworded
+204871	bunbuku	42113	CK	reworded
+204909	-	42151	CK
+204924	-	42166	orcrist	reworded
+204943	small_snow	42185	rul	reworded
+204959	-	42201	CM
+204984	-	42226	handsomelyian
+205004	small_snow	42247	CM
+205011	-	42253	-	reworded
+205015	-	42257	-	reworded
+205033	bunbuku	42276	CK	reworded
+205089	-	42331	-	reworded
+205098	-	42340	-	reworded
+205124	bunbuku	42366	CM	reworded
+205129	-	42371	rul
+205132	-	42374	CK	reworded
+205149	-	42391	CM	reworded
+205184	-	42427	-	reworded
+205186	-	42428	CM
+205239	-	42481	-	reworded
+205286	-	42528	CS	reworded
+205292	-	42536	CK
+205312	-	42555	CC
+205330	wakatyann630	42572	blay_paul
+205340	-	42582	pip	reworded
+205341	bunbuku	42586	CK
+205370	-	42614	-	reworded
+205475	bunbuku	42720	CC	reworded
+205482	-	42727	CC
+205486	tommy__san	42731	CM	reworded
+205489	-	42735	CK
+205503	-	42746	-
+205533	bunbuku	42778	CM	reworded
+205558	-	42803	CK
+205560	-	42805	CM	reworded
+205583	-	42828	-	reworded
+205632	mookeee	42877	CM	reworded
+205646	-	42891	-
+205709	-	42954	-	reworded
+205712	-	42957	CK
+205719	-	42963	CM	reworded
+205724	-	42969	-
+205727	-	42972	orcrist	reworded
+205761	-	43006	orcrist	reworded
+205767	bunbuku	43011	CK	reworded
+205790	bunbuku	43036	CK	reworded
+205810	-	43056	CK
+205874	-	43120	-	reworded
+205915	-	43160	sundown	reworded
+205953	-	43199	CK
+205956	-	43202	-
+205978	-	43224	AlanF_US	reworded
+206007	-	43253	CK
+206047	bunbuku	43292	CK
+206091	-	43337	CK
+206096	-	43342	CK	reworded
+206104	mookeee	43350	eirik174	reworded
+206107	-	43353	CK	reworded
+206112	small_snow	43358	CK
+206143	-	43390	CK	reworded
+206154	-	43399	CK
+206173	-	43419	CK	reworded
+206180	-	43425	sacredceltic
+206216	-	43462	CM	reworded
+206225	-	43471	-	reworded
+206247	-	43493	CK
+206253	-	43499	orcrist	reworded
+206254	bunbuku	43500	CK	reworded
+206265	bunbuku	43511	CK	reworded
+206266	-	43512	mamat
+206267	-	43513	mamat	reworded
+206269	-	43515	-	reworded
+206281	bunbuku	43527	CK	reworded
+206290	-	43538	-	reworded
+206294	-	43542	CK
+206297	-	43545	CK	reworded
+206318	-	43567	CK
+206326	mookeee	43573	orcrist
+206335	KK_kaku_	43583	orcrist
+206364	-	43613	-
+206369	-	43617	CK
+206405	-	43653	-
+206408	bunbuku	43656	CK	reworded
+206411	-	43659	rul	reworded
+206413	-	43661	CK	reworded
+206431	bunbuku	43679	CK	reworded
+206454	mookeee	43702	CK
+206457	-	43704	-	reworded
+206511	-	43761	-	reworded
+206517	-	43765	CK
+206542	-	43790	-	reworded
+206543	-	43791	orcrist	reworded
+206557	-	43805	Swift	reworded
+206562	-	43810	Jesse	reworded
+206565	-	43813	-	reworded
+206566	-	43814	Swift
+206567	-	43816	Barbiche0	reworded
+206585	-	43833	Swift
+206590	-	43838	CK
+206595	-	43843	Swift	reworded
+206634	bunbuku	43882	CK
+206645	-	43893	-
+206668	-	43916	CK
+206693	bunbuku	43941	CM	reworded
+206701	tommy__san	43949	CC
+206705	-	43953	DylanTonic
+206709	mookeee	43957	CK	reworded
+206725	-	43973	rul	reworded
+206741	-	43989	-	reworded
+206742	mookeee	43990	-	reworded
+206750	-	43993	-
+206760	-	44008	sundown
+206763	small_snow	44012	sundown	reworded
+206772	bunbuku	44020	CM
+206776	-	44024	orcrist
+206782	-	44030	-
+206784	-	44032	CK	reworded
+206798	-	44047	-	reworded
+206812	-	44061	CK
+206813	-	44061	CK
+206835	-	44084	CK	reworded
+206882	-	44131	-	reworded
+206884	-	44133	CK
+206886	-	44135	-	reworded
+206904	-	44153	-
+206912	-	44160	shekitten	reworded
+206926	-	44176	-	reworded
+206934	-	44183	CK
+206944	-	44194	Lumi_alt
+206953	-	44205	-	reworded
+206955	-	44203	CM
+206959	bunbuku	44208	CK	reworded
+206980	-	44230	-
+207009	-	44259	Shiawase	reworded
+207010	tommy__san	44260	CK
+207013	-	44263	CM	reworded
+207019	-	44269	-	reworded
+207020	mookeee	44270	CM
+207085	-	44335	CK	reworded
+207092	-	44342	-	reworded
+207097	-	44347	-	reworded
+207105	-	44355	CK
+207115	-	44366	CK	reworded
+207127	-	44378	orcrist	reworded
+207133	-	44384	AlanF_US
+207136	-	44387	-	reworded
+207163	tommy__san	44414	CM	reworded
+207165	bunbuku	44417	CM	reworded
+207168	-	44419	CK
+207174	-	44425	CK	reworded
+207175	-	44426	-
+207191	mookeee	44442	-	reworded
+207193	-	44444	BE
+207204	-	44455	CK
+207222	-	44473	-	reworded
+207240	-	44491	CK
+207262	-	44513	-
+207271	-	44522	CM	reworded
+207279	-	44530	sundown	reworded
+207319	-	44570	CN	reworded
+207334	bunbuku	44586	CK
+207335	-	44587	-	reworded
+207336	bunbuku	44588	CK	reworded
+207360	-	44612	blay_paul	reworded
+207385	-	44637	-	reworded
+207387	-	44639	-
+207391	-	44643	-	reworded
+207411	-	44664	CM	reworded
+207412	-	44666	CM	reworded
+207415	-	44668	CK	reworded
+207425	-	44678	CM	reworded
+207429	-	44682	CK
+207445	mookeee	44698	CM
+207446	-	44699	AlanF_US	reworded
+207449	-	44702	CM	reworded
+207470	-	44723	CM	reworded
+207474	mookeee	44727	CM
+207489	bunbuku	44742	CK
+207502	-	44755	CM
+207505	bunbuku	44758	U2FS	reworded
+207509	-	44762	CM	reworded
+207526	-	44779	AlanF_US	reworded
+207538	-	44792	-	reworded
+207594	-	44847	orcrist	reworded
+207603	KK_kaku_	44856	-	reworded
+207608	small_snow	44861	CK
+207612	-	44864	CK
+207618	-	44871	-	reworded
+207634	-	44887	-
+207638	-	44891	CK
+207654	-	44907	orcrist	reworded
+207684	-	44937	-	reworded
+207690	bunbuku	44943	CK	reworded
+207707	bunbuku	44961	CK
+207709	-	44963	sundown
+207715	-	44969	-	reworded
+207720	-	44974	orcrist
+207725	-	44979	orcrist
+207731	-	44985	CK
+207744	-	44998	-	reworded
+207766	-	45019	CK
+207774	wakatyann630	45028	CK
+207809	bunbuku	45063	CK	reworded
+207811	-	45064	CM	reworded
+207829	-	45084	CK	reworded
+207839	Blanka_Meduzo	45093	CM	reworded
+207860	-	45117	-	reworded
+207865	-	45122	-	reworded
+207872	-	45128	CK	reworded
+207879	KK_kaku_	45135	CK
+207881	-	45137	CM
+207914	-	45171	-	reworded
+207971	-	45229	CK	reworded
+207979	-	45236	-	reworded
+207991	-	45247	Zifre	reworded
+207992	-	45249	CK
+207999	bunbuku	45256	CK
+208003	-	45260	CM	reworded
+208010	bunbuku	45253	CM
+208015	-	45272	CM	reworded
+208021	bunbuku	45277	CM	reworded
+208051	-	45308	CK
+208072	-	45328	CK
+208081	-	45338	CK	reworded
+208090	KK_kaku_	45347	CM	reworded
+208093	-	45350	-	reworded
+208109	-	45366	CK	reworded
+208142	-	45399	-	reworded
+208147	-	45404	CK
+208165	-	45422	CM	reworded
+208191	-	45448	CM
+208201	-	45458	CK
+208229	-	45486	-	reworded
+208242	-	45499	sundown	reworded
+208248	-	45505	CK	reworded
+208256	-	45513	CM
+208265	-	45522	CK
+208272	mookeee	45529	-
+208302	-	45559	-	reworded
+208317	-	45574	CM
+208321	-	45578	CK
+208322	-	45580	CK
+208331	-	45588	-	reworded
+208340	-	45597	CK
+208360	bunbuku	45617	CM
+208361	-	45618	CK
+208375	-	45632	CK
+208376	-	45634	CK	reworded
+208377	-	45635	CK
+208386	-	45644	-	reworded
+208390	-	45648	-	reworded
+208407	-	45665	CK
+208432	-	45690	-	reworded
+208435	-	45691	-	reworded
+208437	-	45695	-	reworded
+208440	-	45698	CK	reworded
+208448	bunbuku	45683	CK	reworded
+208449	small_snow	45708	CM
+208455	-	45714	CK	reworded
+208457	-	45716	CK	reworded
+208470	KK_kaku_	45729	-
+208485	-	45744	CM	reworded
+208493	-	45752	sundown
+208513	Blanka_Meduzo	45772	CM
+208545	small_snow	45787	sundown
+208549	bunbuku	45808	Dejo	reworded
+208558	-	45817	CK
+208626	KK_kaku_	45885	-
+208639	-	45898	-	reworded
+208677	-	45936	-
+208690	-	45949	-
+208699	-	45958	orcrist	reworded
+208733	KK_kaku_	45992	-
+208735	-	45994	rul	reworded
+208796	-	46055	AlanF_US	reworded
+208800	bunbuku	46059	CM
+208824	-	46083	-
+208842	-	46101	CM	reworded
+208882	-	46142	CK	reworded
+208887	-	46147	-	reworded
+208891	bunbuku	46151	CM	reworded
+208893	-	46154	-	reworded
+208897	-	46158	CM
+208901	-	46161	-
+208912	small_snow	46172	AlanF_US	reworded
+208916	-	46175	fekundulo	reworded
+208931	-	46191	shekitten
+208938	-	46198	Lumi_alt	reworded
+208946	-	46206	Lumi_alt
+208966	small_snow	46226	CK
+208987	-	46247	Zifre	reworded
+208996	-	46256	Eldad	reworded
+209005	-	46265	-	reworded
+209015	-	46275	CK	reworded
+209017	-	46276	CK
+209033	-	46293	CK
+209036	-	46298	CK
+209056	-	46317	CK	reworded
+209083	-	46344	-	reworded
+209114	-	46375	CK
+209153	-	46413	CK	reworded
+209181	-	46443	CK
+209202	-	46463	CK
+209213	-	46474	CK
+209257	-	46516	-	reworded
+209259	-	46520	-	reworded
+209261	-	46521	-
+209271	bunbuku	46531	CM
+209272	-	46533	CK
+209279	-	46540	-	reworded
+209297	-	46558	-
+209301	-	46562	-	reworded
+209302	-	46563	-	reworded
+209307	-	46568	CM	reworded
+209313	-	46573	-	reworded
+209316	-	46577	CK
+209334	-	46595	CM
+209340	-	46601	Hautis
+209353	-	46478	CK
+209409	-	46670	orcrist	reworded
+209415	tommy__san	46676	CM	reworded
+209426	-	46687	-	reworded
+209437	-	46698	-	reworded
+209444	-	46705	CK
+209448	-	46709	al_ex_an_der	reworded
+209474	KK_kaku_	46735	orcrist
+209496	-	46758	CK	reworded
+209504	bunbuku	46766	CM
+209521	-	46783	CK
+209556	-	46818	-
+209559	-	46821	Zifre
+209561	-	46823	CK
+209575	-	46837	AlanF_US
+209602	-	46864	CN
+209603	-	46865	-	reworded
+209621	-	46883	-	reworded
+209629	-	46891	CK
+209632	-	46894	CM	reworded
+209642	-	46904	-
+209661	-	46923	CM	reworded
+209670	-	46932	-	reworded
+209680	bunbuku	46941	CK
+209695	-	46957	CK	reworded
+209726	small_snow	46988	CK
+209767	bunbuku	47030	CK
+209780	-	47043	orcrist
+209797	-	47060	-
+209808	-	47069	-	reworded
+209811	-	47074	-	reworded
+209818	-	47081	CK
+209845	bunbuku	47108	CK
+209865	-	47128	sundown
+209899	-	47162	CK
+209908	-	47151	CK
+209923	-	47186	Sudajaengi	reworded
+209924	-	47187	-
+209969	-	47229	-	reworded
+209975	-	47238	jakov	reworded
+209986	-	47249	-	reworded
+210011	-	47274	-
+210021	bunbuku	47284	CK
+210049	-	47312	shekitten	reworded
+210052	bunbuku	47315	CM
+210069	-	47333	shekitten	reworded
+210090	-	47353	-
+210092	-	47355	CM	reworded
+210094	-	47356	-
+210102	-	47365	CK
+210120	bunbuku	47384	blay_paul
+210149	-	47413	CK	reworded
+210178	-	47441	-	reworded
+210205	small_snow	47470	-	reworded
+210215	-	47480	CK
+210222	mookeee	47487	CK
+210224	-	47489	-	reworded
+210226	-	47491	AlanF_US	reworded
+210240	-	47505	CM	reworded
+210263	-	47528	-	reworded
+210278	-	47543	CK	reworded
+210309	tommy__san	47575	CM	reworded
+210325	-	47591	CK
+210334	-	47601	CK	reworded
+210371	-	47639	CK
+210374	-	47642	CM	reworded
+210380	-	47648	CK	reworded
+210414	-	47682	-	reworded
+210481	bunbuku	47747	CK
+210505	Kori	47773	-	reworded
+210522	-	47790	-	reworded
+210527	-	47795	orcrist
+210533	-	47802	CM
+210557	small_snow	47827	CK
+210559	bunbuku	47829	CK
+210561	-	47831	orcrist	reworded
+210569	-	47839	Zifre	reworded
+210584	-	47854	-	reworded
+210588	-	47858	-	reworded
+210589	mookeee	47859	CM
+210590	-	47860	-	reworded
+210603	-	47873	-	reworded
+210605	-	47875	Dejo
+210607	-	47877	CK
+210614	-	47884	-	reworded
+210652	-	47922	-
+210687	-	47957	-
+210690	-	47960	-	reworded
+210707	-	47977	-	reworded
+210720	bunbuku	47990	-	reworded
+210733	mookeee	48003	Dejo
+210736	-	48006	Lumi
+210747	-	48017	sundown	reworded
+210767	-	48037	-	reworded
+210768	-	48038	-	reworded
+210776	bunbuku	48046	CK	reworded
+210790	-	48059	-	reworded
+210807	-	48077	Lumi	reworded
+210813	-	48083	shekitten	reworded
+210824	-	48094	CK
+210842	-	48113	CM
+210847	KK_kaku_	48116	CK
+210856	-	48129	CK	reworded
+210882	-	48153	CK
+210883	-	48154	CK	reworded
+210902	-	48173	orge
+210910	-	48181	orcrist	reworded
+210911	-	48182	sundown	reworded
+210924	small_snow	48196	CK	reworded
+210928	-	48199	-	reworded
+210931	-	48202	CK	reworded
+210956	-	48227	CK
+210962	-	48234	-	reworded
+210969	-	48240	CK
+211001	small_snow	48272	CK
+211010	bunbuku	48282	CK
+211013	-	48285	CK
+211038	-	48312	-	reworded
+211048	-	48322	CK	reworded
+211049	-	48324	CK	reworded
+211050	-	48323	-	reworded
+211053	-	48327	-
+211058	bunbuku	48332	CK
+211074	-	48348	Eldad	reworded
+211137	-	48411	CK
+211138	small_snow	48412	CK	reworded
+211139	-	48413	CK	reworded
+211151	-	48425	-	reworded
+211153	-	48427	CH
+211155	-	48429	Dejo	reworded
+211159	bunbuku	48433	CK
+211161	-	48435	-	reworded
+211177	-	48451	CK
+211188	-	48462	-	reworded
+211193	-	48467	CK
+211194	-	48468	CK
+211198	-	48473	-
+211200	-	48474	-	reworded
+211204	-	48478	-	reworded
+211237	-	48511	-	reworded
+211238	-	48512	CM
+211239	-	48513	CM
+211243	-	48515	CM	reworded
+211286	-	48560	-
+211291	-	48564	-	reworded
+211294	-	48568	CK	reworded
+211311	-	48585	-
+211316	tommy__san	48590	CM	reworded
+211317	-	48591	-	reworded
+211322	mookeee	48596	CK	reworded
+211327	-	48601	-
+211334	bunbuku	48608	CM	reworded
+211339	-	48613	CK
+211351	-	48626	CM
+211356	-	48631	CK	reworded
+211361	-	48636	Crowbar	reworded
+211365	-	48640	-	reworded
+211366	-	48641	-	reworded
+211397	-	48672	CM	reworded
+211401	-	48676	-
+211408	-	48683	CK	reworded
+211409	-	48684	-	reworded
+211421	-	-	-	reworded
+211425	-	48701	shekitten	reworded
+211437	small_snow	48713	CK
+211441	-	48717	shekitten	reworded
+211448	small_snow	19609	CK
+211452	-	48728	-	reworded
+211455	-	48731	CM	reworded
+211467	-	48743	-	reworded
+211468	-	48744	-	reworded
+211469	-	48745	CK
+211504	-	48781	-	reworded
+211508	-	48785	CK	reworded
+211518	-	48796	-	reworded
+211523	-	48800	CK
+211524	-	48801	CM	reworded
+211527	-	48804	-	reworded
+211536	-	48813	-	reworded
+211539	-	48806	-	reworded
+211558	KK_kaku_	48835	-	reworded
+211564	bunbuku	48841	CN
+211587	-	48863	-	reworded
+211589	mookeee	48866	CK	reworded
+211596	-	48873	CM	reworded
+211624	-	48901	-
+211629	-	48906	-
+211652	mookeee	48925	-
+211664	-	48941	CK
+211671	-	48948	-	reworded
+211688	bunbuku	48964	CM
+211693	bunbuku	48969	CK	reworded
+211701	bunbuku	48978	CK
+211702	-	48979	CK
+211709	-	48986	-	reworded
+211748	-	49025	-	reworded
+211770	-	49047	zumley	reworded
+211776	small_snow	49053	-	reworded
+211789	-	49066	CM	reworded
+211814	-	49091	-
+211823	-	49100	CM
+211826	mookeee	49103	-	reworded
+211841	bunbuku	49118	CK	reworded
+211855	-	49132	CM	reworded
+211866	-	49143	-	reworded
+211878	-	49155	-	reworded
+211885	Ianagisacos	49162	-
+211889	-	49166	sundown	reworded
+211917	-	49195	AlanF_US	reworded
+211919	-	49197	CK
+211923	-	49202	CK	reworded
+211924	-	49201	CM	reworded
+211927	-	49206	-	reworded
+211929	-	49207	-	reworded
+211941	-	49219	CK
+211949	-	49227	Dejo
+211955	-	49233	-	reworded
+211958	-	49236	CK
+211970	-	49248	-	reworded
+211978	-	49255	-	reworded
+211979	-	49255	-	reworded
+211998	-	49276	-	reworded
+212023	-	49301	CK	reworded
+212033	-	49312	-	reworded
+212048	-	49326	CM
+212086	bunbuku	49365	CC	reworded
+212088	-	49366	-	reworded
+212089	-	49368	CM	reworded
+212098	-	49377	CK
+212127	bunbuku	49406	CK
+212128	-	49407	-	reworded
+212131	-	49410	Swift	reworded
+212162	bunbuku	49440	CK
+212165	mookeee	49444	CM	reworded
+212167	small_snow	49442	sundown
+212171	-	49450	-
+212177	waltheof_Northumbria	49456	CK
+212182	-	49462	CM	reworded
+212192	-	49471	CM	reworded
+212205	-	49484	CK
+212208	-	49487	-	reworded
+212216	-	49495	CM	reworded
+212218	-	49497	daveoily
+212236	-	49517	-
+212237	bunbuku	49519	CK
+212251	-	49532	CK
+212292	-	49573	-	reworded
+212312	-	49594	CK	reworded
+212319	-	49601	-	reworded
+212324	-	49606	CK
+212333	-	49615	-	reworded
+212349	-	49631	orcrist	reworded
+212357	small_snow	49637	-
+212376	-	49658	CK
+212401	-	49683	-
+212423	mookeee	49705	-	reworded
+212439	-	49722	CH	reworded
+212461	-	49744	-	reworded
+212462	-	49745	sundown
+212467	-	49750	-	reworded
+212506	KK_kaku_	43514	jakov
+212514	-	49797	orcrist	reworded
+212519	-	49803	-	reworded
+212530	-	49814	-	reworded
+212546	bunbuku	49830	CK
+212583	KK_kaku_	49866	CK
+212591	-	49874	CM	reworded
+212593	mookeee	49876	CK
+212602	KK_kaku_	49885	sezerpicak	reworded
+212628	mookeee	49911	CK
+212631	-	49914	CM	reworded
+212638	mookeee	49921	-	reworded
+212640	-	49923	-
+212668	mookeee	49951	CK
+212694	-	49977	CM	reworded
+212696	-	49979	human600
+212702	small_snow	49985	CK
+212706	-	49989	-	reworded
+212719	-	50002	Auride	reworded
+212720	-	50003	-
+212723	mookeee	50006	-	reworded
+212726	mookeee	50009	CK
+212776	-	50060	CK	reworded
+212779	-	50063	CK
+212803	bunbuku	50087	CK
+212815	bunbuku	50099	CK
+212829	-	50114	-	reworded
+212860	-	50145	CK
+212877	-	50162	-	reworded
+212887	-	50172	CS
+212895	-	50180	CK
+212931	-	50216	-	reworded
+212941	-	50226	-	reworded
+212952	-	50237	-
+212957	-	50242	-
+212961	small_snow	50246	CK
+213002	-	50287	-	reworded
+213007	-	50292	CM	reworded
+213010	mookeee	50295	CK
+213035	-	50319	Dejo	reworded
+213042	-	50326	-	reworded
+213054	-	50338	-	reworded
+213057	-	61051	-	reworded
+213058	-	50342	-	reworded
+213060	-	50343	-
+213091	bunbuku	50376	CK
+213128	-	50413	-	reworded
+213176	-	50462	CK
+213229	-	50516	-	reworded
+213257	-	50543	-	reworded
+213274	-	50560	-
+213288	-	50573	CK
+213295	-	50581	CK
+213316	-	50604	CM
+213332	-	50618	CK
+213347	small_snow	50634	CM	reworded
+213357	-	50642	-	reworded
+213393	-	50679	-
+213402	-	50688	CK
+213443	-	50729	sundown
+213456	bunbuku	50742	CK
+213468	bunbuku	50754	CK	reworded
+213478	bunbuku	50764	CC	reworded
+213563	-	50850	CM	reworded
+213569	-	50856	CK
+213625	-	50912	-
+213665	bunbuku	50954	CK	reworded
+213667	-	50955	-	reworded
+213674	bunbuku	50962	CK	reworded
+213696	-	50983	CK
+213698	-	50986	CK
+213718	-	51006	-	reworded
+213805	-	51092	-	reworded
+213815	bunbuku	51101	CM
+213836	-	51124	-	reworded
+213856	small_snow	51144	CK	reworded
+213859	-	51145	-	reworded
+213880	bunbuku	51167	CK
+213906	-	51194	CP
+213914	-	51202	CM
+213968	-	51255	-	reworded
+213974	bunbuku	51262	-	reworded
+213995	tommy__san	51283	CK
+214004	bunbuku	51292	CC	reworded
+214006	KK_kaku_	51294	sundown	reworded
+214029	-	51319	Auride
+214040	-	51330	-	reworded
+214049	-	1222697	CK
+214053	small_snow	51343	CK
+214059	-	51349	CK
+214074	-	51365	CM
+214083	bunbuku	31590	CK
+214190	small_snow	51481	CK
+214207	small_snow	51498	CK
+214212	-	51503	CK	reworded
+214215	-	51507	CN	reworded
+214217	-	51506	CN	reworded
+214226	-	51517	CN
+214245	-	51537	AlanF_US	reworded
+214247	-	51539	AlanF_US	reworded
+214248	-	51540	AlanF_US
+214250	-	51543	sundown
+214260	-	51552	-	reworded
+214289	-	51581	AlanF_US	reworded
+214343	-	51635	CM	reworded
+214351	-	51643	sundown	reworded
+214359	-	51651	CK	reworded
+214378	-	51669	Eldad	reworded
+214402	KK_kaku_	434186	lukaszpp
+214420	-	51712	CK	reworded
+214428	bunbuku	51719	Eldad
+214430	-	51722	-	reworded
+214431	-	51723	CK	reworded
+214457	-	51749	-	reworded
+214498	small_snow	51790	CK	reworded
+214524	-	51816	-	reworded
+214544	tommy__san	51836	CK	reworded
+214565	-	51857	-	reworded
+214575	-	51867	-
+214578	-	51871	CM
+214583	bunbuku	51876	CM
+214652	-	51945	CK	reworded
+214687	-	51980	CM
+214698	-	51991	-
+214702	-	51996	CM
+214724	small_snow	52018	CK
+214741	-	52035	CM
+214787	bunbuku	52081	CK
+214793	-	52087	CM
+214794	small_snow	52088	CK	reworded
+214817	-	52112	-	reworded
+214849	small_snow	52143	Scott
+214857	-	52150	CM	reworded
+214900	-	52196	CK	reworded
+214957	-	52252	-	reworded
+214965	small_snow	52261	Swift	reworded
+214966	bunbuku	52262	Swift
+214974	-	52270	Vortarulo	reworded
+214992	-	18157	papabear	reworded
+215000	-	52296	CK	reworded
+215021	bunbuku	52317	sundown
+215038	-	52334	CK
+215043	mookeee	52339	Luornu
+215060	bunbuku	52357	Swift
+215065	bunbuku	52361	CM	reworded
+215067	-	52363	CK
+215076	small_snow	52371	CK
+215093	-	52388	CN
+215100	-	52396	-
+215101	-	52397	CP
+215148	small_snow	52446	-	reworded
+215174	-	52472	AlanF_US
+215228	-	52526	CN	reworded
+215230	mookeee	52528	CN
+215240	-	52539	CN	reworded
+215287	-	52586	CN
+215352	bunbuku	52653	CN
+215358	-	52659	CN
+215395	arnab	52696	Swift	reworded
+215402	arnab	52703	CN
+215417	arnab	52718	Swift	reworded
+215457	-	52759	CN	reworded
+215496	-	52794	Swift	reworded
+215499	bunbuku	52801	CN
+215528	-	52830	CN
+215563	-	52865	CK
+215565	-	52867	Swift	reworded
+215568	-	52870	Swift
+215577	-	52879	CN
+215623	-	52925	Swift
+215635	-	52938	CN
+215639	-	52941	CN
+215640	-	52943	CN
+215660	-	52962	CN
+215717	-	53019	CN	reworded
+215730	ITA	53033	-	reworded
+215739	-	53041	CM
+215785	-	53086	CK
+215787	bunbuku	53088	CK
+215788	-	53089	CP	reworded
+215815	-	53116	CN
+215875	TheDQN	53176	TheDQN
+215882	bunbuku	637462	kebukebu
+215884	-	53185	CM
+215893	mookeee	53194	Swift
+215924	-	53224	CN
+215949	-	53249	CN
+215997	-	53298	orcrist	reworded
+216030	-	53331	CN
+216033	KK_kaku_	53335	CN
+216090	-	53391	CM	reworded
+216105	bunbuku	53405	CK	reworded
+216133	KK_kaku_	53435	sundown	reworded
+216160	-	53463	CK	reworded
+216172	-	53475	CM	reworded
+216194	-	53497	-	reworded
+216245	-	53549	sundown
+216336	small_snow	53640	-	reworded
+216392	-	53696	-
+216399	-	53703	-	reworded
+216403	-	53707	CN
+216437	-	53741	papabear	reworded
+216438	-	53742	CN	reworded
+216446	-	53750	CN	reworded
+216505	-	53809	MethodGT	reworded
+216517	-	53821	CP	reworded
+216520	-	53824	CN	reworded
+216526	-	53830	jakov	reworded
+216566	-	53870	CN
+216586	-	53892	orcrist
+216591	-	53896	CM	reworded
+216599	mookeee	53903	CK
+216713	-	54019	-	reworded
+216715	-	54021	CN
+216718	-	54024	CN
+216720	-	54026	-
+216727	-	54033	CN	reworded
+216741	-	54047	papabear	reworded
+216754	-	54060	CM
+216758	Yassan	54064	CK
+216767	-	54073	-	reworded
+216784	bunbuku	54090	-	reworded
+216786	bunbuku	54092	-	reworded
+216789	bunbuku	54095	CM
+216840	small_snow	54147	-
+216866	-	54173	-	reworded
+216871	-	54178	rafaga	reworded
+216883	-	54190	-	reworded
+216895	-	54200	CK
+216903	-	54210	-	reworded
+216991	-	54298	CK	reworded
+217025	small_snow	54333	CK
+217026	-	54332	-	reworded
+217034	KK_kaku_	54340	CK
+217056	bunbuku	54363	CK	reworded
+217071	bunbuku	54378	CK
+217075	-	54382	CM	reworded
+217109	-	54416	CK	reworded
+217154	bunbuku	54461	CK
+217155	bunbuku	54462	CK	reworded
+217167	-	54474	CM
+217173	bunbuku	54481	CK
+217180	bunbuku	54487	CK
+217196	-	54504	CK
+217197	-	54505	-	reworded
+217252	-	54560	-
+217256	-	54564	CK
+217279	-	54587	-	reworded
+217285	-	54593	-	reworded
+217306	tommy_san	54614	CM	reworded
+217315	-	54623	-	reworded
+217345	-	54654	CM
+217346	KK_kaku_	54655	CK	reworded
+217362	-	54671	CC	reworded
+217384	bunbuku	54694	CM	reworded
+217390	bunbuku	54699	CK
+217413	-	54722	-	reworded
+217416	-	54628	kebukebu
+217514	small_snow	54823	Alkrasnov
+217522	KK_kaku_	54831	-
+217559	-	631745	blay_paul	reworded
+217607	-	54917	CK
+217621	small_snow	54931	CK
+217623	small_snow	54933	CK	reworded
+217626	small_snow	54936	CM
+217639	-	54950	CK
+217640	small_snow	54949	CK
+217657	-	54967	sundown
+217679	small_snow	54988	CK	reworded
+217686	-	54996	sundown
+217706	mookeee	55016	CM	reworded
+217741	-	55051	CK
+217785	-	55095	rul
+217795	-	55105	CK	reworded
+217797	-	55107	CK
+217801	-	55111	CM
+217827	-	55137	-
+217834	-	55144	MTC
+217839	bunbuku	55149	CK
+217851	-	55161	pip	reworded
+217904	-	55214	-	reworded
+217906	-	55216	-	reworded
+217908	-	55218	CK	reworded
+217912	-	236793	CM	reworded
+217913	-	55222	Dejo	reworded
+217921	-	55230	-	reworded
+217943	-	55252	-	reworded
+217949	-	55258	-	reworded
+217953	-	55262	sundown
+217975	Blanka_Meduzo	55284	CK
+217979	-	55288	CK
+217990	-	55299	CK
+217994	-	55303	blay_paul
+218069	small_snow	55380	CK
+218077	bunbuku	372417	ilayde
+218082	bunbuku	55393	CK
+218090	-	55401	CN
+218095	-	55406	CK
+218099	-	55410	-	reworded
+218146	-	55458	CM	reworded
+218151	-	55463	magnificentgoddess
+218188	-	55499	CK	reworded
+218196	-	55507	-	reworded
+218219	-	55530	CK
+218225	-	55537	-	reworded
+218270	-	55582	CK	reworded
+218274	mookeee	55586	CM	reworded
+218280	-	55592	-	reworded
+218289	small_snow	55601	Tangobango	reworded
+218296	bunbuku	55609	CK
+218309	-	55623	CM	reworded
+218337	bunbuku	55648	CK
+218342	-	55652	Dejo	reworded
+218370	-	55681	ddnktr	reworded
+218390	-	55700	CK
+218421	-	55732	-
+218432	-	55743	CM	reworded
+218449	tommy__san	55760	CK
+218457	bunbuku	55768	CK
+218461	-	55773	-	reworded
+218464	bunbuku	55776	CK	reworded
+218476	small_snow	55788	Grayster
+218480	-	55792	CM	reworded
+218515	-	55828	CK
+218560	-	55874	CK
+218566	-	55771	CK
+218585	-	55899	CK	reworded
+218606	bunbuku	55920	CK
+218673	-	55987	CM
+218747	mookeee	56062	CK	reworded
+218755	-	56070	-	reworded
+218756	bunbuku	38410	CK	reworded
+218776	-	56091	CM	reworded
+218780	-	56095	-
+218802	-	56117	-	reworded
+218829	KK_kaku_	56144	-	reworded
+218836	-	56151	CK	reworded
+218841	-	56156	CM
+218871	bunbuku	56185	CK
+218942	-	56258	-	reworded
+218955	-	56272	CC
+218956	-	56271	CK
+218970	-	56287	CK
+218984	-	56300	CN
+219005	-	56321	Dejo	reworded
+219008	small_snow	56324	CK
+219009	small_snow	56325	CK
+219011	small_snow	56327	AlanF_US	reworded
+219014	-	56330	Lumi
+219027	-	56264	CN	reworded
+219073	-	56389	-	reworded
+219078	mookeee	56394	CK
+219086	-	56402	CM
+219097	-	56413	-
+219102	-	56418	sundown	reworded
+219136	-	56452	Miktsoanit	reworded
+219159	tommy__san	56475	Zifre	reworded
+219165	-	56480	CK
+219177	bunbuku	56493	CK
+219188	-	56504	-
+219200	-	56516	-
+219213	-	56529	-
+219236	-	56552	CM
+219269	-	56585	-	reworded
+219275	mookeee	56591	Eldad
+219291	-	56607	-	reworded
+219294	bunbuku	56610	CK
+219318	-	56635	megamanenm	reworded
+219319	-	56636	-	reworded
+219322	small_snow	56639	-	reworded
+219377	-	56694	-	reworded
+219389	-	56709	CK	reworded
+219416	-	56736	AlanF_US	reworded
+219442	-	56762	-	reworded
+219444	bunbuku	56764	CM
+219454	-	56774	CM	reworded
+219455	-	56775	-
+219459	-	56779	-
+219470	-	56790	CM	reworded
+219471	small_snow	56791	CK
+219478	bunbuku	56798	CK
+219539	-	56860	-	reworded
+219575	-	56896	-	reworded
+219585	-	56906	CM
+219586	-	56907	zumley	reworded
+219591	bunbuku	56912	CM
+219592	-	56913	-	reworded
+219638	mookeee	56958	CK
+219643	-	56964	rul	reworded
+219654	mookeee	56975	CK
+219670	small_snow	56991	CK
+219748	bunbuku	57068	CK
+219771	-	57091	Dejo	reworded
+219785	-	57105	-	reworded
+219786	bunbuku	57106	CM	reworded
+219792	-	57112	CM
+219821	-	57141	CK
+219845	-	57165	-	reworded
+219854	-	57174	CK
+219875	-	57195	-	reworded
+219876	small_snow	57196	CK
+219877	-	57197	CK	reworded
+219883	bunbuku	57203	CK
+219898	mookeee	57218	CK	reworded
+219902	-	57222	CK
+219906	bunbuku	56842	Zifre
+219938	bunbuku	57258	CK	reworded
+219941	KK_kaku_	57261	CK
+219945	-	57265	-	reworded
+219946	-	57266	-	reworded
+219948	-	57268	-	reworded
+219955	mookeee	57275	CM	reworded
+219965	-	57285	CK	reworded
+219968	arnab	57288	Dejo
+219969	-	57288	Dejo	reworded
+219970	arnab	57290	CK
+219999	-	57319	Eldad
+220000	arnab	57320	CK
+220002	-	57322	-	reworded
+220006	-	57326	CK
+220019	-	57338	CM	reworded
+220020	tommy_san	57339	CN
+220022	-	57341	sundown	reworded
+220032	bunbuku	57351	CK
+220065	-	57384	Dejo
+220074	-	57392	CK
+220079	-	57397	ddnktr
+220087	tommy__san	57405	CK
+220097	-	57416	-	reworded
+220100	-	57419	papabear	reworded
+220108	-	57427	CK
+220123	-	57442	CK
+220131	-	57450	CK
+220161	-	57479	sundown	reworded
+220167	-	57486	CM	reworded
+220169	-	57488	papabear	reworded
+220184	-	57506	CK
+220186	-	57504	CK	reworded
+220218	-	57537	CM
+220224	-	57543	-	reworded
+220228	small_snow	57547	CN
+220235	-	57554	CK	reworded
+220252	small_snow	57571	CK
+220269	-	57589	sundown	reworded
+220270	-	57590	CK
+220272	bunbuku	57592	-	reworded
+220309	-	57629	-
+220315	bunbuku	57635	CK
+220321	-	57641	Eldad
+220322	-	57642	CK	reworded
+220324	mookeee	57644	Lumi
+220335	bunbuku	57655	CK	reworded
+220343	-	57663	-	reworded
+220358	-	57678	papabear
+220369	-	57690	CC
+220382	-	57703	CK
+220439	-	57762	CK
+220441	-	57764	-	reworded
+220451	-	57774	-
+220453	-	57776	CM	reworded
+220457	small_snow	57780	CK
+220483	KK_kaku_	57806	-
+220511	KK_kaku_	57833	CM	reworded
+220513	-	57836	-	reworded
+220521	-	57691	CM	reworded
+220559	-	57882	CM
+220574	bunbuku	57896	CM
+220598	-	57921	CK
+220600	-	57923	AlanF_US	reworded
+220603	-	57925	CK
+220608	-	57930	CM
+220612	-	57934	Lumi_alt	reworded
+220626	-	57948	Dejo
+220632	-	57954	CK	reworded
+220634	-	57956	CM
+220635	-	57957	CK
+220657	-	57979	-
+220659	bunbuku	57981	-
+220676	-	57998	-	reworded
+220689	bunbuku	58011	CC	reworded
+220690	-	58012	-	reworded
+220705	-	58027	-	reworded
+220717	-	58039	sundown
+220719	-	58041	CM	reworded
+220724	bunbuku	58046	al_ex_an_der	reworded
+220727	mookeee	58049	CM
+220735	-	58057	autuno
+220742	-	58064	CK
+220767	-	58091	CM	reworded
+220777	-	58099	CM
+220780	-	58102	CK
+220781	-	58103	CK
+220783	-	58105	Dejo
+220795	-	58115	CK
+220817	mookeee	58139	CK
+220819	-	58141	CM
+220860	bunbuku	58182	-	reworded
+220861	-	58183	CK
+220863	bunbuku	58185	Lumi_alt	reworded
+220877	-	58199	CK
+220886	-	58208	CK
+220903	-	58224	CK
+220910	mookeee	58231	CK	reworded
+220925	-	45959	-	reworded
+220957	xtofu80	58279	-	reworded
+220959	-	58281	CK
+220979	-	58300	CC
+220987	-	58309	-	reworded
+221018	-	58340	Dejo	reworded
+221031	-	58353	-	reworded
+221050	-	58372	CK
+221063	-	58385	CK
+221071	KK_kaku_	58393	-	reworded
+221079	shanghainese	58401	CK
+221095	-	58417	voxbubnya
+221114	-	58436	-	reworded
+221135	-	58457	sundown	reworded
+221141	-	58463	-	reworded
+221154	-	58475	CM	reworded
+221176	-	58498	CK
+221187	-	58510	-
+221188	bunbuku	58511	CM
+221208	-	56538	CK
+221216	-	58539	CK	reworded
+221226	-	58549	CK	reworded
+221250	tommy_san	58573	CK	reworded
+221263	-	58586	sundown
+221266	-	58589	Lumi_alt	reworded
+221282	-	58605	-	reworded
+221286	-	58610	CK	reworded
+221287	KK_kaku_	631749	blay_paul
+221299	-	58623	-	reworded
+221307	bunbuku	58631	CK	reworded
+221314	-	58638	CK	reworded
+221336	-	58660	CK	reworded
+221344	-	58668	-	reworded
+221350	-	58674	CK	reworded
+221356	tommy_san	58680	CK
+221364	-	58689	CK	reworded
+221367	bunbuku	58692	CK	reworded
+221380	bunbuku	58705	CK
+221386	-	58711	CK
+221388	-	58713	CK
+221393	bunbuku	58718	-
+221395	-	58720	timmartin
+221415	-	58739	-	reworded
+221422	-	58746	CC	reworded
+221429	KK_kaku_	58753	-	reworded
+221468	-	58792	CM	reworded
+221498	-	58822	Lumi_alt
+221513	-	58837	Eldad
+221529	small_snow	58853	CK
+221546	bunbuku	58870	CK
+221563	-	58887	-	reworded
+221567	-	58891	CK
+221579	-	58903	-
+221614	-	58939	-	reworded
+221623	-	58949	edelyn90	reworded
+221630	small_snow	58956	CK
+221665	bunbuku	58991	CM
+221703	mookeee	59029	CK	reworded
+221711	-	59037	CK
+221719	tommy__san	59045	megamanenm	reworded
+221735	-	59061	CK
+221740	-	59066	-
+221743	-	59070	Lumi_alt	reworded
+221767	small_snow	59093	-	reworded
+221780	bunbuku	59106	CK	reworded
+221799	-	59125	CM	reworded
+221809	-	59135	CM	reworded
+221812	-	59138	CK	reworded
+221819	-	59145	CM
+221821	-	59146	-	reworded
+221838	tommy__san	59164	CK	reworded
+221847	bunbuku	59173	Lumi_alt
+221848	-	59174	Lumi_alt	reworded
+221863	-	59189	CK
+221873	bunbuku	59199	CK
+221875	-	59201	-	reworded
+221891	mookeee	59217	-	reworded
+221893	KK_kaku_	59219	-	reworded
+221895	bunbuku	59220	CK
+221899	-	59225	-
+221903	-	59229	-	reworded
+221916	-	59242	-	reworded
+221920	bunbuku	59247	CK	reworded
+221945	-	59271	CK
+221950	bunbuku	59276	Lumi_alt	reworded
+221968	-	59294	CK
+221971	KK_kaku_	59297	CM	reworded
+221978	small_snow	59304	AlanF_US	reworded
+221989	bunbuku	59313	CK	reworded
+221990	bunbuku	59314	CK
+221992	-	59316	Dejo	reworded
+222003	-	59327	CK	reworded
+222009	-	59333	CK	reworded
+222012	-	59336	-
+222014	-	59338	sundown	reworded
+222032	bunbuku	59356	CK
+222056	-	59381	CK
+222074	KK_kaku_	59399	CK
+222082	-	59407	Lumi_alt	reworded
+222087	-	59412	CM	reworded
+222102	-	59427	CK
+222106	-	59431	shekitten
+222119	bunbuku	59444	CK	reworded
+222123	bunbuku	59448	AlanF_US	reworded
+222125	-	59450	CK
+222129	bunbuku	59454	CK
+222131	KK_kaku_	59456	CK	reworded
+222146	-	59471	Lumi_alt	reworded
+222158	-	59483	-	reworded
+222172	KK_kaku_	59497	CK	reworded
+222181	-	59506	CK	reworded
+222186	-	59511	Lumi_alt	reworded
+222190	-	59515	-	reworded
+222237	bunbuku	59563	CK
+222242	-	59569	CM	reworded
+222254	bunbuku	59581	CM
+222263	-	59590	Jesse	reworded
+222278	bunbuku	59605	CM	reworded
+222281	-	59608	CK
+222285	-	59612	-	reworded
+222301	tommy__san	59628	CK
+222304	-	59631	CK
+222328	-	59655	Jesse	reworded
+222361	-	59688	shekitten	reworded
+222368	-	59695	Jesse	reworded
+222399	-	59726	-	reworded
+222402	-	59729	-
+222403	-	20148	mccarras
+222404	-	59732	CK	reworded
+222417	-	59744	-	reworded
+222434	-	59747	CM
+222439	-	59766	CK
+222440	-	59768	rene1596
+222446	-	59773	cntrational
+222470	-	59799	-	reworded
+222488	-	59817	AlanF_US	reworded
+222518	-	59848	CK	reworded
+222523	-	59852	CK
+222526	-	59856	CK
+222544	-	59872	CK
+222551	-	59880	CM
+222554	-	59883	-	reworded
+222574	-	632866	blay_paul
+222583	bunbuku	59913	CK
+222586	tommy__san	59916	CK
+222592	small_snow	59922	CK
+222599	-	59929	-	reworded
+222600	mookeee	59930	CK
+222647	tommy_san	59976	-
+222653	-	59983	-	reworded
+222654	-	59984	CK	reworded
+222672	-	60002	CC
+222694	-	60024	-
+222701	-	60031	ddnktr	reworded
+222762	-	60092	-
+222795	mookeee	60125	CM	reworded
+222805	bunbuku	60134	CK
+222823	-	60153	CK
+222840	small_snow	60170	CK
+222850	-	60181	-	reworded
+222855	-	60186	CK	reworded
+222876	-	60207	-	reworded
+222878	-	60210	CM	reworded
+222882	-	454475	FeuDRenais
+222889	-	60221	shekitten	reworded
+222899	-	60230	orcrist	reworded
+222915	-	60246	Dejo	reworded
+222919	mookeee	60250	-	reworded
+222926	-	60257	-
+222944	-	60275	CK
+222958	-	60289	-	reworded
+222959	-	60291	CK
+222973	bunbuku	60304	CK
+222993	-	60324	CK
+223000	-	60332	mamat
+223014	-	60345	-	reworded
+223017	bunbuku	59747	CM
+223027	-	60358	mcq	reworded
+223028	-	60359	rul	reworded
+223033	KK_kaku_	60364	CC	reworded
+223044	-	60375	orcrist
+223076	-	60407	Dejo	reworded
+223093	-	60424	orcrist	reworded
+223099	-	60430	-	reworded
+223115	mookeee	60446	Eldad
+223116	-	60447	-	reworded
+223117	mookeee	60449	CK
+223131	small_snow	60462	CK	reworded
+223147	-	60478	shekitten	reworded
+223162	-	60493	onkobo
+223164	small_snow	60495	orcrist
+223191	-	49926	Cainntear	reworded
+223229	-	60561	CK
+223235	-	60567	-	reworded
+223239	-	60571	CK
+223250	small_snow	1170226	CK	reworded
+223251	-	60583	CK
+223254	bunbuku	60586	CK
+223260	bunbuku	60593	CK
+223268	-	60600	CM
+223286	small_snow	60618	frpzzd
+223287	small_snow	60619	-
+223295	bunbuku	376834	CM
+223301	bunbuku	60632	CK
+223306	bunbuku	60638	CK
+223314	KK_kaku_	60646	CM
+223319	-	60651	CK
+223341	bunbuku	60674	CK
+223352	-	60676	CK
+223371	-	60704	-	reworded
+223372	bunbuku	60705	CK
+223379	-	60712	CK
+223380	-	60713	-
+223394	tommy__san	60727	orcrist	reworded
+223410	-	60743	CM	reworded
+223415	-	60749	CK	reworded
+223417	-	60751	-
+223420	-	60754	-	reworded
+223436	tommy__san	60771	CK
+223477	-	60812	-	reworded
+223480	bunbuku	60815	CM
+223492	-	60827	-	reworded
+223512	-	60847	CK	reworded
+223518	-	60853	CK
+223523	-	60858	Luornu	reworded
+223527	mookeee	60862	CK	reworded
+223533	-	60868	CK
+223536	-	60871	-	reworded
+223556	bunbuku	60891	CK	reworded
+223564	bunbuku	60899	CM
+223590	bunbuku	60925	CK
+223605	-	60941	-	reworded
+223615	bunbuku	60950	CK
+223625	-	60961	-	reworded
+223651	-	60987	-	reworded
+223657	small_snow	60994	CK
+223680	-	61016	-	reworded
+223714	-	61050	Zifre
+223720	mookeee	61057	CK
+223731	-	61067	Luornu
+223741	-	61077	Luornu	reworded
+223751	-	61087	Luornu	reworded
+223759	-	61095	CK	reworded
+223763	bunbuku	61099	CK
+223785	bunbuku	61121	al_ex_an_der	reworded
+223793	-	61129	-	reworded
+223794	-	61130	CK
+223801	-	61137	CC
+223848	KK_kaku_	61185	CK
+223858	-	61194	-	reworded
+223862	-	61198	-	reworded
+223869	-	61205	CK	reworded
+223877	-	61213	sundown
+223901	-	61236	-
+223902	mookeee	61237	-
+223917	-	61252	CK
+223962	-	61297	CK
+223975	xtofu80	61310	CM	reworded
+224001	-	61336	CK
+224017	bunbuku	61351	CK
+224022	small_snow	61357	CK
+224025	bunbuku	57196	CK
+224065	-	61400	CK	reworded
+224067	-	61403	CM	reworded
+224082	-	61418	-	reworded
+224093	mookeee	61429	CK
+224101	-	61437	CM
+224122	bunbuku	61459	CM	reworded
+224126	bunbuku	61462	CM	reworded
+224135	-	61471	CK	reworded
+224138	-	61474	-	reworded
+224173	-	61509	-	reworded
+224208	-	61544	CM
+224285	-	61620	-
+224289	KK_kaku_	61625	-	reworded
+224293	KK_kaku_	61628	-
+224298	KK_kaku_	61633	-	reworded
+224300	-	61635	-	reworded
+224310	bunbuku	61644	CK
+224317	-	61652	-	reworded
+224351	-	61686	-
+224355	-	61690	sundown	reworded
+224361	-	61696	sundown	reworded
+224369	-	21362	CK	reworded
+224375	bunbuku	33032	CK	reworded
+224384	small_snow	61719	-	reworded
+224416	-	61751	sundown	reworded
+224417	-	61752	CK	reworded
+224443	bunbuku	61778	CK
+224457	-	61792	CK
+224471	small_snow	37564	CK	reworded
+224474	small_snow	61809	CK	reworded
+224484	-	61819	CK
+224590	bunbuku	61925	CK
+224593	-	61928	CK	reworded
+224623	-	61959	-	reworded
+224633	bunbuku	61939	CK
+224646	small_snow	61981	CK
+224663	-	34206	CM
+224666	-	62001	-	reworded
+224668	-	62003	-	reworded
+224682	-	62017	-	reworded
+224691	-	62026	-	reworded
+224699	-	62035	CM	reworded
+224730	small_snow	62065	Dejo
+224760	mookeee	62094	CK
+224830	-	62165	sundown	reworded
+224899	bunbuku	62233	CK
+224901	-	62236	CK	reworded
+224909	small_snow	62244	CK
+224920	-	62255	-
+224923	tommy_san	62256	CK
+224942	-	62277	-
+224944	bunbuku	62279	CK
+224952	-	62287	CK
+224960	KK_kaku_	62296	CK
+224965	bunbuku	62300	CK
+224972	-	62307	al_ex_an_der
+224977	-	62312	CK
+225005	-	62340	CK
+225015	-	62350	-
+225048	-	62382	-	reworded
+225098	-	62433	CN
+225101	-	62436	CN
+225117	-	62452	CN
+225122	-	62457	-	reworded
+225126	-	62460	CN
+225128	small_snow	62463	CN
+225135	-	62470	-	reworded
+225145	bunbuku	62481	sundown	reworded
+225165	-	62500	-
+225175	-	62511	CP	reworded
+225193	bunbuku	62530	CN
+225199	-	62536	CP	reworded
+225203	-	1355445	CN
+225211	-	62543	shanghainese	reworded
+225247	bunbuku	62584	CK
+225253	-	62589	frpzzd
+225261	-	62597	CK
+225270	-	62606	-	reworded
+225271	-	62607	CK
+225277	-	62613	CK
+225283	-	62620	-
+225286	-	62621	-
+225323	KK_kaku_	62660	-	reworded
+225344	-	62681	CN	reworded
+225346	-	62683	CN
+225356	-	62693	CN
+225438	bunbuku	38469	CK
+225459	bunbuku	62796	CK
+225461	bunbuku	62798	CK	reworded
+225479	small_snow	62816	CM
+225480	bunbuku	62816	CM
+225528	-	62864	CK
+225533	-	62869	-	reworded
+225535	-	62871	CK
+225539	-	62875	-
+225586	-	62922	CH
+225587	-	62923	Alkrasnov	reworded
+225611	-	62947	CK
+225621	-	62956	CN	reworded
+225629	small_snow	62965	AlanF_US
+225648	-	62984	CM
+225653	-	62989	shekitten
+225678	small_snow	63015	-	reworded
+225679	-	63016	-	reworded
+225682	small_snow	63019	-	reworded
+225686	-	63024	CK	reworded
+225697	-	63036	-	reworded
+225711	KK_kaku_	1223075	CK	reworded
+225735	-	63073	CM
+225749	-	63087	CK	reworded
+225757	mookeee	63095	rul
+225766	-	63104	shekitten	reworded
+225801	-	63139	-	reworded
+225813	-	63151	CK	reworded
+225825	-	63163	CN	reworded
+225839	-	63176	rul	reworded
+225848	small_snow	63186	CN
+225862	-	63200	-	reworded
+225869	-	63207	CN
+225935	bunbuku	63273	CK
+225957	-	63297	CK
+225963	small_snow	63302	CK	reworded
+226044	-	63384	-	reworded
+226066	-	63405	-	reworded
+226093	-	63433	-
+226098	-	63437	-	reworded
+226127	arnab	63467	Dejo	reworded
+226129	-	63469	CK	reworded
+226141	-	63481	CK	reworded
+226142	madoromi	63482	CM	reworded
+226151	-	63491	shekitten
+226152	small_snow	63492	-	reworded
+226179	-	63519	-	reworded
+226196	-	63536	voxbubnya
+226221	arnab	63561	-
+226227	bunbuku	63567	CK
+226229	arnab	63569	-	reworded
+226243	arnab	63583	CM
+226295	arnab	63635	Zifre	reworded
+226316	arnab	63656	CK
+226318	arnab	63658	CK
+226332	tommy_san	63673	CK	reworded
+226342	arnab	63683	AlanF_US
+226372	arnab	63715	CK	reworded
+226408	arnab	63752	-
+226411	arnab	63755	blay_paul	reworded
+226427	-	63773	Jesse	reworded
+226439	-	63784	Luornu	reworded
+226448	-	63793	CM	reworded
+226452	bunbuku	63797	CK
+226491	-	63836	CK
+226492	-	63837	-
+226510	-	63851	CK
+226522	small_snow	63867	CK
+226538	bunbuku	63883	CK
+226550	-	63895	CM	reworded
+226586	small_snow	63930	-	reworded
+226613	mookeee	63957	CK
+226648	small_snow	63992	-	reworded
+226688	bunbuku	64032	CK
+226692	mookeee	64036	CM	reworded
+226757	-	64103	CK
+226772	-	27692	CK	reworded
+226792	bunbuku	64140	CM
+226793	small_snow	64142	CK
+226794	small_snow	64141	CK
+226820	KK_kaku_	64169	CC	reworded
+226828	-	7826744	CK
+226870	-	64218	hecko
+226889	-	64237	CK
+226902	small_snow	64250	CM
+226929	tommy__san	64277	CK
+226930	mookeee	64278	-	reworded
+226932	-	64280	CK	reworded
+226934	-	25481	Dejo	reworded
+226939	small_snow	32650	CM	reworded
+226945	-	64293	-
+226963	-	64311	CK
+226990	bunbuku	505870	wma
+227021	-	64368	Dejo	reworded
+227063	nihonjin	38932	CK
+227085	bunbuku	64434	CK
+227088	KK_kaku_	64437	CK
+227111	-	24512	CK
+227112	-	64461	-
+227120	-	64469	CK	reworded
+227123	bunbuku	64472	CK
+227130	bunbuku	64479	CK
+227160	-	64509	-	reworded
+227161	small_snow	64510	-	reworded
+227170	-	64519	CK	reworded
+227186	-	64534	sundown
+227209	-	64558	CK	reworded
+227213	-	64562	CM	reworded
+227221	mookeee	64570	CM
+227236	bunbuku	64585	CK
+227260	-	64610	-	reworded
+227297	-	37979	CK
+227302	-	64653	Eldad
+227316	small_snow	64667	CK	reworded
+227352	bunbuku	64704	CK
+227385	xtofu80	64737	CK
+227390	small_snow	64742	CK
+227391	small_snow	64743	CK	reworded
+227392	-	64744	-	reworded
+227393	-	64745	Luornu
+227402	-	64754	CC
+227422	-	64775	-	reworded
+227423	bunbuku	64774	CK
+227469	bunbuku	64821	CK	reworded
+227472	bunbuku	64824	CK
+227476	KK_kaku_	64828	CM	reworded
+227479	bunbuku	64832	CK
+227485	mookeee	64838	-	reworded
+227488	-	64841	CK	reworded
+227550	-	64902	CM
+227557	-	64910	CK	reworded
+227577	-	64929	-	reworded
+227580	-	64933	CK
+227626	-	64978	-
+227632	-	64985	CK
+227689	-	65042	CM
+227690	bunbuku	65043	CK
+227742	small_snow	65095	CK
+227743	-	65096	CK
+227757	small_snow	65110	-
+227760	mookeee	65113	sundown
+227761	bunbuku	65114	CK
+227779	bunbuku	65133	CK
+227792	mookeee	65145	CK
+227793	-	65146	CM
+227795	-	65148	CM	reworded
+227819	-	65172	CK
+227834	-	65187	CK
+227841	tommy__san	65194	CK	reworded
+227869	-	65220	CK
+227889	-	65242	CM	reworded
+227894	-	65247	-
+227910	-	2700994	WestofEden	reworded
+227951	-	65304	Lumi
+227962	ITA	65315	TomSFox
+227972	-	65325	Zifre
+227978	bunbuku	65331	CK
+227990	-	65342	-
+228050	mookeee	65404	CK	reworded
+228075	small_snow	405710	CK	reworded
+228076	-	65430	-	reworded
+228091	-	65445	CM
+228093	-	65448	-	reworded
+228151	small_snow	65505	CK
+228158	small_snow	65512	CK	reworded
+228166	mookeee	65520	CK
+228174	-	65528	CK
+228182	bunbuku	65536	CK	reworded
+228195	small_snow	65549	CK
+228199	-	65553	-
+228216	-	65570	CK
+228220	-	65574	-	reworded
+228222	-	65576	-	reworded
+228234	small_snow	65588	CM
+228239	small_snow	65593	CK
+228278	bunbuku	65633	-	reworded
+228283	-	65638	Lumi
+228301	-	65656	CN
+228315	bunbuku	65670	CK
+228335	-	65691	-	reworded
+228340	-	65696	CK	reworded
+228349	KK_kaku_	65705	-
+228353	-	65709	CM	reworded
+228355	-	65711	-	reworded
+228361	-	65717	Zifre	reworded
+228377	small_snow	65733	AlanF_US
+228378	-	65734	-
+228399	-	65755	sundown	reworded
+228417	-	65773	CM
+228454	bunbuku	65811	CK
+228455	-	65813	CK
+228460	small_snow	65818	CM
+228462	-	65819	-	reworded
+228480	mookeee	65838	-
+228491	-	65849	papabear	reworded
+228498	small_snow	65856	-
+228503	-	65862	-	reworded
+228507	tommy__san	65865	-
+228513	-	65870	-
+228530	-	65888	Dejo
+228533	-	65891	CM	reworded
+228547	-	65905	CK
+228554	KK_kaku_	65912	sundown
+228557	Barbiche0	65915	Barbiche0	reworded
+228571	-	65929	shekitten
+228572	-	65930	CK
+228579	-	65937	-
+228596	-	65954	-	reworded
+228604	-	65962	-	reworded
+228611	-	65969	-	reworded
+228622	bunbuku	16755	CK
+228631	-	65989	CK
+228670	-	66028	Swift
+228678	small_snow	66036	CK	reworded
+228703	-	66061	-	reworded
+228707	-	66065	-	reworded
+228715	-	66073	-	reworded
+228729	-	66088	CK
+228734	-	66092	CM	reworded
+228735	-	66093	-	reworded
+228779	-	66137	CK
+228819	-	66176	CK
+228832	-	66190	timmartin	reworded
+228856	bunbuku	66214	CC
+228868	mookeee	66226	Dejo
+228888	-	20094	Zifre	reworded
+228948	-	66306	CM	reworded
+228962	bunbuku	66320	CM	reworded
+228977	-	66335	CK
+228978	-	28714	CK
+228990	bunbuku	66348	CK
+229006	-	66364	CK	reworded
+229059	bunbuku	66417	CK
+229061	bunbuku	66419	CK
+229062	-	66419	CK
+229064	bunbuku	66417	CK
+229094	small_snow	66452	CK	reworded
+229095	-	66453	-	reworded
+229133	-	66491	CM
+229136	-	66494	-	reworded
+229145	-	66503	rul	reworded
+229152	-	66510	-	reworded
+229178	-	17540	CK
+229183	-	21648	Zifre	reworded
+229193	-	66551	-	reworded
+229213	tommy__san	66571	-	reworded
+229214	-	66572	CK	reworded
+229215	-	66573	CM	reworded
+229233	-	66591	CM
+229240	-	66598	CM
+229267	bunbuku	66625	CM	reworded
+229285	mookeee	66643	Zifre	reworded
+229286	-	66644	-	reworded
+229288	-	66646	-	reworded
+229302	-	66660	-
+229373	-	66733	-
+229381	-	66740	CK
+229400	-	66758	CM
+229401	KK_kaku_	66760	CM
+229408	-	66767	CK
+229411	-	66770	AlanF_US	reworded
+229413	bunbuku	66772	CK	reworded
+229416	small_snow	66774	CK
+229433	small_snow	66792	sundown	reworded
+229449	-	66808	-
+229459	-	66818	CK
+229475	-	66834	Lumi_alt	reworded
+229478	-	66837	-	reworded
+229479	-	66838	CN	reworded
+229532	-	66892	CK	reworded
+229563	small_snow	66923	CK	reworded
+229564	-	66925	-	reworded
+229582	small_snow	66942	CM	reworded
+229691	-	67052	Dejo
+229717	bunbuku	67078	CK
+229734	-	67095	CK
+229746	small_snow	67107	-	reworded
+229770	-	67132	Lumi_alt	reworded
+229825	-	67188	Lumi_alt	reworded
+229837	-	67200	CM	reworded
+229895	-	504362	blay_paul	reworded
+229896	-	67259	papabear	reworded
+229923	bunbuku	67288	CM
+229953	-	67319	CK
+229967	-	67332	-	reworded
+229969	bunbuku	67334	CK	reworded
+229971	-	1345721	CN
+229972	-	67337	CN	reworded
+230027	-	67392	Lumi_alt	reworded
+230043	-	67409	CK	reworded
+230045	-	67379	CM
+230046	-	67411	CK
+230055	-	67419	-
+230064	-	67429	CM
+230079	-	67444	-
+230082	-	67447	CK	reworded
+230087	-	1586	CK
+230098	-	67463	CM
+230103	-	67468	CK	reworded
+230110	-	67475	-	reworded
+230111	-	67476	CK	reworded
+230133	-	67498	ddnktr
+230164	-	67529	shanghainese	reworded
+230179	-	67545	-
+230259	-	67625	CK
+230264	-	67630	CK	reworded
+230285	-	67651	-
+230313	-	67674	CK
+230321	small_snow	2288916	CK
+230331	KK_kaku_	67697	Dejo	reworded
+230361	-	67727	CK	reworded
+230384	-	67752	CN
+230397	-	67764	-	reworded
+230415	mookeee	67782	CK
+230419	mookeee	67787	CK
+230420	-	67786	CK	reworded
+230424	-	67791	-
+230435	-	67802	CK
+230436	bunbuku	67803	CK
+230445	-	67813	AlanF_US	reworded
+230481	-	67849	Lumi_alt	reworded
+230488	-	67855	shekitten	reworded
+230496	blay_paul	44487	CK	reworded
+230511	-	67878	CK
+230524	-	67891	CK
+230525	small_snow	67892	CK
+230537	-	67904	CK
+230541	nwt	67908	nwt	reworded
+230573	-	67939	shekitten
+230587	-	67955	-
+230628	-	67996	CK
+230638	bunbuku	68006	Luornu	reworded
+230641	-	68010	CK
+230643	small_snow	68011	CK
+230656	bunbuku	68024	CK
+230677	-	68045	-	reworded
+230690	bunbuku	237562	CM	reworded
+230696	-	68064	CK
+230706	-	68073	CK	reworded
+230707	-	68074	sundown
+230723	-	68090	CK	reworded
+230728	small_snow	68095	CM	reworded
+230735	-	68102	shekitten	reworded
+230738	-	68105	CM	reworded
+230747	-	68114	Luornu	reworded
+230753	-	68120	Luornu
+230774	-	68141	CH	reworded
+230787	-	68153	-	reworded
+230795	-	68162	CK	reworded
+230802	-	68169	CK
+230822	-	68189	CK	reworded
+230827	-	68194	CK	reworded
+230839	-	68206	-	reworded
+230865	-	68232	Lumi_alt	reworded
+230898	-	68264	CM
+230899	-	68267	CK
+230906	bunbuku	1300736	CK
+230915	-	68283	-
+230943	-	68309	-	reworded
+230951	-	68317	-	reworded
+230956	-	68323	CM
+230965	-	68332	CK	reworded
+230966	-	68335	-	reworded
+230980	mookeee	68347	CM	reworded
+230985	KK_kaku_	68353	-
+230999	-	68366	CM
+231004	-	68371	CK	reworded
+231005	-	68374	CK	reworded
+231016	-	68384	Dejo
+231036	-	68403	-
+231040	-	68408	CK	reworded
+231055	small_snow	68422	CK
+231083	bunbuku	68450	CK
+231090	-	68457	-	reworded
+231126	-	68493	CK
+231134	-	68503	CK
+231135	-	68502	CK
+231139	-	68506	CK
+231145	-	68512	-
+231146	-	68513	-	reworded
+231152	small_snow	68521	CK	reworded
+231158	-	68526	CM	reworded
+231170	-	68538	CK	reworded
+231175	-	68541	CK
+231187	-	68554	CK
+231194	bunbuku	68561	CK
+231216	-	68583	-	reworded
+231217	-	68585	-	reworded
+231220	-	68587	-
+231227	Blanka_Meduzo	68594	CK
+231233	small_snow	68601	CK
+231238	small_snow	68605	CK	reworded
+231257	-	68624	-	reworded
+231261	bunbuku	68628	CK	reworded
+231267	-	68634	CM
+231272	-	68640	Lumi_alt
+231277	-	68642	CK
+231285	mookeee	68652	Luornu	reworded
+231302	-	68669	CK	reworded
+231310	-	68677	-	reworded
+231345	-	68712	Lumi_alt
+231347	-	68714	CK
+231351	-	68717	-
+231352	small_snow	68720	CK
+231361	-	68729	CM	reworded
+231389	-	68756	CH
+231403	-	68771	CK
+231428	-	68794	CK
+231429	bunbuku	68796	CK
+231465	-	68832	CK	reworded
+231522	-	68888	CK
+231547	-	1454201	CK
+231565	small_snow	68933	-
+231590	-	68958	orcrist
+231601	-	68968	-	reworded
+231606	-	68974	CM
+231707	-	69075	CK	reworded
+231718	-	69085	-	reworded
+231733	-	69100	Zifre	reworded
+231771	bunbuku	16831	CK
+231788	-	69154	CK
+231807	-	69174	CK
+231810	small_snow	69177	CK
+231844	small_snow	69210	CM	reworded
+231858	-	69224	CC
+231862	-	69229	Dejo
+231883	KK_kaku_	69249	CK
+231897	KK_kaku_	69264	CK
+231903	KK_kaku_	69270	AlanF_US	reworded
+231920	-	69288	CM	reworded
+231971	-	69339	-	reworded
+232004	KK_kaku_	69372	CN
+232012	-	69380	CK	reworded
+232013	bunbuku	69381	CK
+232046	bunbuku	427719	witbrock
+232069	-	69437	-	reworded
+232083	-	69451	Lumi_alt	reworded
+232102	-	69470	CK
+232117	-	69487	CK
+232119	KK_kaku_	69488	-	reworded
+232135	-	69504	CM	reworded
+232163	-	69532	CK
+232171	-	69540	CK
+232178	-	69547	CK
+232196	Profpatsch	69564	CK
+232204	-	69572	CM
+232211	-	69581	-	reworded
+232218	-	69586	CN
+232241	-	69610	-
+232242	-	69612	CM	reworded
+232251	-	25104	AMIKEMA
+232346	-	69717	CK
+232347	-	69716	CK	reworded
+232398	-	69768	CK
+232436	-	69807	CM
+232440	-	69810	CK	reworded
+232456	-	69827	CK
+232470	-	69840	CN
+232489	-	69859	CK
+232523	-	69893	CM
+232659	KK_kaku_	12139113	stephenmk	reworded
+232676	-	70045	CC
+232701	-	70071	CM
+232703	-	70074	-	reworded
+232706	-	57196	CK
+232714	-	70084	CM	reworded
+232725	-	60494	CK
+232776	bunbuku	70146	CK
+232795	-	70165	-	reworded
+232830	-	70201	Eldad	reworded
+232836	bunbuku	70206	CK
+232852	bunbuku	70222	CK
+232859	-	70229	CK	reworded
+232866	KK_kaku_	70237	CK
+232868	mookeee	70238	CK
+232904	-	70274	-	reworded
+232915	-	70285	Luornu	reworded
+232950	xtofu80	70320	-
+232956	-	70327	CK
+232962	-	70332	CK
+232990	-	63915	CK
+232992	-	70167	CK
+232998	-	70367	CK
+233001	-	70371	CK
+233002	-	70372	CM
+233006	-	70376	CK
+233007	-	70378	rul	reworded
+233014	-	70382	CK
+233025	bunbuku	70394	CK
+233036	-	70406	CK
+233037	mookeee	70407	CK
+233059	small_snow	70430	-
+233063	-	70434	-	reworded
+233064	-	70433	CK	reworded
+233071	h_aibe	16945	CK
+233090	-	70458	Lumi_alt
+233122	bunbuku	70493	al_ex_an_der	reworded
+233124	-	70494	CK
+233141	-	70511	CK
+233142	-	70513	CK	reworded
+233143	-	70512	CM	reworded
+233150	-	70520	Lumi_alt
+233246	KK_kaku_	17108	papabear	reworded
+233249	-	70619	CK
+233250	-	70620	CM	reworded
+233280	-	70650	CK	reworded
+233297	-	70668	CK
+233299	small_snow	70669	CK
+233303	-	70674	-	reworded
+233310	-	70680	CK	reworded
+233341	-	70711	CK
+233344	bunbuku	70714	CK
+233353	-	70723	-	reworded
+233371	-	70741	Lumi_alt	reworded
+233396	-	70766	CM
+233400	small_snow	70770	CK
+233412	mookeee	70782	CM	reworded
+233420	-	70790	CK	reworded
+233435	small_snow	25700	CK
+233505	-	70875	CK
+233506	-	70876	CK	reworded
+233510	-	70880	CK	reworded
+233523	-	70893	CK
+233557	-	70929	-	reworded
+233594	mookeee	70960	CK
+233601	-	70973	-	reworded
+233605	mookeee	70976	Eldad
+233649	-	71023	CM
+233653	-	71026	CK	reworded
+233678	-	71050	-	reworded
+233690	-	71063	CK	reworded
+233745	mookeee	71117	CK
+233758	-	24512	CK
+233766	-	71141	CK
+233799	-	71173	CM	reworded
+233824	-	71200	jakov	reworded
+233837	-	71211	CK
+233856	-	71230	CK
+233944	-	71316	-	reworded
+233962	-	71335	CN
+233985	-	71357	CK
+234008	-	71382	CC
+234041	-	71415	CK	reworded
+234061	-	71434	CK
+234102	-	71475	CK
+234162	small_snow	71536	CM
+234176	-	71550	CM	reworded
+234281	-	71656	CK	reworded
+234284	-	71659	Lumi_alt	reworded
+234309	-	71686	-	reworded
+234333	small_snow	71709	CM	reworded
+234346	bunbuku	71724	CK
+234348	Sim5634	71722	Lumi_alt
+234350	Blanka_Meduzo	71725	CK
+234351	-	1483483	CK
+234395	-	71771	CK	reworded
+234409	bunbuku	71785	CK
+234429	-	71804	CK
+234441	-	71817	-	reworded
+234451	small_snow	71827	CC	reworded
+234456	-	71831	CK
+234469	Kaede	71843	CK
+234472	bunbuku	71847	CK	reworded
+234479	mookeee	71854	Miktsoanit
+234484	bunbuku	71861	anmaretto
+234503	small_snow	71878	CM	reworded
+234513	-	71891	CN
+234515	-	71889	CN
+234525	-	71901	Dejo	reworded
+234546	bunbuku	71921	CK
+234558	small_snow	71935	CK
+234559	-	71934	CK
+234572	-	71949	CK
+234596	small_snow	71973	CK	reworded
+234608	-	71983	CM	reworded
+234612	-	71988	-	reworded
+234646	small_snow	72021	-	reworded
+234652	arnab	72029	CM	reworded
+234662	Sim5634	72039	-	reworded
+234664	-	72040	CH	reworded
+234678	small_snow	72055	CK
+234691	Sim5634	72068	CK
+234708	small_snow	72084	-
+234729	arnab	72106	CM	reworded
+234730	bunbuku	72107	-	reworded
+234739	-	72116	brauliobezerra	reworded
+234772	Sim5634	72150	CM
+234779	Sim5634	72156	CM	reworded
+234974	e4zh1nmcz	72352	CK
+234994	e4zh1nmcz	72371	papabear	reworded
+235007	e4zh1nmcz	72384	-
+235023	e4zh1nmcz	72400	CK
+235034	e4zh1nmcz	72411	-	reworded
+235096	e4zh1nmcz	72474	CC
+235157	e4zh1nmcz	72534	CM
+235233	e4zh1nmcz	72609	-	reworded
+235305	e4zh1nmcz	72683	CK
+235339	e4zh1nmcz	72717	CK
+235388	e4zh1nmcz	72766	CK
+235393	e4zh1nmcz	72772	Zifre	reworded
+235548	e4zh1nmcz	72927	-	reworded
+235564	e4zh1nmcz	72944	-
+235583	e4zh1nmcz	72963	CM	reworded
+235596	huizi99	72977	CK
+235605	e4zh1nmcz	72985	-	reworded
+235650	e4zh1nmcz	73030	CK
+235677	e4zh1nmcz	73057	sundown	reworded
+235749	mookeee	73128	kebukebu
+235805	e4zh1nmcz	73185	-	reworded
+235884	mookeee	73265	CK
+235889	mookeee	73270	CK
+236025	mookeee	73405	-
+236128	mookeee	73504	-	reworded
+236141	mookeee	73517	CM
+236175	mookeee	73552	sundown	reworded
+236262	mookeee	73627	-
+236325	mookeee	73691	Jesse
+236326	mookeee	73692	CK
+236334	mookeee	73700	-	reworded
+236362	mookeee	73728	Dejo	reworded
+236543	mookeee	73877	-
+236550	mookeee	73883	CM	reworded
+236631	mookeee	73920	CK	reworded
+236695	mookeee	262019	CM	reworded
+236703	mookeee	43536	sundown	reworded
+236712	mookeee	282110	CM
+236733	mookeee	309632	CM	reworded
+236771	e4zh1nmcz	262360	CK	reworded
+236817	mookeee	243158	Dejo
+236826	mookeee	249214	CK
+236846	mookeee	317834	CM
+236861	mookeee	246439	sundown
+236874	mookeee	21886	CM	reworded
+236891	mookeee	388701	-	reworded
+237007	mookeee	236776	CK	reworded
+237019	mookeee	254450	CK
+237022	mookeee	65401	Lumi	reworded
+237026	mookeee	304370	CK	reworded
+237033	e4zh1nmcz	26979	CK
+237045	mookeee	63722	-
+237332	mookeee	245548	CK
+237338	mookeee	56623	Eldad
+237364	mookeee	248162	CK	reworded
+237369	mookeee	294735	CK
+237373	mookeee	275267	-	reworded
+237377	mookeee	292568	CM
+237425	mookeee	60171	CM
+237440	mookeee	302149	CK
+237455	mookeee	67530	Auride	reworded
+237474	mookeee	47452	-	reworded
+237483	mookeee	241424	CK	reworded
+237577	arihato	74002	Swift	reworded
+237582	mookeee	74007	jakov
+338002	pierrephi	338004	pierrephi
+338236	mookeee	387690	blay_paul	reworded
+370567	mookeee	370568	CM
+389691	Scott	389365	-	reworded
+393804	blay_paul	393805	blay_paul	reworded
+393817	blay_paul	393818	blay_paul	reworded
+430482	blay_paul	430483	blay_paul
+531350	blay_paul	531351	blay_paul
+629001	blay_paul	629002	blay_paul	reworded
+629009	blay_paul	244246	CC
+638321	blay_paul	638323	blay_paul
+823660	JimBreen	823666	JimBreen
+1065046	bunbuku	55116	CK
+1142225	bunbuku	70500	CK
+1266263	bunbuku	239683	CK
+1502040	Virgilia	41289	Lumi_alt	reworded
+1540034	JimBreen	1540035	JimBreen	reworded
+2210533	JimBreen	2210534	JimBreen	reworded
+2217324	JimBreen	2217328	JimBreen
+2287405	bunbuku	310657	CK
+2295521	bunbuku	299702	CK
+2298756	mogeyama	1196581	CK
+2302994	bunbuku	1887359	CK
+2310082	tommy_san	1553364	CK
+2310151	tommy_san	1690392	Spamster
+2312937	tommy_san	1660875	Amastan
+2363897	tommy_san	237728	CK
+2432348	bunbuku	304059	CK
+3024524	tommy_san	10576636	CK	reworded
+3068096	JimBreen	3068106	JimBreen	reworded
+3232021	JimBreen	3232022	JimBreen
+3232055	JimBreen	3232058	JimBreen	reworded
+3424569	JimBreen	3424571	JimBreen	reworded
+3475247	arnab	277863	CK
+3520711	arnab	282485	CM
+3621822	arnab	269542	CK
+4585667	softtoffol	1222850	CK	reworded
+4919284	huizi99	40051	CK
+6120440	JimBreen	6120441	JimBreen	reworded
+6142087	JimBreen	6142089	JimBreen	reworded
+7015341	JimBreen	7015343	JimBreen
+7139981	JimBreen	7139982	JimBreen	reworded
+7878171	JimBreen	7878174	JimBreen	reworded
+7910940	JimBreen	7910941	JimBreen
+7957077	JimBreen	7957078	JimBreen	reworded
+8117434	JimBreen	8117435	JimBreen	reworded
+8261811	JimBreen	8261819	JimBreen	reworded
+8504274	kamojun	1025586	CK
+8585822	small_snow	8585819	CK
+9611877	ayc	9611880	ayc
+10079866	JimBreen	10079867	JimBreen	reworded
+10252173	JimBreen	10252179	JimBreen	reworded
+10458329	KK_kaku_	277910	CM
+10553468	small_snow	242760	CK
+11495611	small_snow	10713653	sundown
+11648521	bunbuku	11648522	JimBreen
+11922388	JimBreen	11922390	JimBreen
+12179619	Album9505	12179621	Album9505
+12179631	Album9505	12179632	Album9505
+12179698	Album9505	12179699	Album9505
