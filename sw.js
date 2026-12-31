@@ -3,15 +3,16 @@
 // Progress and settings live in the page's own storage: nothing here touches them.
 'use strict';
 const C = {
-  "VERSION": "nihongo-flash-v104",
+  "VERSION": "nihongo-flash-v105",
   "EXTRA": "nihongo-extra-v2",
   "SALT": "l9sJNF8h/hRckKSNihf7MQ==",
   "ROUNDS": 600000,
-  "BUNDLE": "app/ef16663b3901be20.bin",
+  "BUNDLE": "app/aee587ed6dbad9b1.bin",
   "LANGS": {
-    "fi": "app/fi-d4892d951685bf3b.bin",
-    "es": "app/es-7b725900b14a7af2.bin",
-    "pt": "app/pt-a4fbe831e0d6a48b.bin"
+    "fi": "app/fi-b023d47b4bf7c22a.bin",
+    "es": "app/es-50ac8d496291e281.bin",
+    "pt": "app/pt-b21bed959e68c20e.bin",
+    "id": "app/id-8c59c91e552809a9.bin"
   },
   "PUBLIC": [
     "./",
@@ -30,7 +31,7 @@ const C = {
     "icons/tanuki-maskable-512.png",
     "icons/tanuki-apple-180.png"
   ],
-  "NOTE": "const UPDATES = [{\"v\":104,\"title\":\"The app is private now: it asks for the password once on each device\",\"items\":[]}];"
+  "NOTE": "const UPDATES = [{\"v\":105,\"title\":\"The app is private now: it asks for the password once on each device\",\"items\":[]}];"
 };
 const { VERSION, EXTRA, SALT, ROUNDS, BUNDLE, LANGS, PUBLIC, NOTE } = C; // LANGS: { fi: its encrypted file }
 const OPEN = 'unlocked-' + SALT; // put into the cache last: everything is unpacked
